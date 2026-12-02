@@ -19,6 +19,7 @@ class FormatConfig:
         max_inline_refs: Maximum number of references before auto-indenting (default: None = unlimited)
         group_consecutive: If True, group consecutive links with same ID (default: False)
         indent_string: String to use for indentation (default: "  " = two spaces)
+        duplet: Right-nest value lists longer than two (default: False)
         prefer_inline: If True, prefer inline format when under thresholds (default: True)
     """
 
@@ -29,6 +30,7 @@ class FormatConfig:
     group_consecutive: bool = False
     indent_string: str = "  "
     prefer_inline: bool = True
+    duplet: bool = False
 
     def should_indent_by_length(self, line: str) -> bool:
         """Check if line should be indented based on length.

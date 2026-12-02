@@ -104,7 +104,7 @@ func binaryModelsEqual(a, b []*Link) bool {
 	return true
 }
 func TestBinaryNativeModels(t *testing.T) {
-	for _, source := range []string{"", "()", `""`, "a", "(a)", "((a))", "(a b c)", `("": () "" (b))`, "a:\n  b\n  c", `"#x" "λ😀" "007" "18446744073709551615"`, "# comment\n(a # tail\n b)"} {
+	for _, source := range []string{"", "()", `""`, "a", "(a)", "((a))", "(a b c)", `("": () "" (b))`, "a:\n  b\n  c", `"#x" "λ😀" "007" "18446744073709551615"`, "# comment\n(a # tail\n b\n)"} {
 		model, err := Parse(source)
 		if err != nil {
 			t.Fatal(err)

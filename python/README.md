@@ -266,11 +266,9 @@ text = '("has space": "value with: colon")'
 links = parser.parse(text)
 ```
 
-A run of colons between two characters of a bare reference belongs to the
-reference, so `12:30`, `std::string` and `https://example.com/a#b` need no
-quotes, and `a:b: c` is a link whose ID is `a:b`. A colon followed by
-whitespace, a parenthesis, a quote or a versioned literal still separates an ID
-from its values (`a: b`, `a:(b c)`, `a:"b"`, `a:~1{62}`).
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
 
 An even run of quotes (`""`, `''`, ...) followed by whitespace up to the end of
 its line is the empty reference, so `a ""` on one line never reaches into the

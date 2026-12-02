@@ -72,7 +72,6 @@ A line left holding nothing but spaces separates links the way an empty line
 does, and does not end an indented block, so a comment can stand between the
 children of a link.
 
-
 ## Links Block
 
 ```text
@@ -151,15 +150,10 @@ One or more reference symbols (non-whitespace, non-special characters).
 simple_reference ──┤   reference_symbol   ├────┬─────▶
                    └──────────────────────┘    │
                               ▲                │
-                              │ ┌────────────┐ │
-                              ├─┤inner_colons├─┤
-                              │ └────────────┘ │
                               └────────────────┘
 ```
 
-Inner colons (`12:30`, `std::string`) are taken only when a character that
-can start a simple reference follows them: not whitespace, a parenthesis, a
-delimiter, the end of the document, or a reference literal `~N{`.
+Quote references containing a colon. An unquoted colon ends a simple reference.
 
 ## N-Quoted Reference
 

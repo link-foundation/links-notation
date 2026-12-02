@@ -8,7 +8,9 @@ pub mod parser;
 pub mod parser_config;
 mod quotes;
 pub mod reference_literal;
+pub mod resolve;
 pub use reference_literal::{decode_reference_literal, encode_reference_literal};
+pub use resolve::{DuplicateDefinition, ResolvedGraph, ResolvedLink, resolve_references};
 pub mod stream_parser;
 pub mod syntax;
 
@@ -513,6 +515,30 @@ impl<T: ToString + Clone> LiNo<T> {
     /// # Returns
     /// Formatted string representation
     pub fn format_with_config(&self, config: &FormatConfig) -> String {
+        if config.duplet {
+            return self.to_duplet().format_configured(config);
+        }
+        self.format_configured(config)
+    }
+
+    fn to_duplet(&self) -> LiNo<String> {
+        match self {
+            LiNo::Ref(value) => LiNo::Ref(value.to_string()),
+            LiNo::Link { id, values } => {
+                let mut values: Vec<_> = values.iter().map(Self::to_duplet).collect();
+                if values.len() > 2 {
+                    let mut tail = values.pop().unwrap();
+                    while values.len() > 1 {
+                        tail = LiNo::anonymous(vec![values.pop().unwrap(), tail]);
+                    }
+                    values.push(tail);
+                }
+                LiNo::new(id.as_ref().map(ToString::to_string), values)
+            }
+        }
+    }
+
+    fn format_configured(&self, config: &FormatConfig) -> String {
         match self {
             LiNo::Ref(value) => {
                 let escaped = escape_reference(&value.to_string());
@@ -626,7 +652,7 @@ impl<T: ToString + Clone> LiNo<T> {
             }
             LiNo::Link { id, values } => {
                 if id.is_none() {
-                    self.format_with_config(&FormatConfig {
+                    self.format_configured(&FormatConfig {
                         less_parentheses: config.less_parentheses,
                         ..FormatConfig::default()
                     })
@@ -1339,10 +1365,8 @@ fn escape_reference(reference: &str) -> String {
 /// written as a versioned literal when it is empty or holds a control
 /// character.
 ///
-/// The answer is deliberately conservative, so the text also reads back with
-/// releases older than the one that made bare `12:30` and `tag #release` legal
-/// (issue #444): a colon, a whitespace character, a parenthesis, a quote, and a
-/// `#` that starts the text still ask for quotes.
+/// Conservative quoting preserves the reference in any position,
+/// including at the beginning of a line.
 ///
 /// # Examples
 /// ```

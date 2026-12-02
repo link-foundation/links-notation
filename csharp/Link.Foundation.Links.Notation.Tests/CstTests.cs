@@ -99,17 +99,16 @@ namespace Link.Foundation.Links.Notation.Tests
         }
 
         [Fact]
-        public static void ColonsInsideABareReferenceBelongToIt()
+        public static void ColonsSeparateIdsAndRemainInsideQuotedReferences()
         {
-            // Issue #444: the tokens agree with what the grammar reads.
-            var tokens = new Parser().ParseCst("a:b: 12:30 (x:\"y\")").Tokens()
+            var tokens = new Parser().ParseCst("'a:b': '12:30' (x:\"y\")").Tokens()
                 .Select(token => (token.Kind, token.Text))
                 .ToArray();
             Assert.Equal(
                 new (CstKind, string)[]
                 {
-                    (CstKind.Reference, "a:b"), (CstKind.Colon, ":"), (CstKind.Whitespace, " "),
-                    (CstKind.Reference, "12:30"), (CstKind.Whitespace, " "),
+                    (CstKind.Reference, "'a:b'"), (CstKind.Colon, ":"), (CstKind.Whitespace, " "),
+                    (CstKind.Reference, "'12:30'"), (CstKind.Whitespace, " "),
                     (CstKind.OpenParen, "("), (CstKind.Reference, "x"), (CstKind.Colon, ":"),
                     (CstKind.Reference, "\"y\""), (CstKind.CloseParen, ")"),
                 },

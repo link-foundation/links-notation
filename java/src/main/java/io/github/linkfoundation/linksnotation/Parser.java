@@ -529,7 +529,10 @@ public class Parser {
     }
 
     String line = lines.get(pos);
-    int rawIndent = line.length() - line.stripLeading().length();
+    int rawIndent = 0;
+    while (rawIndent < line.length() && line.charAt(rawIndent) == ' ') {
+      rawIndent++;
+    }
 
     // Set base indentation from first content line
     if (baseIndentation == null && !line.trim().isEmpty()) {
@@ -549,7 +552,12 @@ public class Parser {
       return null;
     }
 
-    int contentOffset = lineOffsets.get(pos) + leadingTrimmed(line);
+    int lineOffset = lineOffsets.get(pos);
+    if (line.charAt(rawIndent) == '\t'
+        && (lineOffset == 0 || source.charAt(lineOffset - 1) != '(')) {
+      throw syntaxError(lineOffset + rawIndent, "Tab indentation is forbidden; use spaces");
+    }
+    int contentOffset = lineOffset + leadingTrimmed(line);
     pos++;
 
     // Try to parse the line
@@ -575,7 +583,10 @@ public class Parser {
       }
 
       String nextLine = lines.get(following);
-      int rawNextIndent = nextLine.length() - nextLine.stripLeading().length();
+      int rawNextIndent = 0;
+      while (rawNextIndent < nextLine.length() && nextLine.charAt(rawNextIndent) == ' ') {
+        rawNextIndent++;
+      }
       // Normalize next line's indentation
       int nextIndent = Math.max(0, rawNextIndent - (baseIndentation != null ? baseIndentation : 0));
 
@@ -614,21 +625,20 @@ public class Parser {
       return parseParenthesized(content.substring(1, content.length() - 1), offset, depth);
     }
 
-    // Try indented ID syntax: id:
-    if (content.endsWith(":")) {
-      putReference(result, content.substring(0, content.length() - 1), offset);
-      result.put("values", new ArrayList<>());
-      result.put("isIndentedId", true);
-      return result;
-    }
-
-    // Try single-line link: id: values
     int colonPos = findColonOutsideQuotes(content, offset);
     if (colonPos >= 0) {
       String afterColon = content.substring(colonPos + 1);
       String valuesPart = afterColon.trim();
       int valuesOffset = offset + colonPos + 1 + leadingTrimmed(afterColon);
-      putReference(result, content.substring(0, colonPos), offset);
+      String identifier = content.substring(0, colonPos).trim();
+      if (identifier.startsWith("(")
+          || extractNextValue(identifier, 0, offset)[0] != identifier.length()) {
+        throw syntaxError(offset, "Expected a single reference before ':'");
+      }
+      putReference(result, identifier, offset);
+      if (valuesPart.isEmpty()) {
+        result.put("isIndentedId", true);
+      }
       List<Map<String, Object>> values = parseValues(valuesPart, valuesOffset, depth);
       result.put("values", values);
       return result;
@@ -656,7 +666,23 @@ public class Parser {
     int groupDepth = depth + 1;
     checkDepth(groupDepth, open);
     Map<String, Object> result = new HashMap<>();
-    result.put("nested", parseNestedDocument(inner, open + 1, groupDepth));
+    List<Map<String, Object>> nested = parseNestedDocument(inner, open + 1, groupDepth);
+    if (!nested.isEmpty()) {
+      Map<String, Object> head = nested.get(0);
+      String layout = inner.replaceAll("^[ \t]+|[ \t]+$", "");
+      if (!head.containsKey("id")
+          && !head.containsKey("nested")
+          && head.containsKey("children")
+          && !layout.startsWith("\n")
+          && !layout.startsWith("\r")
+          && !layout.endsWith("\n")
+          && !layout.endsWith("\r")) {
+        throw syntaxError(
+            open + inner.length() + 1,
+            "Ambiguous group continuation; put the closing parenthesis on its own line");
+      }
+    }
+    result.put("nested", nested);
     return result;
   }
 
@@ -713,8 +739,7 @@ public class Parser {
 
   /**
    * Find position of colon that's not inside quotes or parentheses, text starting at offset in the
-   * document. A run of colons inside a bare reference, as in {@code 12:30} or {@code std::string},
-   * is part of the reference and is passed over (issue #444).
+   * document.
    */
   private int findColonOutsideQuotes(String text, int offset) {
     int parenDepth = 0;
@@ -736,13 +761,6 @@ public class Parser {
       } else if (c == ')') {
         parenDepth--;
       } else if (c == ':') {
-        if (inBareReference) {
-          int end = innerColonsEnd(text, i);
-          if (end >= 0) {
-            i = end;
-            continue;
-          }
-        }
         if (parenDepth == 0) {
           return i;
         }
@@ -762,33 +780,8 @@ public class Parser {
     return -1;
   }
 
-  /** What cannot start a bare reference after colons inside one: what ends one, and the quotes. */
-  private static final String NOT_AFTER_INNER_COLONS = " \t\n\r(:)\"'`";
-
-  /**
-   * Find the end of the run of colons at start of text when the run belongs to the bare reference
-   * it is written in.
-   *
-   * <p>The character before start must be part of a bare reference. The run belongs to it when a
-   * character that could start a bare reference follows the run, and that is not the start of a
-   * versioned literal: {@code 12:30}, {@code std::string} and {@code https://example.com} are each
-   * one reference, while {@code a: b}, {@code a:(b)}, {@code a:"b"} and {@code a:~1{62}} still
-   * separate an ID from its values (issue #444).
-   *
-   * @return the position just past the run, or -1 when the run ends the reference
-   */
-  static int innerColonsEnd(String text, int start) {
-    int after = start;
-    while (after < text.length() && text.charAt(after) == ':') {
-      after++;
-    }
-    if (after == start
-        || after >= text.length()
-        || NOT_AFTER_INNER_COLONS.indexOf(text.charAt(after)) >= 0
-        || ReferenceLiteral.hasPrefixAt(text, after)) {
-      return -1;
-    }
-    return after;
+  private ParseException syntaxError(int offset, String message) {
+    return new ParseException(message + " (offset " + offset + ")");
   }
 
   /**
@@ -815,6 +808,10 @@ public class Parser {
         break;
       }
 
+      if (text.charAt(i) == ':') {
+        throw syntaxError(
+            offset + i, "Unexpected ':' in values; quote references containing colons");
+      }
       // Extract next value
       int[] result = extractNextValue(text, i, offset);
       int valueEnd = result[0];
@@ -871,8 +868,11 @@ public class Parser {
     // above, so a quote here is an ordinary character of a bare reference and
     // does not hide the spaces after it: ('x y) is the two references 'x and y,
     // as the reference grammar (js/src/grammar.pegjs) reads it.
-    int i = text.indexOf(' ', start);
-    return new int[] {i < 0 ? text.length() : i};
+    int i = start;
+    while (i < text.length() && " \t\n\r:".indexOf(text.charAt(i)) < 0) {
+      i++;
+    }
+    return new int[] {i};
   }
 
   /**

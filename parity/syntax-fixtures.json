@@ -712,7 +712,7 @@
   {
     "id": "colon-inside-reference",
     "feature": "concrete-syntax-tree",
-    "input": "at 12:30\na:b: c\nd:\"e\"\n",
+    "input": "at '12:30'\n'a:b': c\n(owl:Class)\nd:\"e\"\n",
     "links": [
       {
         "id": null,
@@ -727,20 +727,33 @@
           },
           {
             "id": "12:30",
-            "raw": "12:30",
-            "quote": null,
+            "raw": "'12:30'",
+            "quote": "'",
             "values": []
           }
         ]
       },
       {
         "id": "a:b",
-        "raw": "a:b",
-        "quote": null,
+        "raw": "'a:b'",
+        "quote": "'",
         "values": [
           {
             "id": "c",
             "raw": "c",
+            "quote": null,
+            "values": []
+          }
+        ]
+      },
+      {
+        "id": "owl",
+        "raw": "owl",
+        "quote": null,
+        "values": [
+          {
+            "id": "Class",
+            "raw": "Class",
             "quote": null,
             "values": []
           }
@@ -760,7 +773,7 @@
         ]
       }
     ],
-    "cst": "(document (line reference:\"at\" whitespace:\" \" reference:\"12:30\" newline:\"\\n\") (line reference:\"a:b\" colon:\":\" whitespace:\" \" reference:\"c\" newline:\"\\n\") (line reference:\"d\" colon:\":\" reference:\"\\\"e\\\"\" newline:\"\\n\"))"
+    "cst": "(document (line reference:\"at\" whitespace:\" \" reference:\"'12:30'\" newline:\"\\n\") (line reference:\"'a:b'\" colon:\":\" whitespace:\" \" reference:\"c\" newline:\"\\n\") (line (group open_paren:\"(\" (line reference:\"owl\" colon:\":\" reference:\"Class\") close_paren:\")\") newline:\"\\n\") (line reference:\"d\" colon:\":\" reference:\"\\\"e\\\"\" newline:\"\\n\"))"
   },
   {
     "id": "empty-quote-pair-ends-line",

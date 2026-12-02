@@ -15,7 +15,7 @@ JavaScript (Node.js) and WebAssembly (`wasmJs`).
 
 ```kotlin
 dependencies {
-    implementation("io.github.link-foundation.kotlin:links-notation:0.32.0")
+    implementation("io.github.link-foundation.kotlin:links-notation:0.33.0")
 }
 ```
 
@@ -89,11 +89,9 @@ whitespace, `(`, `)`, `:` or the end of the document follows it. So
 `a: b # why` and `a: b #` hold a comment, while `tag #release` is the link of
 `tag` and `#release`, and `issue#1047` is one reference.
 
-A run of colons between two characters of a bare reference belongs to the
-reference: `12:30`, `https://example.com/a#b` and `std::string` are one
-reference each, and `a:b: c` is a link whose ID is `a:b`. A colon followed by
-whitespace, a parenthesis, a quote or a versioned literal still separates an ID
-from its values, so `a: b`, `a:"b"`, `a:(b c)` and `a:~1{62}` read as before.
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
 
 An even run of quotes followed by whitespace up to the end of its line is the
 empty reference, so `a ""` on one line never swallows the lines after it.

@@ -190,7 +190,8 @@ export class Link {
       (lessParentheses.constructor.name === 'FormatOptions' ||
         lessParentheses.constructor.name === 'FormatConfig')
     ) {
-      return this._formatWithOptions(lessParentheses, isCompoundValue);
+      const link = lessParentheses.duplet ? toDuplet(this) : this;
+      return link._formatWithOptions(lessParentheses, isCompoundValue);
     }
 
     // Original implementation for backward compatibility
@@ -395,6 +396,29 @@ export class Link {
     }
     return lines.join('\n');
   }
+}
+
+function toDuplet(link, ancestors = new Set()) {
+  if (ancestors.has(link)) {
+    throw new TypeError(
+      'Expected a Link tree. Write graph edges as references.'
+    );
+  }
+  if (!link.values?.length) return link;
+  ancestors.add(link);
+  const values = link.values.map((value) => toDuplet(value, ancestors));
+  ancestors.delete(link);
+
+  if (values.length > 2) {
+    let right = values[values.length - 1];
+    for (let index = values.length - 2; index > 0; index--) {
+      right = new Link(null, [values[index], right]);
+    }
+    values.splice(1, values.length - 1, right);
+  }
+  const result = new Link(link.id, values);
+  result._isFromPathCombination = link._isFromPathCombination;
+  return result;
 }
 
 /**

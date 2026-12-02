@@ -23,6 +23,9 @@ pub struct FormatConfig {
 
     /// If true, prefer inline format when under thresholds (default: true)
     pub prefer_inline: bool,
+
+    /// Right-nest value lists longer than two (default: false).
+    pub duplet: bool,
 }
 
 impl Default for FormatConfig {
@@ -35,6 +38,7 @@ impl Default for FormatConfig {
             group_consecutive: false,
             indent_string: "  ".to_string(),
             prefer_inline: true,
+            duplet: false,
         }
     }
 }
@@ -124,6 +128,11 @@ impl FormatConfigBuilder {
 
     pub fn prefer_inline(mut self, value: bool) -> Self {
         self.config.prefer_inline = value;
+        self
+    }
+
+    pub fn duplet(mut self, value: bool) -> Self {
+        self.config.duplet = value;
         self
     }
 

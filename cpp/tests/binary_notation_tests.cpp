@@ -906,7 +906,7 @@ TEST(BinaryNotationTests, CodecEncoderUsesConfiguredLimits) {
 
 TEST(BinaryNotationTests, NativeModels) {
   for (const char* source : {"", "()", "\"\"", "a", "(a)", "((a))", "(a b c)", "(\"\": () \"\" (b))", "a:\n  b\n  c",
-                             "\"#x\" \"λ😀\" \"007\" \"18446744073709551615\"", "# comment\n(a # tail\n b)"}) {
+                             "\"#x\" \"λ😀\" \"007\" \"18446744073709551615\"", "# comment\n(a # tail\n b\n)"}) {
     const std::vector<Link> model = parse(source);
     for (const bool external : {false, true}) {
       for (const char* arity : {"2", "2..3", "1.."}) {

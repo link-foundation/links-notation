@@ -1126,7 +1126,7 @@
   {
     "id": "colon-inside-references",
     "feature": "named-links",
-    "input": "time 12:30\nurl https://example.com/a#b\ntype std::string\n",
+    "input": "time '12:30'\nurl 'https://example.com/a#b'\ntype 'std::string'\n",
     "expected": [
       {
         "id": null,
@@ -1174,7 +1174,7 @@
   {
     "id": "colon-after-reference-id",
     "feature": "named-links",
-    "input": "a:b: c\nd:\"e f\"\ng:(h i)\nj :k\n",
+    "input": "'a:b': c\nd:\"e f\"\ng:(h i)\nj :k\n",
     "expected": [
       {
         "id": "a:b",
@@ -1224,5 +1224,241 @@
     ],
     "format": "('a:b': c)\n(d: 'e f')\n(g: (h i))\n(j: k)",
     "lessParentheses": "('a:b': c)\nd: 'e f'\ng: (h i)\nj: k"
+  },
+  {
+    "id": "colon-without-spaces",
+    "feature": "named-links",
+    "input": "(owl:Class)\nowl:Class\n  kind owl.Class\n",
+    "expected": [
+      {
+        "id": "owl",
+        "values": [
+          {
+            "id": "Class",
+            "values": []
+          }
+        ]
+      },
+      {
+        "id": "owl",
+        "values": [
+          {
+            "id": "Class",
+            "values": []
+          }
+        ]
+      },
+      {
+        "id": null,
+        "values": [
+          {
+            "id": "owl",
+            "values": [
+              {
+                "id": "Class",
+                "values": []
+              }
+            ]
+          },
+          {
+            "id": null,
+            "values": [
+              {
+                "id": "kind",
+                "values": []
+              },
+              {
+                "id": "owl.Class",
+                "values": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "format": "(owl: Class)\n(owl: Class)\n((owl: Class) (kind owl.Class))",
+    "lessParentheses": "owl: Class\nowl: Class\n(owl: Class) (kind owl.Class)"
+  },
+  {
+    "id": "quoted-identifier-spelling",
+    "feature": "named-links",
+    "input": "'a b': c d\n'owl:Class': \"rdfs:Class\" `owl:Class` ~1{613a62}\n",
+    "expected": [
+      {
+        "id": "a b",
+        "values": [
+          {
+            "id": "c",
+            "values": []
+          },
+          {
+            "id": "d",
+            "values": []
+          }
+        ]
+      },
+      {
+        "id": "owl:Class",
+        "values": [
+          {
+            "id": "rdfs:Class",
+            "values": []
+          },
+          {
+            "id": "owl:Class",
+            "values": []
+          },
+          {
+            "id": "a:b",
+            "values": []
+          }
+        ]
+      }
+    ],
+    "format": "('a b': c d)\n('owl:Class': 'rdfs:Class' 'owl:Class' 'a:b')",
+    "lessParentheses": "('a b': c d)\n('owl:Class': 'rdfs:Class' 'owl:Class' 'a:b')"
+  },
+  {
+    "id": "ontology-bootstrap-comments",
+    "feature": "comments",
+    "input": "\n#x: hidden\nlink: link link\n\ntype: type type # self-edge\n'#x': b #x\n// a comment\n",
+    "expected": [
+      {
+        "id": "link",
+        "values": [
+          {
+            "id": "link",
+            "values": []
+          },
+          {
+            "id": "link",
+            "values": []
+          }
+        ]
+      },
+      {
+        "id": "type",
+        "values": [
+          {
+            "id": "type",
+            "values": []
+          },
+          {
+            "id": "type",
+            "values": []
+          }
+        ]
+      },
+      {
+        "id": "#x",
+        "values": [
+          {
+            "id": "b",
+            "values": []
+          },
+          {
+            "id": "#x",
+            "values": []
+          }
+        ]
+      },
+      {
+        "id": null,
+        "values": [
+          {
+            "id": "//",
+            "values": []
+          },
+          {
+            "id": "a",
+            "values": []
+          },
+          {
+            "id": "comment",
+            "values": []
+          }
+        ]
+      }
+    ],
+    "format": "(link: link link)\n(type: type type)\n('#x': b '#x')\n(// a comment)",
+    "lessParentheses": "link: link link\ntype: type type\n'#x': b '#x'\n// a comment"
+  },
+  {
+    "id": "explicit-group-block",
+    "feature": "nested-contexts",
+    "input": "a: (\n  b\n    c\n)",
+    "expected": [
+      {
+        "id": "a",
+        "values": [
+          {
+            "id": null,
+            "values": [
+              {
+                "id": null,
+                "values": [
+                  {
+                    "id": "b",
+                    "values": []
+                  }
+                ]
+              },
+              {
+                "id": null,
+                "values": [
+                  {
+                    "id": null,
+                    "values": [
+                      {
+                        "id": "b",
+                        "values": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": null,
+                    "values": [
+                      {
+                        "id": "c",
+                        "values": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "format": "(a: ((b) ((b) (c))))",
+    "lessParentheses": "a: ((b) ((b) (c)))"
+  },
+  {
+    "id": "tab-in-values",
+    "feature": "comments",
+    "input": "a:\n\t# comment\n\t\n  b\tc",
+    "expected": [
+      {
+        "id": "a",
+        "values": [
+          {
+            "id": null,
+            "values": [
+              {
+                "id": "b",
+                "values": []
+              },
+              {
+                "id": "c",
+                "values": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "format": "(a: (b c))",
+    "lessParentheses": "a: (b c)"
   }
 ]

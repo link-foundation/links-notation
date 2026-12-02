@@ -18,8 +18,8 @@ release `cpp_VERSION`, together with its SHA-256 checksum.
 include(FetchContent)
 FetchContent_Declare(
   links_notation
-  URL https://github.com/link-foundation/links-notation/releases/download/cpp_0.32.0/links-notation-cpp-0.32.0.tar.gz
-  # Optional: the checksum from links-notation-cpp-0.32.0.tar.gz.sha256
+  URL https://github.com/link-foundation/links-notation/releases/download/cpp_0.33.0/links-notation-cpp-0.33.0.tar.gz
+  # Optional: the checksum from links-notation-cpp-0.33.0.tar.gz.sha256
   # URL_HASH SHA256=...
 )
 FetchContent_MakeAvailable(links_notation)
@@ -42,7 +42,7 @@ cmake --install build --prefix /usr/local
 Then use it from your project:
 
 ```cmake
-find_package(links_notation 0.32 REQUIRED CONFIG)
+find_package(links_notation 0.33 REQUIRED CONFIG)
 target_link_libraries(your_target PRIVATE links_notation::links_notation)
 ```
 
@@ -315,15 +315,13 @@ auto links = links_notation::parse(R"(("New York": city state))");
 // Special characters
 links = links_notation::parse("('key:with:colons': 'value')");
 
-// Colons between reference characters need no quotes: 12:30, std::string and
-// https://example.com/a#b are one reference each, and a:b: c has the ID a:b
-links = links_notation::parse("meeting: 12:30 https://example.com/a#b");
+// Quote references with colons.
+links = links_notation::parse("meeting: '12:30' 'https://example.com/a#b'");
 ```
 
-A run of colons belongs to a bare reference when the reference has started and
-a character that can start a bare reference follows the run. A colon followed
-by whitespace, a parenthesis, a quote or a versioned literal (`a: b`, `a:(b)`,
-`a:"b"`, `a:~1{62}`) still separates an ID from its values.
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
 
 An even run of quotes followed by whitespace up to the end of its line (`a ""`)
 is the empty reference, whatever later lines hold; an even run followed directly

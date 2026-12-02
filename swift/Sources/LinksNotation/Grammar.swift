@@ -129,6 +129,24 @@ final class Grammar {
         return max(0, spaces - base)
     }
 
+    private func isLineStart(_ offset: Int) -> Bool {
+        var before = offset
+        while before > 0 && (input[before - 1] == " " || input[before - 1] == "\t") {
+            before -= 1
+        }
+        return before == 0 || input[before - 1] == "\n" || input[before - 1] == "\r"
+    }
+
+    private func checkIndentationTab(at offset: Int) throws {
+        guard offset < input.count, input[offset] == "\t", isLineStart(offset) else { return }
+        var after = offset + 1
+        while after < input.count && (input[after] == " " || input[after] == "\t") { after += 1 }
+        guard after < input.count, input[after] != "\r", input[after] != "\n",
+            contextStack.isEmpty || input[after] != ")"
+        else { return }
+        throw GrammarFailure.syntax(offset: offset, message: "use spaces for indentation")
+    }
+
     // MARK: - Terminals
 
     private var atEnd: Bool { position >= input.count }
@@ -253,6 +271,7 @@ final class Grammar {
     //         / &{ remember the line is unreadable; false } .
     private func element() throws -> RawItem? {
         let start = position
+        try checkIndentationTab(at: start)
         if !unreadableLines.contains(lineKey(position)), var item = try anyLink() {
             try checkDepth(depth(), at: start)
             let saved = indentationStack
@@ -367,9 +386,18 @@ final class Grammar {
     private func nestedGroupBody() throws -> RawItem? {
         let start = position
         skipEmptyLines()
+        let inlineHead = position == start
         if let items = try links() {
             whiteSpace()
+            let close = position
             if match(")", Expect.closeParen) {
+                if inlineHead, !isLineStart(close), let head = items.first,
+                    head.id == nil, head.values != nil, let children = head.children, !children.isEmpty
+                {
+                    throw GrammarFailure.syntax(
+                        offset: close,
+                        message: "put the closing parenthesis on its own line for an indented group")
+                }
                 return RawItem(nested: items)
             }
         }
@@ -484,44 +512,13 @@ final class Grammar {
         return nil
     }
 
-    // simpleReference = &{ !prefix }
-    //   $(referenceSymbol (referenceSymbol / innerColons)*)
-    //
-    // A bare reference may hold colons between its characters, so `12:30`,
-    // `std::string` and `https://example.com/a#b` are each one reference
-    // (issue #444). A run of colons belongs to the reference only when a
-    // character that could start a bare reference follows it: `a: b`,
-    // `a:(b)`, `a:"b"` and `a:~1{62}` still separate an ID from its values.
+    // A bare colon always separates an ID from its values.
     private func simpleReference() -> String? {
         guard !hasReferenceLiteralPrefix(input, at: position) else { return nil }
         let start = position
         guard match(Expect.referenceSymbol, isReferenceSymbol) else { return nil }
-        while true {
-            if match(Expect.referenceSymbol, isReferenceSymbol) {
-                continue
-            }
-            if innerColonsFollow() {
-                while match(":", Expect.colon) {}
-                continue
-            }
-            break
-        }
-        var text = String.UnicodeScalarView()
-        text.append(contentsOf: input[start..<position])
-        return String(text)
-    }
-
-    // innerColons = &(":"+ !referenceLiteralPrefix bareReferenceStart) ":"+
-    //
-    // The lookahead, which records no failure: whether a run of colons starts
-    // here and a bare reference continues after it.
-    private func innerColonsFollow() -> Bool {
-        var after = position
-        while after < input.count && input[after] == ":" {
-            after += 1
-        }
-        return after > position && after < input.count && isBareReferenceStart(input[after])
-            && !hasReferenceLiteralPrefix(input, at: after)
+        while match(Expect.referenceSymbol, isReferenceSymbol) {}
+        return String(String.UnicodeScalarView(input[start..<position]))
     }
 
     // eol = __ (lineBreaks / eof / nestedGroupEnd)

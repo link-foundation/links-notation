@@ -109,6 +109,11 @@ FormatConfigBuilder& FormatConfigBuilder::prefer_inline(bool value) {
   return *this;
 }
 
+FormatConfigBuilder& FormatConfigBuilder::duplet(bool value) {
+  config_.duplet = value;
+  return *this;
+}
+
 FormatConfig FormatConfigBuilder::build() const { return config_; }
 
 std::string Link::get_values_string() const {
@@ -185,7 +190,38 @@ std::string Link::format(bool less_parentheses, bool compound) const {
   return less_parentheses && !needs_parentheses(*id) ? with_colon : "(" + with_colon + ")";
 }
 
+namespace {
+
+Link to_duplet(const Link& link) {
+  Link normalized(link.id, {});
+  normalized.from_path_combination = link.from_path_combination;
+  normalized.values.reserve(link.values.size());
+  for (const Link& value : link.values) normalized.values.push_back(to_duplet(value));
+  auto& values = normalized.values;
+  if (values.size() > 2) {
+    Link tail = std::move(values.back());
+    values.pop_back();
+    while (values.size() > 1) {
+      std::vector<Link> pair;
+      pair.reserve(2);
+      pair.push_back(std::move(values.back()));
+      pair.push_back(std::move(tail));
+      values.pop_back();
+      tail = Link(std::nullopt, std::move(pair));
+    }
+    values.push_back(std::move(tail));
+  }
+  return normalized;
+}
+
+}  // namespace
+
 std::string Link::format(const FormatConfig& config, bool compound) const {
+  if (config.duplet) {
+    FormatConfig layout = config;
+    layout.duplet = false;
+    return to_duplet(*this).format(layout, compound);
+  }
   if (values.empty()) return format(config.less_parentheses, compound);
 
   bool should_indent = config.should_indent_by_ref_count(values.size());

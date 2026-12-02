@@ -282,8 +282,17 @@ reference. Both are conservative: whitespace, colons, parentheses, quotes and a
 leading `#` are always quoted, so the result reads back as the same single
 reference wherever it is placed in a document, including the start of a line.
 
-A bare reference may hold colons between its characters (`12:30`,
-`std::string`), and an even run of quotes followed by whitespace never reaches
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
+
+Use `new FormatOptions({ duplet: true })` with `formatLinks` to right-nest
+lists of more than two values. Use `resolveReferences(links)` to turn a forest
+into a graph with ordered edges, including self-edges and cycles. See
+[duplet formatting](../docs/duplet-format.md) and
+[reference graph APIs](../docs/reference-graphs.md).
+
+An even run of quotes followed by whitespace never reaches
 past its line, so `a ""\nb ""` reads as `(a "")` and `(b "")`.
 
 `unescapeReference` decodes a complete serialized reference, including n-quote

@@ -70,7 +70,7 @@ final class BinaryTests: XCTestCase {
             "(\"\": () \"\" (b))",
             "a:\n  b\n  c",
             "\"#x\" \"λ😀\" \"007\" \"18446744073709551615\"",
-            "# comment\n(a # tail\n b)",
+            "# comment\n(a # tail\n b\n)",
         ] {
             let model = try Parser().parse(source)
             for external in [false, true] {

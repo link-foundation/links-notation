@@ -12,7 +12,7 @@ Java-реализация парсера Links Notation.
 <dependency>
     <groupId>io.github.link-foundation</groupId>
     <artifactId>links-notation</artifactId>
-    <version>0.32.0</version>
+    <version>0.33.0</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ Java-реализация парсера Links Notation.
 Добавьте зависимость в ваш `build.gradle`:
 
 ```groovy
-implementation 'io.github.link-foundation:links-notation:0.32.0'
+implementation 'io.github.link-foundation:links-notation:0.33.0'
 ```
 
 ### Локальная разработка
@@ -227,13 +227,13 @@ System.out.println(links.get(0).format(false)); // (value ((id 1) (label one)))
 
 ### Двоеточия внутри ссылок
 
-Двоеточие между символами ссылки без кавычек принадлежит ей, поэтому время,
-URL и составные имена не требуют кавычек. Двоеточие, за которым следует
-пробельный символ, скобка, кавычка или версионированный литерал, по-прежнему
-завершает ID:
+Двоеточие вне кавычек отделяет идентификатор от значений. `(owl:Class)`
+читается как `(owl: Class)`. Ссылку с двоеточием нужно взять в кавычки,
+например `'owl:Class'`, `'12:30'`, `'std::string'` или `'https://example.com/a#b'`.
 
 ```java
-List<Link> links = new Parser().parse("time 12:30\nurl https://example.com/a#b\nstd::string: type\n");
+List<Link> links = new Parser().parse(
+    "time '12:30'\nurl 'https://example.com/a#b'\n'std::string': type\n");
 System.out.println(Link.formatLinks(links));
 // (time '12:30')
 // (url 'https://example.com/a#b')

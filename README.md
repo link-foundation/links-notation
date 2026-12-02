@@ -220,17 +220,18 @@ itself. Every implementation exposes that quoting as `quoteReference` and
 
 #### Colons inside references
 
-A colon between two characters of a reference belongs to it, so `12:30`,
-`std::string` and `https://example.com/a` are single references and need no
-quotes. A colon names a link only where no reference character follows it:
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
 
-```lino
-time: 12:30
-a:b: c
-```
+IDs are single strings. Use `'a b': c d` for the ID `a b`. Indent content
+with spaces. Start a parenthesized indented body on the next line or put the closing
+delimiter on its own line. A line-leading `#` starts a comment, so quote
+a name like `'#tag'` in that position. `//` is ordinary reference text.
 
-reads as `(time: 12:30)` and `(a:b: c)`, while `a: b`, `a:(b c)`, `a:"b"` and
-`a:~1{62}` are still links with the ID `a`.
+See the [grammar specification](docs/grammar/grammar.lino),
+[duplet formatting](docs/duplet-format.md), and
+[reference graph APIs](docs/reference-graphs.md).
 
 #### Empty quote pairs
 
@@ -360,16 +361,16 @@ All ten language implementations (C#, JavaScript, Rust, Python, Go, Java, PHP, C
 <!-- test-counts:start -->
 | Language | Tests | Test categories |
 | --- | --- | --- |
-| Python | 310 | 31 |
-| JavaScript | 378 | 37 |
-| Rust | 456 | 35 |
-| C# | 353 | 33 |
-| Go | 189 | 23 |
-| Java | 242 | 22 |
-| PHP | 293 | 29 |
-| C++ | 408 | 35 |
-| Swift | 376 | 38 |
-| Kotlin | 385 | 36 |
+| Python | 304 | 31 |
+| JavaScript | 379 | 38 |
+| Rust | 452 | 36 |
+| C# | 349 | 33 |
+| Go | 184 | 23 |
+| Java | 236 | 22 |
+| PHP | 289 | 29 |
+| C++ | 402 | 35 |
+| Swift | 371 | 38 |
+| Kotlin | 380 | 36 |
 <!-- test-counts:end -->
 
 The table is written by `scripts/create-test-case-comparison.mjs`, which reads the test files

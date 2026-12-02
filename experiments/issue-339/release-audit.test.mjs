@@ -134,6 +134,36 @@ test("exact Central artifacts verify even while the parent directory is absent",
     ).failures,
     0,
   ));
+test("a missing GitHub release is actionable on main and visible on a PR", async () => {
+  const fetcher = mockFetch((url) =>
+    url.endsWith("/releases/tags/kotlin_1.2.3")
+      ? new Response(null, { status: 404 })
+      : null,
+  );
+  for (const expectPublished of [false, true]) {
+    const lines = [];
+    const result = await audit({
+      versions,
+      fetcher,
+      expectPublished,
+      log: (line) => lines.push(line),
+    });
+    const kotlin = result.findings.find((item) => item.language === "kotlin");
+    assert.equal(result.failures, expectPublished ? 1 : 0);
+    assert.equal(kotlin.published, true);
+    assert.equal(kotlin.release, false);
+    assert.ok(
+      lines.some((line) =>
+        line.startsWith(
+          expectPublished
+            ? "::error::kotlin: registry version 1.2.3 has no GitHub release kotlin_1.2.3. To complete delivery,"
+            : "::notice::kotlin: registry version 1.2.3 has no GitHub release kotlin_1.2.3",
+        ),
+      ),
+    );
+  }
+});
+
 test("an unpublished PR version is expected", async () =>
   assert.equal(
     (
@@ -144,7 +174,7 @@ test("an unpublished PR version is expected", async () =>
     ).failures,
     0,
   ));
-test("a missing release for an existing package fails even on PRs", async () =>
+test("main rejects missing GitHub release or tag verification", async () =>
   assert.equal(
     (
       await run(
@@ -153,7 +183,6 @@ test("a missing release for an existing package fails even on PRs", async () =>
             ? new Response("", { status: 404 })
             : null,
         ),
-        false,
       )
     ).failures,
     10,

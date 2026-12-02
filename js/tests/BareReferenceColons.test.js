@@ -1,58 +1,106 @@
-// Issue #444: colons inside a bare reference.
-//
-// A run of colons between two characters of a bare reference belongs to the
-// reference, so times, URLs and qualified names need no quotes. A colon that is
-// followed by whitespace, a parenthesis, a quote or a versioned literal still
-// separates an ID from its values, and a bare reference never starts or ends
-// with a colon.
-
-import { test, expect } from 'bun:test';
-import { Parser, ParseError, formatLinks } from '../src/index.js';
+import { expect, test } from 'bun:test';
+import { readFileSync } from 'node:fs';
+import { URL } from 'node:url';
+import {
+  FormatOptions,
+  Link,
+  ParseError,
+  Parser,
+  StreamParser,
+  formatLinks,
+} from '../src/index.js';
 
 const parser = new Parser();
-const tree = (links) =>
-  links.map((link) => [link.id, ...tree(link.values ?? [])]);
-const parses = (document) => JSON.stringify(tree(parser.parse(document)));
-const same = (document, expected) =>
-  expect(parses(document)).toBe(parses(expected));
+const render = (source) => formatLinks(parser.parse(source));
 
-test('a time is one reference', () => {
-  same('time 12:30\n', "time '12:30'\n");
-  same('root:\n  time 12:30\n', "root:\n  time '12:30'\n");
+test('a bare colon always separates an ID and its values', () => {
+  expect(render('(owl:Class)\nowl:Class')).toBe('(owl: Class)\n(owl: Class)');
+  expect(render('a: b\na:"b"\na:(b c)\na:~1{62}\na :b')).toBe(
+    '(a: b)\n(a: b)\n(a: (b c))\n(a: b)\n(a: b)'
+  );
+  const cst = parser.parseCst('(owl:Class)');
+  expect(cst.tokens().map(({ kind, text }) => [kind, text])).toEqual([
+    ['open_paren', '('],
+    ['reference', 'owl'],
+    ['colon', ':'],
+    ['reference', 'Class'],
+    ['close_paren', ')'],
+  ]);
 });
 
-test('a URL is one reference', () => {
-  same('url https://example.com/a#b\n', "url 'https://example.com/a#b'\n");
+test('quote a colon-bearing name, URL or time', () => {
+  expect(
+    render("'owl:Class': 'rdfs:Class' \"owl:Class\" `other:name` ~1{613a62}")
+  ).toBe("('owl:Class': 'rdfs:Class' 'owl:Class' 'other:name' 'a:b')");
+  expect(
+    render("url 'https://example.com/a#b'\ntime '12:30'\ntype 'std::string'")
+  ).toBe(
+    "(url 'https://example.com/a#b')\n(time '12:30')\n(type 'std::string')"
+  );
+  expect(render("'a b': c d")).toBe("('a b': c d)");
 });
 
-test('a qualified name is one reference', () => {
-  same('type std::string\n', "type 'std::string'\n");
+test.each([
+  'owl:Class: rdfs:Class owl:Class',
+  'a: b:c',
+  'time 12:30',
+  'std::string',
+  '(a b): c d',
+  ': a',
+  'stage: rust: nextest',
+  'x:\n\tand\n\t\ta x\n\t\tb x\n',
+  'x:\n \tchild\n',
+  'a: (b\n  c)\n',
+])(
+  'rejects ambiguous or invalid syntax %j in all parser entry points',
+  (input) => {
+    expect(() => parser.parse(input)).toThrow(ParseError);
+    expect(() => parser.parseCst(input)).toThrow(ParseError);
+    expect(() => parser.parseGroups(input)).toThrow(ParseError);
+    expect(() => new StreamParser().end(input)).toThrow();
+  }
+);
+
+test('explicit blocks and inline tabs remain meaningful', () => {
+  expect(render('a: (\n  b\n    c\n)')).toBe('(a: ((b) ((b) (c))))');
+  expect(render('a: (b c)')).toBe('(a: (b c))');
+  expect(render('a:\n\t# comment\n\t\n  b\tc')).toBe('(a: (b c))');
+  expect(render("a: 'b\n\tc'")).toBe('(a: ~1{620a0963})');
 });
 
-test('an ID may hold a colon', () => {
-  same('a:b: c\n', "'a:b': c\n");
-  same('(a:b: c)', "('a:b': c)");
-  same('a:b\n', "'a:b'\n");
+test('duplet formatting is recursive, ordered, and opt-in', () => {
+  const forest = parser.parse('id: a b c d (nested: x y z)\nu: a\np: a b');
+  const normal = '(id: a (b (c (d (nested: x (y z))))))\n(u: a)\n(p: a b)';
+  const options = new FormatOptions({ duplet: true });
+  expect(formatLinks(forest, options)).toBe(normal);
+  expect(formatLinks(parser.parse(normal), options)).toBe(normal);
+  expect(formatLinks(forest)).toBe(
+    '(id: a b c d (nested: x y z))\n(u: a)\n(p: a b)'
+  );
 });
 
-test('a colon before a value that cannot continue a reference separates', () => {
-  same('a: b\n', '(a: b)');
-  same('a:"b c"\n', "(a: 'b c')");
-  same("a:'b'\n", '(a: b)');
-  same('a:(b c)\n', '(a: (b c))');
-  same('a:~1{62}\n', '(a: b)');
-  same('a :b\n', '(a: b)');
+test('duplet formatting rejects a cyclic in-memory tree', () => {
+  const cyclic = new Link(null, []);
+  cyclic.values.push(cyclic);
+  expect(() =>
+    formatLinks([cyclic], new FormatOptions({ duplet: true }))
+  ).toThrow(/graph edges/);
 });
 
-test('a value of the link may hold a colon', () => {
-  same('a: b:c\n', "(a: 'b:c')");
-});
+test('the normative grammar reads as versioned LiNo data', () => {
+  const spec = readFileSync(
+    new URL('../../docs/grammar/grammar.lino', import.meta.url),
+    'utf8'
+  );
+  const version = JSON.parse(
+    readFileSync(new URL('../package.json', import.meta.url), 'utf8')
+  ).version;
+  const [grammar] = parser.parse(spec);
+  const fields = new Map(grammar.values.map((link) => [link.id, link.values]));
 
-test('a second ID on a line is still an error', () => {
-  expect(() => parser.parse('stage: rust: nextest\n')).toThrow(ParseError);
-  expect(() => parser.parse(': a\n')).toThrow(ParseError);
-});
-
-test('a reference with colons is written with quotes', () => {
-  expect(formatLinks(parser.parse('time 12:30\n'))).toBe("(time '12:30')");
+  expect(grammar.id).toBe('grammar');
+  expect(fields.get('version')[0].id).toBe(version);
+  expect(fields.get('status')[0].id).toBe('normative');
+  expect(fields.has('reference_symbol')).toBe(true);
+  expect(fields.has('comment_start')).toBe(true);
 });

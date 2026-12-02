@@ -52,7 +52,7 @@ def test_shared_vectors():
         '("": () "" (b))',
         "a:\n  b\n  c",
         '"#x" "λ😀" "007" "18446744073709551615"',
-        "# comment\n(a # tail\n b)",
+        "# comment\n(a # tail\n b\n)",
     ],
 )
 def test_native_text_model_round_trip(source):

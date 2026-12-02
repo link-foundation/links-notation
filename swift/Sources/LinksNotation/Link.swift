@@ -85,7 +85,21 @@ public struct Link: Hashable, Sendable {
     /// `Link.format(new FormatOptions(...))` of the JavaScript package
     /// writes it.
     public func format(options: FormatOptions) -> String {
-        format(options, isCompoundValue: false)
+        let link = options.duplet ? toDuplet() : self
+        return link.format(options, isCompoundValue: false)
+    }
+
+    private func toDuplet() -> Link {
+        var normalized = self
+        normalized.values = values.map { $0.toDuplet() }
+        if normalized.values.count > 2 {
+            var tail = normalized.values.removeLast()
+            while normalized.values.count > 1 {
+                tail = Link(values: [normalized.values.removeLast(), tail])
+            }
+            normalized.values.append(tail)
+        }
+        return normalized
     }
 
     func format(_ lessParentheses: Bool, isCompoundValue: Bool) -> String {

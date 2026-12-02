@@ -16,6 +16,7 @@ package io.github.linkfoundation.linksnotation
  * @property indentString What an indented value starts with.
  * @property preferInline Keep links inline even when a limit says to indent
  *   them; set it to false for the limits to take effect.
+ * @property duplet Right-nest value lists longer than two.
  */
 data class FormatOptions(
     val lessParentheses: Boolean = false,
@@ -25,6 +26,7 @@ data class FormatOptions(
     val groupConsecutive: Boolean = false,
     val indentString: String = "  ",
     val preferInline: Boolean = true,
+    val duplet: Boolean = false,
 ) {
     /** Whether [line] is long enough to be indented. */
     fun shouldIndentByLength(line: String): Boolean = indentLongLines && line.length > maxLineLength

@@ -1,8 +1,11 @@
 package io.github.linkfoundation.linksnotation;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Objects;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 /**
@@ -215,10 +218,8 @@ public class Link {
    * is; anything else is quoted, or written as a versioned literal when it is empty or holds a
    * control character.
    *
-   * <p>The answer is deliberately conservative, so the text also reads back with releases older
-   * than the one that made bare {@code 12:30} and {@code tag #release} legal (issue #444): a colon,
-   * a whitespace character, a parenthesis, a quote, and a {@code #} that starts the text still ask
-   * for quotes.
+   * <p>Conservative quoting preserves the reference in any position, including at the beginning of
+   * a line.
    *
    * <pre>{@code
    * Link.quoteReference("plain");     // plain
@@ -306,6 +307,40 @@ public class Link {
    */
   public String format(boolean lessParentheses) {
     return format(lessParentheses, false);
+  }
+
+  /** Format this link using the specified parentheses and duplet options. */
+  public String format(FormatOptions options) {
+    Link link =
+        options.duplet() ? toDuplet(Collections.newSetFromMap(new IdentityHashMap<>())) : this;
+    return link.format(options.lessParentheses());
+  }
+
+  private Link toDuplet(Set<Link> ancestors) {
+    if (values.isEmpty()) {
+      return this;
+    }
+    if (!ancestors.add(this)) {
+      throw new IllegalArgumentException("Duplet formatting requires an acyclic link tree");
+    }
+    List<Link> normalized = new ArrayList<>(values.size());
+    try {
+      for (Link value : values) {
+        normalized.add(value.toDuplet(ancestors));
+      }
+    } finally {
+      ancestors.remove(this);
+    }
+    if (normalized.size() > 2) {
+      Link tail = normalized.get(normalized.size() - 1);
+      for (int index = normalized.size() - 2; index > 0; index--) {
+        tail = new Link(null, List.of(normalized.get(index), tail));
+      }
+      normalized = List.of(normalized.get(0), tail);
+    }
+    Link link = new Link(id, normalized);
+    link.isFromPathCombination = isFromPathCombination;
+    return link;
   }
 
   /**
@@ -426,5 +461,13 @@ public class Link {
     return links.stream()
         .map(link -> link.format(lessParentheses))
         .collect(Collectors.joining("\n"));
+  }
+
+  /** Format a document using the specified parentheses and duplet options. */
+  public static String formatLinks(List<Link> links, FormatOptions options) {
+    if (links == null || links.isEmpty()) {
+      return "";
+    }
+    return links.stream().map(link -> link.format(options)).collect(Collectors.joining("\n"));
   }
 }
