@@ -20,6 +20,13 @@ namespace Link.Foundation.Links.Notation
         /// <returns>Formatted string representation.</returns>
         public static string FormatWithOptions<TLinkAddress>(this Link<TLinkAddress> link, FormatOptions options)
         {
+            return options.Duplet
+                ? FormatLink(ToDuplet(link, new HashSet<IList<Link<TLinkAddress>>>(ReferenceEqualityComparer.Instance)), options)
+                : FormatLink(link, options);
+        }
+
+        private static string FormatLink<TLinkAddress>(Link<TLinkAddress> link, FormatOptions options)
+        {
             // Empty link
             if (link.Id == null && (link.Values == null || link.Values.Count == 0))
             {
@@ -92,6 +99,32 @@ namespace Link.Foundation.Links.Notation
             return options.LessParentheses && !NeedsParentheses(link.Id?.ToString()) ?
                 withColon :
                 $"({withColon})";
+        }
+
+        private static Link<string> ToDuplet<T>(Link<T> link, HashSet<IList<Link<T>>> ancestors)
+        {
+            // The output uses textual IDs, and a synthetic pair must have no ID even if T is a value type.
+            var id = link.Id?.ToString();
+            if (link.Values == null || link.Values.Count == 0)
+            {
+                return new Link<string>(id, null);
+            }
+            if (!ancestors.Add(link.Values))
+            {
+                throw new ArgumentException("Duplet formatting requires an acyclic link tree");
+            }
+            var values = link.Values.Select(value => ToDuplet(value, ancestors)).ToArray();
+            ancestors.Remove(link.Values);
+            if (values.Length > 2)
+            {
+                var tail = values[values.Length - 1];
+                for (var index = values.Length - 2; index > 0; index--)
+                {
+                    tail = new Link<string>(new[] { values[index], tail });
+                }
+                values = new[] { values[0], tail };
+            }
+            return new Link<string>(id, values);
         }
 
         /// <summary>

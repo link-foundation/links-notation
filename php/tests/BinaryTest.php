@@ -78,7 +78,7 @@ class BinaryTest extends TestCase
             '("": () "" (b))',
             "a:\n  b\n  c",
             '"#x" "λ😀" "007" "18446744073709551615"',
-            "# comment\n(a # tail\n b)",
+            "# comment\n(a # tail\n b\n)",
         ];
         foreach ($cases as $source) {
             $model = new Parser()->parse($source);

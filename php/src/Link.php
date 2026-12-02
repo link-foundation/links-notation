@@ -187,11 +187,8 @@ class Link
      * else is quoted, or written as a versioned literal when it is empty or
      * holds a control character, and null gives ''.
      *
-     * The answer is deliberately conservative, so the text also reads back
-     * with releases older than the one that made bare `12:30` and
-     * `tag #release` legal (issue #444): a colon, a whitespace character, a
-     * parenthesis, a quote, and a `#` that starts the text still ask for
-     * quotes. `plain` gives `plain`, `has space` gives `'has space'`,
+     * Conservative quoting preserves the reference in any position,
+     * including at the beginning of a line. `plain` gives `plain`, `has space` gives `'has space'`,
      * `#release` gives `'#release'` and '' gives `~1{}`.
      */
     public static function quoteReference(?string $reference): string
@@ -249,7 +246,10 @@ class Link
     public function format(bool|FormatConfig $lessParentheses = false, bool $isCompoundValue = false): string
     {
         if ($lessParentheses instanceof FormatConfig) {
-            return $this->formatWithConfig($lessParentheses, $isCompoundValue);
+            $ancestors = [];
+            $link = $lessParentheses->duplet ? $this->toDuplet($ancestors) : $this;
+
+            return $link->formatWithConfig($lessParentheses, $isCompoundValue);
         }
 
         // Empty link
@@ -338,6 +338,38 @@ class Link
     /**
      * Format the link using a FormatConfig object.
      */
+    /** @param array<int, true> $ancestors */
+    private function toDuplet(array &$ancestors): Link
+    {
+        if (!$this->values) {
+            return $this;
+        }
+        $identity = spl_object_id($this);
+        if (isset($ancestors[$identity])) {
+            throw new \InvalidArgumentException('Duplet formatting requires an acyclic link tree');
+        }
+        $ancestors[$identity] = true;
+        $values = [];
+        try {
+            foreach ($this->values as $value) {
+                $values[] = $value->toDuplet($ancestors);
+            }
+        } finally {
+            unset($ancestors[$identity]);
+        }
+        if (count($values) > 2) {
+            $tail = array_pop($values);
+            while (count($values) > 1) {
+                $tail = new Link(null, [array_pop($values), $tail]);
+            }
+            $values[] = $tail;
+        }
+        $link = new Link($this->id, $values);
+        $link->isFromPathCombination = $this->isFromPathCombination;
+
+        return $link;
+    }
+
     private function formatWithConfig(FormatConfig $config, bool $isCompoundValue = false): string
     {
         // Empty link

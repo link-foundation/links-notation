@@ -29,7 +29,6 @@ class Parser
     public const DEFAULT_MAX_DEPTH = 64;
 
     /** What cannot start a bare reference after colons inside one (issue #444). */
-    private const NOT_AFTER_INNER_COLONS = " \t\n\r(:)\"'`";
 
     /** @var int Maximum input size in bytes. */
     public int $maxInputSize;
@@ -476,7 +475,15 @@ class Parser
             return null;
         }
 
-        $contentOffset = $this->lineOffsets[$this->pos] + strlen($line) - strlen(ltrim($line));
+        $lineOffset = $this->lineOffsets[$this->pos];
+        if ($line[$rawIndent] === "\t" && ($lineOffset === 0 || $this->source[$lineOffset - 1] !== '(')) {
+            throw ParseException::syntax(
+                $this->source,
+                $lineOffset + $rawIndent,
+                'Tab indentation is forbidden; use spaces'
+            );
+        }
+        $contentOffset = $lineOffset + strlen($line) - strlen(ltrim($line));
         $this->pos++;
 
         // Try to parse the line
@@ -553,24 +560,20 @@ class Parser
             return $this->parseParenthesized(substr($content, 1, -1), $offset);
         }
 
-        // Try indented id syntax: id:
-        if (str_ends_with($content, ':')) {
-            return $this->readReference(substr($content, 0, -1), $offset) + [
-                'values' => [],
-                'is_indented_id' => true,
-            ];
-        }
-
-        // Try single-line link: id: values
         $colonPos = $this->findColonOutsideQuotes($content, $offset);
         if ($colonPos >= 0) {
-            $idPart = substr($content, 0, $colonPos);
+            $idPart = trim(substr($content, 0, $colonPos));
+            [$end] = $this->extractNextValue($idPart, 0, $offset);
+            if (str_starts_with($idPart, '(') || $end !== strlen($idPart)) {
+                throw ParseException::syntax($this->source, $offset, "Expected a single reference before ':'");
+            }
             $afterColon = substr($content, $colonPos + 1);
             $valuesPart = trim($afterColon);
             $valuesOffset = $offset + $colonPos + 1 + strlen($afterColon) - strlen(ltrim($afterColon));
 
             return $this->readReference($idPart, $offset) + [
                 'values' => $this->parseValues($valuesPart, $valuesOffset),
+                'is_indented_id' => $valuesPart === '',
             ];
         }
 
@@ -592,7 +595,22 @@ class Parser
     {
         $this->checkDepth($this->depth + 1, $offset);
 
-        return ['nested' => $this->parseNestedDocument($inner, $offset + 1)];
+        $nested = $this->parseNestedDocument($inner, $offset + 1);
+        $head = $nested[0] ?? [];
+        $layout = trim($inner, " \t");
+        if (
+            !isset($head['id']) && !isset($head['nested'])
+            && !empty($head['children']) && !str_contains("\r\n", $layout[0])
+            && !str_contains("\r\n", $layout[strlen($layout) - 1])
+        ) {
+            throw ParseException::syntax(
+                $this->source,
+                $offset + strlen($inner) + 1,
+                'Ambiguous group continuation; put the closing parenthesis on its own line'
+            );
+        }
+
+        return ['nested' => $nested];
     }
 
     /**
@@ -690,10 +708,7 @@ class Parser
      * because it's inside the second parenthesized expression. $text starts at
      * $offset in the document.
      *
-     * Colons inside a bare reference (see innerColonsEnd()) belong to it, so
-     * `12:30` holds no colon and `a:b: c` has the ID `a:b` (issue #444). A
-     * delimited reference or a versioned literal is skipped only where a token
-     * starts, as the grammar reads one.
+     * Delimited references are skipped where a token starts.
      */
     private function findColonOutsideQuotes(string $text, int $offset): int
     {
@@ -706,11 +721,6 @@ class Parser
         while ($i < $length) {
             $char = $text[$i];
             if ($char === ':') {
-                $after = $inBareReference ? self::innerColonsEnd($text, $i) : -1;
-                if ($after >= 0) {
-                    $i = $after;
-                    continue;
-                }
                 if ($parenDepth === 0) {
                     // Only return colon if it's outside quotes AND at parenthesis depth 0
                     return $i;
@@ -741,31 +751,6 @@ class Parser
     }
 
     /**
-     * Find where the run of colons at $start of $text ends when it belongs to
-     * the bare reference written before it: a character that could start a
-     * bare reference follows the run, and no versioned literal does. So
-     * `12:30`, `std::string` and `https://x/y` are one reference each, while
-     * `a: b`, `a:(b)`, `a:"b"` and `a:~1{62}` separate an ID from its values
-     * (issue #444).
-     *
-     * @return int The position right after the colons, or -1 when they end
-     *             the reference
-     */
-    public static function innerColonsEnd(string $text, int $start): int
-    {
-        $after = $start + strspn($text, ':', $start);
-        if (
-            $after >= strlen($text)
-            || str_contains(self::NOT_AFTER_INNER_COLONS, $text[$after])
-            || ReferenceLiteral::hasPrefix($text, $after)
-        ) {
-            return -1;
-        }
-
-        return $after;
-    }
-
-    /**
      * Parse a space-separated list of values, which starts at $offset.
      *
      * @return array<int, array<string, mixed>>
@@ -789,6 +774,13 @@ class Parser
                 break;
             }
 
+            if ($text[$i] === ':') {
+                throw ParseException::syntax(
+                    $this->source,
+                    $offset + $i,
+                    "Unexpected ':' in values; quote references containing colons"
+                );
+            }
             // Try to extract the next value
             [$valueEnd, $valueText] = $this->extractNextValue($text, $i, $offset);
             if ($valueText !== '' && trim($valueText) !== '') {
@@ -847,7 +839,7 @@ class Parser
         // tried above, so a quote here is an ordinary character of a bare
         // reference and does not hide the spaces after it: ('x y) is the two
         // references 'x and y, as in every other implementation.
-        $i = $start + strcspn($text, ' ', $start);
+        $i = $start + strcspn($text, " \t\r\n:", $start);
 
         return [$i, substr($text, $start, $i - $start)];
     }

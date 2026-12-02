@@ -290,12 +290,6 @@ func stripComments(_ document: [Unicode.Scalar]) -> [Unicode.Scalar] {
 /// versioned literal: the places the grammar reads a reference from.
 let tokenSeparators: [Unicode.Scalar] = [" ", "\t", "\n", "\r", "(", ":", ")"]
 
-/// `[^ \t\n\r(:)"'\`]`: what may start a bare reference, and so continue one
-/// after a run of colons inside it (issue #444).
-func isBareReferenceStart(_ scalar: Unicode.Scalar) -> Bool {
-    !tokenSeparators.contains(scalar) && !quoteScalars.contains(scalar)
-}
-
 /// Where the versioned literal `~<digits>{<payload>}` that starts at `start`
 /// ends, or `nil` when none starts there.
 func referenceLiteralEnd(_ text: [Unicode.Scalar], _ start: Int) -> Int? {

@@ -4,15 +4,15 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0760a59285127df1e33db476d362b68b",
+    "content-hash": "4e039e5038a03440a9894a70055c2c8e",
     "packages": [
         {
             "name": "link-foundation/links-notation",
-            "version": "0.32.0",
+            "version": "0.33.0",
             "dist": {
                 "type": "path",
                 "url": "../../php",
-                "reference": "6161760ed1ea5a6df4446573afaf6f39a491ba40"
+                "reference": "fe82dace4c280998da1d12c51465dfb4d08f8e4c"
             },
             "require": {
                 "ext-mbstring": "*",

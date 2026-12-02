@@ -73,12 +73,11 @@ class CstTest {
     }
 
     @Test
-    fun aBareReferenceHoldsItsInnerColons() {
-        // Issue #444: colons a bare-reference character follows are part of it.
-        val cst = Parser().parseCst("time 12:30\na:b: c")
-        assertEquals("time 12:30\na:b: c", cst.toString())
+    fun unquotedColonSeparatesReferences() {
+        val cst = Parser().parseCst("time '12:30'\na:b")
+        assertEquals("time '12:30'\na:b", cst.toString())
         val references = cst.tokens().filter { it.kind == CstKind.REFERENCE }.map { it.toString() }
-        assertEquals(listOf("time", "12:30", "a:b", "c"), references)
+        assertEquals(listOf("time", "'12:30'", "a", "b"), references)
     }
 
     @Test

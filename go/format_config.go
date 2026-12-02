@@ -19,6 +19,9 @@ type FormatConfig struct {
 
 	// GroupConsecutive groups consecutive links with the same ID.
 	GroupConsecutive bool
+
+	// Duplet right-nests value lists longer than two.
+	Duplet bool
 }
 
 // DefaultFormatConfig returns a FormatConfig with default values.

@@ -17,6 +17,8 @@ public struct FormatOptions: Sendable, Equatable {
     /// Keep links on one line even past the thresholds above; set it to
     /// `false` to let the thresholds indent links.
     public var preferInline: Bool
+    /// Right-nest value lists longer than two.
+    public var duplet: Bool
 
     public init(
         lessParentheses: Bool = false,
@@ -25,7 +27,8 @@ public struct FormatOptions: Sendable, Equatable {
         maxInlineRefs: Int? = nil,
         groupConsecutive: Bool = false,
         indentString: String = "  ",
-        preferInline: Bool = true
+        preferInline: Bool = true,
+        duplet: Bool = false
     ) {
         self.lessParentheses = lessParentheses
         self.maxLineLength = maxLineLength
@@ -34,6 +37,7 @@ public struct FormatOptions: Sendable, Equatable {
         self.groupConsecutive = groupConsecutive
         self.indentString = indentString
         self.preferInline = preferInline
+        self.duplet = duplet
     }
 
     /// Whether a line is long enough to be indented: only with

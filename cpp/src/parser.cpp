@@ -121,6 +121,11 @@ class Grammar {
     return position;
   }
 
+  bool is_line_start(std::size_t position) const {
+    while (position > 0 && is_horizontal_whitespace(at(position - 1))) --position;
+    return position == 0 || at(position - 1) == '\n' || at(position - 1) == '\r';
+  }
+
   std::size_t whitespace(std::size_t position) const {
     while (!at_end(position) && is_whitespace_byte(document_[position])) ++position;
     return position;
@@ -230,21 +235,8 @@ class Grammar {
       out = std::move(reading->value);
       return ok_at(input + reading->length);
     }
-    // A bare reference never starts with a colon, and a run of colons inside
-    // one belongs to it only when the reference goes on after the run
-    // (issue #444). The test reads ahead without recording any expectation,
-    // so a colon that ends the reference never moves the position or the
-    // expected tokens a parse error reports.
     std::size_t end = input;
-    while (!at_end(end)) {
-      if (is_reference_byte(document_[end])) {
-        ++end;
-        continue;
-      }
-      const auto inner = end > input ? detail::inner_colons_end(document_, end) : std::nullopt;
-      if (!inner) break;
-      end = *inner;
-    }
+    while (!at_end(end) && is_reference_byte(document_[end])) ++end;
     if (end > input) {
       out.assign(document_.substr(input, end - input));
       return ok_at(end);
@@ -384,10 +376,19 @@ class Grammar {
 
   Step nested_group_body(std::size_t input, RawLink& out) {
     std::vector<RawLink> body;
-    const Step read = links(skip_empty_lines(input), body);
+    const auto body_start = skip_empty_lines(input);
+    const Step read = links(body_start, body);
     if (read.ok()) {
-      const Step close = closing_parenthesis(whitespace(read.at));
-      if (close.ok()) out = RawLink::group(std::move(body));
+      const auto closing = whitespace(read.at);
+      const Step close = closing_parenthesis(closing);
+      if (close.ok()) {
+        const auto& head = body.front();
+        if (body_start == input && !is_line_start(closing) && !head.id && !head.is_nested && !head.children.empty()) {
+          expected_at(closing, "the closing parenthesis on its own line for an indented group");
+          return failure_at(closing);
+        }
+        out = RawLink::group(std::move(body));
+      }
       return close;
     }
     if (read.status == Status::failure) return read;
@@ -483,6 +484,13 @@ class Grammar {
   }
 
   Step element(std::size_t input, RawLink& out) {
+    if (at(input) == '\t' && is_line_start(input)) {
+      const auto after = horizontal_whitespace(input);
+      if (!at_end(after) && !strip_line_ending(after) && !(inside_nested_context() && at(after) == ')')) {
+        expected_at(input, "spaces for indentation");
+        return failure_at(input);
+      }
+    }
     RawLink link;
     const Step read = any_link(input, link);
     if (!read.ok()) return read;

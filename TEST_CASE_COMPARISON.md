@@ -18,16 +18,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 
 | Language | Total Tests | Test Categories |
 |----------|-------------|----------------|
-| Python | 310 | 31 |
-| JavaScript | 378 | 37 |
-| Rust | 456 | 35 |
-| C# | 353 | 33 |
-| Go | 189 | 23 |
-| Java | 242 | 22 |
-| PHP | 293 | 29 |
-| C++ | 408 | 35 |
-| Swift | 376 | 38 |
-| Kotlin | 385 | 36 |
+| Python | 304 | 31 |
+| JavaScript | 379 | 38 |
+| Rust | 452 | 36 |
+| C# | 349 | 33 |
+| Go | 184 | 23 |
+| Java | 236 | 22 |
+| PHP | 289 | 29 |
+| C++ | 402 | 35 |
+| Swift | 371 | 38 |
+| Kotlin | 380 | 36 |
 
 ---
 
@@ -75,23 +75,20 @@ Go keeps most of its tests in a single file rather than one file per category, s
 
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
 |-----------|---|---|---|---|---|---|---|---|---|---|
-| a colon before a value that cannot continue a reference separates | [✅](python/tests/test_bare_reference_colons.py#L40) | [✅](js/tests/BareReferenceColons.test.js#L38) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L68) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L61) | [✅](go/bare_reference_colons_test.go#L41) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L51) | [✅](php/tests/BareReferenceColonsTest.php#L68) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L43) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L39) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L49) |
-| an id may hold a colon | [✅](python/tests/test_bare_reference_colons.py#L34) | [✅](js/tests/BareReferenceColons.test.js#L32) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L61) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L53) | [✅](go/bare_reference_colons_test.go#L35) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L44) | [✅](php/tests/BareReferenceColonsTest.php#L61) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L37) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L33) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L42) |
-| a qualified name is one reference | [✅](python/tests/test_bare_reference_colons.py#L30) | [✅](js/tests/BareReferenceColons.test.js#L28) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L56) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L47) | [✅](go/bare_reference_colons_test.go#L31) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L39) | [✅](php/tests/BareReferenceColonsTest.php#L56) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L35) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L29) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L39) |
-| a reference after a delimited reference or a literal does not take the colon | [✅](python/tests/test_bare_reference_colons.py#L53) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| a reference with colons is written with quotes | [✅](python/tests/test_bare_reference_colons.py#L69) | [✅](js/tests/BareReferenceColons.test.js#L56) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L92) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L85) | [✅](go/bare_reference_colons_test.go#L54) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L66) | [✅](php/tests/BareReferenceColonsTest.php#L91) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L59) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L57) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L68) |
-| a second  i d on a line is still an error | ❌ | [✅](js/tests/BareReferenceColons.test.js#L51) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L83) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L78) | ❌ | ❌ | ❌ | [✅](cpp/tests/bare_reference_colons_tests.cpp#L54) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L52) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L62) |
-| a time is one reference | [✅](python/tests/test_bare_reference_colons.py#L21) | [✅](js/tests/BareReferenceColons.test.js#L19) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L42) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L34) | [✅](go/bare_reference_colons_test.go#L22) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L28) | [✅](php/tests/BareReferenceColonsTest.php#L45) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L26) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L20) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L30) |
-| a url is one reference | [✅](python/tests/test_bare_reference_colons.py#L26) | [✅](js/tests/BareReferenceColons.test.js#L24) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L48) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L41) | [✅](go/bare_reference_colons_test.go#L27) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L34) | [✅](php/tests/BareReferenceColonsTest.php#L51) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L31) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L25) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L36) |
-| a value of the link may hold a colon | [✅](python/tests/test_bare_reference_colons.py#L49) | [✅](js/tests/BareReferenceColons.test.js#L47) | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L78) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L72) | [✅](go/bare_reference_colons_test.go#L50) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L61) | [✅](php/tests/BareReferenceColonsTest.php#L78) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L52) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L48) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L59) |
-| the concrete syntax tree keeps inner colons in the reference | [✅](python/tests/test_bare_reference_colons.py#L58) | ❌ | ❌ | ❌ | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L79) | ❌ | ❌ | ❌ | ❌ |
-| the concrete syntax tree keeps the colons in the reference | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](php/tests/BareReferenceColonsTest.php#L83) | ❌ | ❌ | ❌ |
-| the concrete syntax tree reads colons inside a reference as the parser does | ❌ | ❌ | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L100) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| the cst reads colons inside a reference as part of it | ❌ | ❌ | ❌ | ❌ | [✅](go/bare_reference_colons_test.go#L60) | ❌ | ❌ | ❌ | ❌ | ❌ |
-| the readme example reads times urls and qualified names | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L71) | ❌ | ❌ | ❌ | ❌ |
-| the syntax tree reads colons inside a reference | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/bare_reference_colons_tests.cpp#L63) | ❌ | ❌ |
+| a bare colon always separates an  i d and its values | ❌ | [✅](js/tests/BareReferenceColons.test.js#L16) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| colon separates without spaces | [✅](python/tests/test_bare_reference_colons.py#L9) | ❌ | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L9) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L11) | [✅](go/bare_reference_colons_test.go#L5) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L14) | [✅](php/tests/BareReferenceColonsTest.php#L16) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L7) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L8) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L11) |
+| duplet formatting | [✅](python/tests/test_bare_reference_colons.py#L35) | ❌ | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L37) | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L35) | [✅](go/bare_reference_colons_test.go#L34) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L38) | [✅](php/tests/BareReferenceColonsTest.php#L50) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L29) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L31) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L35) |
+| duplet formatting is recursive, ordered, and opt in | ❌ | [✅](js/tests/BareReferenceColons.test.js#L71) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| duplet formatting rejects a cyclic in memory tree | ❌ | [✅](js/tests/BareReferenceColons.test.js#L82) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| duplet formatting rejects cyclic value lists | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L49) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| duplet formatting uses anonymous pairs with value type ids | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs#L59) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| explicit blocks and inline tabs remain meaningful | ❌ | [✅](js/tests/BareReferenceColons.test.js#L64) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| quote a colon bearing name,  u r l or time | ❌ | [✅](js/tests/BareReferenceColons.test.js#L31) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| rejects ambiguous cst | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](php/tests/BareReferenceColonsTest.php#L44) | ❌ | ❌ | ❌ |
+| rejects ambiguous syntax | [✅](python/tests/test_bare_reference_colons.py#L27) | ❌ | [✅](rust/links-notation/tests/bare_reference_colons_tests.rs#L18) | ❌ | [✅](go/bare_reference_colons_test.go#L13) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java#L20) | [✅](php/tests/BareReferenceColonsTest.php#L37) | [✅](cpp/tests/bare_reference_colons_tests.cpp#L11) | [✅](swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift#L13) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt#L14) |
+| the normative grammar reads as versioned  li no data | ❌ | [✅](js/tests/BareReferenceColons.test.js#L90) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-**Category totals:** Python: 9, JavaScript: 8, Rust: 9, C#: 8, Go: 8, Java: 9, PHP: 8, C++: 9, Swift: 8, Kotlin: 8
+**Category totals:** Python: 3, JavaScript: 6, Rust: 3, C#: 4, Go: 3, Java: 3, PHP: 4, C++: 3, Swift: 3, Kotlin: 3
 
 ## Benchmark Documents
 
@@ -294,11 +291,10 @@ Go keeps most of its tests in a single file rather than one file per category, s
 
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
 |-----------|---|---|---|---|---|---|---|---|---|---|
-| a bare reference holds its inner colons | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L76) |
-| a group belongs to the line it opens on | [✅](python/tests/test_cst.py#L98) | [✅](js/tests/Cst.test.js#L62) | [✅](rust/links-notation/tests/cst_tests.rs#L105) | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L120) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L108) | [✅](php/tests/CstTest.php#L108) | [✅](cpp/tests/cst_tests.cpp#L106) | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L81) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L85) |
+| a group belongs to the line it opens on | [✅](python/tests/test_cst.py#L98) | [✅](js/tests/Cst.test.js#L62) | [✅](rust/links-notation/tests/cst_tests.rs#L105) | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L119) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L108) | [✅](php/tests/CstTest.php#L108) | [✅](cpp/tests/cst_tests.cpp#L106) | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L81) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L84) |
 | an empty document has no lines | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L76) | [✅](php/tests/CstTest.php#L74) | [✅](cpp/tests/cst_tests.cpp#L89) | ❌ | ❌ |
 | an unclosed quote is a bare reference | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/cst_tests.cpp#L117) | ❌ | ❌ |
-| colons inside a bare reference belong to it | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L102) | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L70) | ❌ |
+| colons separate ids and remain inside quoted references | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L102) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | cst group belongs to the line it opens on | ❌ | ❌ | ❌ | ❌ | [✅](go/cst_test.go#L103) | ❌ | ❌ | ❌ | ❌ | ❌ |
 | cst is a lossless view of a document | ❌ | ❌ | ❌ | ❌ | [✅](go/cst_test.go#L18) | ❌ | ❌ | ❌ | ❌ | ❌ |
 | cst reads hash as reference text without comments | ❌ | ❌ | ❌ | ❌ | [✅](go/cst_test.go#L83) | ❌ | ❌ | ❌ | ❌ | ❌ |
@@ -312,23 +308,24 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | is the default lossless view of a document | ❌ | [✅](js/tests/Cst.test.js#L8) | ❌ | ❌ | ❌ | ❌ | [✅](php/tests/CstTest.php#L17) | ❌ | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L16) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L18) |
 | is the lossless view of a document | [✅](python/tests/test_cst.py#L8) | ❌ | [✅](rust/links-notation/tests/cst_tests.rs#L8) | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L14) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L20) | ❌ | [✅](cpp/tests/cst_tests.cpp#L28) | ❌ | ❌ |
 | kinds are written by name | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/cst_tests.cpp#L128) | ❌ | ❌ |
-| kinds have the shared names | ❌ | ❌ | [✅](rust/links-notation/tests/cst_tests.rs#L124) | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L142) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| kinds have the shared names | ❌ | ❌ | [✅](rust/links-notation/tests/cst_tests.rs#L124) | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L141) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | kinds have the shared s expression names | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L122) | ❌ | ❌ | ❌ | ❌ |
 | only reference tokens have a value | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/cst_tests.cpp#L60) | ❌ | ❌ |
-| reads versioned literals in linear time | ❌ | [✅](js/tests/Cst.test.js#L78) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L89) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L94) |
+| reads versioned literals in linear time | ❌ | [✅](js/tests/Cst.test.js#L78) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L89) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L93) |
 | recovers each document exactly | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L44) |
 | recovers every document exactly | ❌ | ❌ | [✅](rust/links-notation/tests/cst_tests.rs#L46) | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/cst_tests.cpp#L69) | ❌ | ❌ |
 | recovers s exactly | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L36) | ❌ |
 | recovers the document exactly | [✅](python/tests/test_cst.py#L80) | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](php/tests/CstTest.php#L64) | ❌ | ❌ | ❌ |
 | reference tokens carry their value and delimiter | [✅](python/tests/test_cst.py#L27) | [✅](js/tests/Cst.test.js#L19) | [✅](rust/links-notation/tests/cst_tests.rs#L20) | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L36) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L34) | [✅](php/tests/CstTest.php#L32) | [✅](cpp/tests/cst_tests.cpp#L43) | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L28) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L31) |
 | rejects unbalanced or too deep documents | [✅](python/tests/test_cst.py#L119) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| rejects what parse rejects | [✅](python/tests/test_cst.py#L124) | [✅](js/tests/Cst.test.js#L104) | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L150) | ❌ | ❌ | [✅](php/tests/CstTest.php#L136) | [✅](cpp/tests/cst_tests.cpp#L137) | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L107) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L109) |
+| rejects what parse rejects | [✅](python/tests/test_cst.py#L124) | [✅](js/tests/Cst.test.js#L104) | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L149) | ❌ | ❌ | [✅](php/tests/CstTest.php#L136) | [✅](cpp/tests/cst_tests.cpp#L137) | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L107) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L108) |
 | rejects what parse rejects and unbalanced parentheses | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L139) | ❌ | ❌ | ❌ | ❌ |
 | rejects what the parser rejects | ❌ | ❌ | [✅](rust/links-notation/tests/cst_tests.rs#L167) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | s expression escapes text | [✅](python/tests/test_cst.py#L41) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | tokens have no children and nodes have no value | [✅](python/tests/test_cst.py#L106) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | tokens have no children and only references have values | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L56) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| unclosed quote is a bare reference | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L132) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| unclosed quote is a bare reference | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L131) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| unquoted colon separates references | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L70) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L76) |
 | without comment support hash is part of references | [✅](python/tests/test_cst.py#L86) | ❌ | [✅](rust/links-notation/tests/cst_tests.rs#L73) | [✅](csharp/Link.Foundation.Links.Notation.Tests/CstTests.cs#L83) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L89) | [✅](php/tests/CstTest.php#L87) | [✅](cpp/tests/cst_tests.cpp#L91) | ❌ | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/CstTest.kt#L64) |
 | without comment support, # is part of references | ❌ | [✅](js/tests/Cst.test.js#L51) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/CstTests.swift#L56) | ❌ |
 | writes non ascii as is and escapes control characters | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/CstTest.java#L81) | ❌ | ❌ | ❌ | ❌ |
@@ -922,7 +919,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
 |-----------|---|---|---|---|---|---|---|---|---|---|
 | corpus has every upstream case | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/ParityTests.swift#L10) | ❌ |
-| parse format and round trip every case | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/ParityTests.swift#L32) | ❌ |
+| parse format and round trip every case | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](swift/Tests/LinksNotationTests/ParityTests.swift#L33) | ❌ |
 
 **Category totals:** Python: 0, JavaScript: 0, Rust: 0, C#: 0, Go: 0, Java: 0, PHP: 0, C++: 0, Swift: 2, Kotlin: 0
 
@@ -1004,6 +1001,18 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | reference literals at every chunk split | [✅](python/tests/test_reference_fidelity.py#L31) | [✅](js/tests/ReferenceFidelity.test.js#L44) | [✅](rust/links-notation/tests/reference_fidelity_tests.rs#L63) | [✅](csharp/Link.Foundation.Links.Notation.Tests/ReferenceFidelityTests.cs#L31) | [✅](go/reference_fidelity_test.go#L51) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/ReferenceFidelityTest.java#L41) | [✅](php/tests/ReferenceFidelityTest.php#L36) | [✅](cpp/tests/reference_fidelity_tests.cpp#L54) | [✅](swift/Tests/LinksNotationTests/ReferenceFidelityTests.swift#L56) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/ReferenceFidelityTest.kt#L26) |
 
 **Category totals:** Python: 4, JavaScript: 4, Rust: 4, C#: 4, Go: 4, Java: 4, PHP: 4, C++: 4, Swift: 4, Kotlin: 4
+
+## Resolve References
+
+| Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
+|-----------|---|---|---|---|---|---|---|---|---|---|
+| interns references and definitions with ordered, cycle safe edges | ❌ | [✅](js/tests/ResolveReferences.test.js#L4) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| rejects duplicate definitions | ❌ | ❌ | [✅](rust/links-notation/tests/resolve_references_tests.rs#L27) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| rejects multiple definitions of an identifier | ❌ | [✅](js/tests/ResolveReferences.test.js#L32) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| resolves cycles and preserves unresolved references | ❌ | ❌ | [✅](rust/links-notation/tests/resolve_references_tests.rs#L4) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| reuses shared tree nodes and handles an in memory back edge | ❌ | [✅](js/tests/ResolveReferences.test.js#L37) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+**Category totals:** Python: 0, JavaScript: 3, Rust: 2, C#: 0, Go: 0, Java: 0, PHP: 0, C++: 0, Swift: 0, Kotlin: 0
 
 ## Shared Syntax Parity
 
@@ -1265,13 +1274,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (6 missing):
-- asecondidonalineisstillanerror
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (9 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- thenormativegrammarreadsasversionedlinodata
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -1400,10 +1412,9 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashthatopensavalue
 
 **Cst** (29 missing):
-- abarereferenceholdsitsinnercolons
 - anemptydocumenthasnolines
 - anunclosedquoteisabarereference
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -1426,6 +1437,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - rejectswhattheparserrejects
 - tokenshavenochildrenandonlyreferenceshavevalues
 - unclosedquoteisabarereference
+- unquotedcolonseparatesreferences
 - withoutcommentsupportispartofreferences
 - writesnonasciiasisandescapescontrolcharacters
 - writesnonasciitextasitis
@@ -1744,6 +1756,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredexactlyfromitsconcretesyntaxtree
@@ -1868,7 +1887,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - vecstringtoanonymouslink
 - vecstrtoanonymouslink
 
-**Total missing: 541 tests**
+**Total missing: 549 tests**
 
 ### JavaScript Missing Tests
 
@@ -1892,14 +1911,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (7 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (6 missing):
+- colonseparateswithoutspaces
+- dupletformatting
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- rejectsambiguouscst
+- rejectsambiguoussyntax
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -2011,10 +2029,9 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (33 missing):
-- abarereferenceholdsitsinnercolons
 - anemptydocumenthasnolines
 - anunclosedquoteisabarereference
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -2041,6 +2058,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tokenshavenochildrenandnodeshavenovalue
 - tokenshavenochildrenandonlyreferenceshavevalues
 - unclosedquoteisabarereference
+- unquotedcolonseparatesreferences
 - withoutcommentsupporthashispartofreferences
 - writesnonasciiasisandescapescontrolcharacters
 - writesnonasciitextasitis
@@ -2294,6 +2312,10 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (2 missing):
+- rejectsduplicatedefinitions
+- resolvescyclesandpreservesunresolvedreferences
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredfromitsconcretesyntaxtree
@@ -2420,7 +2442,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 474 tests**
+**Total missing: 475 tests**
 
 ### Rust Missing Tests
 
@@ -2444,13 +2466,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (6 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (9 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- thenormativegrammarreadsasversionedlinodata
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -2548,10 +2573,9 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (31 missing):
-- abarereferenceholdsitsinnercolons
 - anemptydocumenthasnolines
 - anunclosedquoteisabarereference
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -2576,6 +2600,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tokenshavenochildrenandnodeshavenovalue
 - tokenshavenochildrenandonlyreferenceshavevalues
 - unclosedquoteisabarereference
+- unquotedcolonseparatesreferences
 - withoutcommentsupportispartofreferences
 - writesnonasciiasisandescapescontrolcharacters
 - writesnonasciitextasitis
@@ -2808,6 +2833,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (3 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsmultipledefinitionsofanidentifier
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredexactlyfromitsconcretesyntaxtree
@@ -2894,7 +2924,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 396 tests**
+**Total missing: 402 tests**
 
 ### C# Missing Tests
 
@@ -2918,14 +2948,15 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (7 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (8 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- rejectsambiguoussyntax
+- thenormativegrammarreadsasversionedlinodata
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -3022,7 +3053,6 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (29 missing):
-- abarereferenceholdsitsinnercolons
 - anemptydocumenthasnolines
 - anunclosedquoteisabarereference
 - cstgroupbelongstothelineitopenson
@@ -3048,6 +3078,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - rejectswhattheparserrejects
 - sexpressionescapestext
 - tokenshavenochildrenandnodeshavenovalue
+- unquotedcolonseparatesreferences
 - withoutcommentsupportispartofreferences
 - writesnonasciiasisandescapescontrolcharacters
 - writesnonasciitextasitis
@@ -3349,6 +3380,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - quotestextaparserwouldreaddifferently
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredexactlyfromitsconcretesyntaxtree
@@ -3478,7 +3516,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 498 tests**
+**Total missing: 504 tests**
 
 ### Go Missing Tests
 
@@ -3504,14 +3542,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (7 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- asecondidonalineisstillanerror
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (9 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- thenormativegrammarreadsasversionedlinodata
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -3640,11 +3680,10 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (33 missing):
-- abarereferenceholdsitsinnercolons
 - agroupbelongstothelineitopenson
 - anemptydocumenthasnolines
 - anunclosedquoteisabarereference
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - emptydocument
 - emptydocumenthasnolines
 - escapesthesexpressiontext
@@ -3669,6 +3708,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tokenshavenochildrenandnodeshavenovalue
 - tokenshavenochildrenandonlyreferenceshavevalues
 - unclosedquoteisabarereference
+- unquotedcolonseparatesreferences
 - withoutcommentsupporthashispartofreferences
 - withoutcommentsupportispartofreferences
 - writesnonasciiasisandescapescontrolcharacters
@@ -4083,6 +4123,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredexactlyfromitsconcretesyntaxtree
@@ -4236,7 +4283,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 658 tests**
+**Total missing: 665 tests**
 
 ### Java Missing Tests
 
@@ -4258,13 +4305,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - simplelink
 - singlelineformat
 
-**Bare Reference Colons** (6 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- asecondidonalineisstillanerror
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (9 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- thenormativegrammarreadsasversionedlinodata
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -4392,9 +4442,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (31 missing):
-- abarereferenceholdsitsinnercolons
 - anunclosedquoteisabarereference
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -4421,6 +4470,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tokenshavenochildrenandnodeshavenovalue
 - tokenshavenochildrenandonlyreferenceshavevalues
 - unclosedquoteisabarereference
+- unquotedcolonseparatesreferences
 - withoutcommentsupportispartofreferences
 - writesnonasciitextasitis
 
@@ -4805,6 +4855,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredexactlyfromitsconcretesyntaxtree
@@ -4943,7 +5000,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 609 tests**
+**Total missing: 617 tests**
 
 ### PHP Missing Tests
 
@@ -4968,14 +5025,15 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (7 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- asecondidonalineisstillanerror
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (8 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- thenormativegrammarreadsasversionedlinodata
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -5103,9 +5161,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (31 missing):
-- abarereferenceholdsitsinnercolons
 - anunclosedquoteisabarereference
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -5132,6 +5189,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tokenshavenochildrenandnodeshavenovalue
 - tokenshavenochildrenandonlyreferenceshavevalues
 - unclosedquoteisabarereference
+- unquotedcolonseparatesreferences
 - withoutcommentsupportispartofreferences
 - writesnonasciiasisandescapescontrolcharacters
 
@@ -5447,6 +5505,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredfromitsconcretesyntaxtree
@@ -5591,7 +5656,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 558 tests**
+**Total missing: 564 tests**
 
 ### C++ Missing Tests
 
@@ -5615,13 +5680,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (6 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
+**Bare Reference Colons** (9 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- thenormativegrammarreadsasversionedlinodata
 
 **Binary** (24 missing):
 - allnativetextmodelssurviveallbinaryoptions
@@ -5710,8 +5778,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (28 missing):
-- abarereferenceholdsitsinnercolons
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -5735,6 +5802,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tokenshavenochildrenandnodeshavenovalue
 - tokenshavenochildrenandonlyreferenceshavevalues
 - unclosedquoteisabarereference
+- unquotedcolonseparatesreferences
 - withoutcommentsupportispartofreferences
 - writesnonasciiasisandescapescontrolcharacters
 - writesnonasciitextasitis
@@ -5978,6 +6046,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredexactlyfromitsconcretesyntaxtree
@@ -6109,7 +6184,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 444 tests**
+**Total missing: 452 tests**
 
 ### Swift Missing Tests
 
@@ -6133,14 +6208,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (7 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (9 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- thenormativegrammarreadsasversionedlinodata
 
 **Binary** (18 missing):
 - binarylimitsandmalformed
@@ -6264,9 +6341,9 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - thestreamreadsahashvalueastheparserdoes
 
 **Cst** (31 missing):
-- abarereferenceholdsitsinnercolons
 - anemptydocumenthasnolines
 - anunclosedquoteisabarereference
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -6537,6 +6614,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (7 missing):
 - astmodeleavesthemetadataoutandequalityignoresit
 - everysharedinputisrecoveredfromitsconcretesyntaxtree
@@ -6663,7 +6747,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 476 tests**
+**Total missing: 483 tests**
 
 ### Kotlin Missing Tests
 
@@ -6687,14 +6771,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - tripletexample
 - whitespaceonly
 
-**Bare Reference Colons** (7 missing):
-- areferenceafteradelimitedreferenceoraliteraldoesnottakethecolon
-- theconcretesyntaxtreekeepsinnercolonsinthereference
-- theconcretesyntaxtreekeepsthecolonsinthereference
-- theconcretesyntaxtreereadscolonsinsideareferenceastheparserdoes
-- thecstreadscolonsinsideareferenceaspartofit
-- thereadmeexamplereadstimesurlsandqualifiednames
-- thesyntaxtreereadscolonsinsideareference
+**Bare Reference Colons** (9 missing):
+- abarecolonalwaysseparatesanidanditsvalues
+- dupletformattingisrecursiveorderedandoptin
+- dupletformattingrejectsacyclicinmemorytree
+- dupletformattingrejectscyclicvaluelists
+- dupletformattingusesanonymouspairswithvaluetypeids
+- explicitblocksandinlinetabsremainmeaningful
+- quoteacolonbearingnameurlortime
+- rejectsambiguouscst
+- thenormativegrammarreadsasversionedlinodata
 
 **Benchmark Documents** (1 missing):
 - everygenerateddocumentparses
@@ -6822,7 +6908,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 **Cst** (31 missing):
 - anemptydocumenthasnolines
 - anunclosedquoteisabarereference
-- colonsinsideabarereferencebelongtoit
+- colonsseparateidsandremaininsidequotedreferences
 - cstgroupbelongstothelineitopenson
 - cstisalosslessviewofadocument
 - cstreadshashasreferencetextwithoutcomments
@@ -7089,6 +7175,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Resolve References** (5 missing):
+- internsreferencesanddefinitionswithorderedcyclesafeedges
+- rejectsduplicatedefinitions
+- rejectsmultipledefinitionsofanidentifier
+- resolvescyclesandpreservesunresolvedreferences
+- reusessharedtreenodesandhandlesaninmemorybackedge
+
 **Shared Syntax Parity** (6 missing):
 - everysharedinputisrecoveredfromitsconcretesyntaxtree
 - everysharedinputisrecoveredfromitscst
@@ -7212,5 +7305,4 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 467 tests**
-
+**Total missing: 474 tests**

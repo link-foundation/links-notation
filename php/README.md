@@ -15,7 +15,7 @@ Or add the dependency to your `composer.json`:
 ```json
 {
     "require": {
-        "link-foundation/links-notation": "^0.32"
+        "link-foundation/links-notation": "^0.33"
     }
 }
 ```
@@ -304,9 +304,11 @@ reference (`"#"`), and at the start of a value (`tag #release` reads as the
 link of `tag` and `#release`). `Comments::stripComments($document)` blanks
 exactly the comments the parser skips.
 
-A bare reference may hold colons between its characters (`12:30`,
-`std::string`, `https://x/y`), so `meeting: 12:30` is the link `meeting` with
-the single value `12:30`. An even run of quotes followed by whitespace never
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
+
+An even run of quotes followed by whitespace never
 reaches past its line, so `a ""` followed by `b ""` on the next line reads as
 two links, each holding the empty reference.
 

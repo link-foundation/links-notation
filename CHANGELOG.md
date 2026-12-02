@@ -20,6 +20,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Opt-in duplet formatting in all ten bindings and optional string reference
+  resolution in JS and Rust.
 - Python: ship the PEP 561 `py.typed` marker so type checkers use the package's
   annotations, and type-check an installed-wheel consumer in CI. Prepare
   0.31.6; see [the release fragment](changelog.d/411.md) and
@@ -32,6 +34,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Reserve unquoted colons as ID separators, reject tab-indented content and
+  ambiguous group continuations, and make the LiNo grammar normative.
+  Prepare 0.33.0. See [the release fragment](changelog.d/455.md) and
+  [issue 455](https://github.com/link-foundation/links-notation/issues/455).
 - Document the binary object-transport preset and skip leading zero work in
   unary scalar encoding across all ten bindings. Prepare 0.31.7. See
   [the release fragment](changelog.d/420.md).

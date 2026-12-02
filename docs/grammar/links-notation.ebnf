@@ -1,5 +1,5 @@
 (* Links Notation (Lino) Grammar - Extended Backus-Naur Form (EBNF) *)
-(* Version: 0.21.1 *)
+(* Version: 0.33.0 *)
 (* Repository: https://github.com/link-foundation/links-notation *)
 (* License: Unlicense *)
 
@@ -25,7 +25,9 @@ first_line          = SET_BASE_INDENTATION, element ;
    Blank lines do not end a block, they are skipped. *)
 line                = skip_empty_lines, CHECK_INDENTATION, element ;
 
-(* An element is a link, optionally followed by indented children *)
+(* An element is a link, optionally followed by indented children.
+   A physical line with content uses spaces only for indentation after
+   comments are blanked. A tab may separate tokens within a line. *)
 element             = any_link, PUSH_INDENTATION, links
                     | any_link ;
 
@@ -56,6 +58,10 @@ nested_group        = "(", ENTER_NESTED_CONTEXT, nested_group_body,
 nested_group_body   = skip_empty_lines, links, whitespace, ")"
                     | whitespace, ")" ;
 
+(* An anonymous value line starting next to the opening parenthesis and
+   followed by indented children requires a closing parenthesis on its own
+   line. It may also move the first value line after the opening line. *)
+
 (* A group body that produces a single link collapses to that link, unless
    the body is itself a single parenthesized group, which keeps ((a b))
    different from (a b). This is a transformation rule, not a syntax rule. *)
@@ -64,7 +70,7 @@ nested_group_body   = skip_empty_lines, links, whitespace, ")"
 (*                      SINGLE-LINE LINKS                          *)
 (* ============================================================== *)
 
-(* A named single-line link: id: value1 value2 ... *)
+(* A named single-line link. Each ID is one string reference. *)
 single_line_link    = horizontal_whitespace, reference,
                       horizontal_whitespace, ":", single_line_values ;
 
@@ -91,22 +97,18 @@ reference_or_link   = nested_group
                     | reference ;
 
 (* A reference is either delimited or simple *)
-reference           = delimited_reference
+reference           = versioned_reference
+                    | delimited_reference
                     | simple_reference ;
 
-(* An unquoted reference (alphanumeric and special chars). It may hold
-   colons between its characters (12:30, std::string, https://a/b), but it
-   never starts or ends with one *)
-simple_reference    = reference_symbol, { reference_symbol | inner_colons } ;
+(* A colon always separates an ID and its values. Quote references
+   containing a colon. *)
+simple_reference    = reference_symbol, { reference_symbol } ;
 
-(* Colons stay inside a simple reference only when a character that could
-   start one follows them: not whitespace, a parenthesis, a colon, a
-   delimiter, the end of the document, or the reserved prefix ~[0-9]+{.
-   So "a:b: c" links "a:b" to "c", while "a: b", "a:(b)", 'a:"b"' and
-   "a:~1{62}" still name a link with the ID "a" *)
-inner_colons        = ":", { ":" } ;
-(* Condition: followed by a reference_symbol that is not a delimiter, and not
-   by ~[0-9]+{ *)
+(* The prefix ~[0-9]+{ starts a versioned reference at a reference boundary. *)
+versioned_reference = "~1{", { hex_digit, hex_digit }, "}" ;
+hex_digit           = ? ASCII hexadecimal digit ? ;
+(* Condition: the bytes must form valid UTF-8. *)
 
 (* The three delimiters behave identically; nothing else delimits *)
 delimiter           = '"' | "'" | "`" ;
@@ -167,8 +169,6 @@ comment_follower    = whitespace_char | "(" | ":" | ")" | ? end of document ? ;
 (*                      TERMINAL SYMBOLS                           *)
 (* ============================================================== *)
 
-(* Characters allowed in simple references; a colon may still stand between
-   two of them as inner_colons *)
 (* Excludes: whitespace, opening paren, colon, closing paren *)
 reference_symbol    = any_char - whitespace_char - "(" - ":" - ")" ;
 

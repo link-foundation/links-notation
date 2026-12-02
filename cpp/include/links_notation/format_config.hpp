@@ -28,6 +28,8 @@ struct FormatConfig {
   std::string indent_string = "  ";
   /// Keep links inline even when a threshold says they could be indented.
   bool prefer_inline = true;
+  /// Right-nest value lists longer than two.
+  bool duplet = false;
 
   static FormatConfigBuilder builder();
 

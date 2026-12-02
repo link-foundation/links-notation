@@ -133,6 +133,8 @@ pub struct ParserState {
     /// Address of the first byte of the document being parsed, which turns the
     /// part of the document a reference was read from into a byte range.
     document_start: Cell<usize>,
+    // A tab immediately after an opening parenthesis is inline whitespace.
+    inline_group_head: Cell<usize>,
 }
 
 /// Where a line starts, as an address into the document, and whether it is
@@ -212,6 +214,7 @@ impl ParserState {
             references: OnceCell::new(),
             source: None,
             document_start: Cell::new(0),
+            inline_group_head: Cell::new(0),
         }
     }
 
@@ -419,9 +422,7 @@ fn whitespace(input: &str) -> IResult<&str, &str> {
     take_while(is_whitespace_char)(input)
 }
 
-/// A bare reference. It may hold colons between its characters, so `12:30`,
-/// `std::string` and `https://example.com/a#b` are each one reference
-/// (issue #444); see [`bare_reference_end`].
+/// A bare reference ends at a colon, parenthesis, or whitespace.
 fn simple_reference(input: &str) -> IResult<&str, String> {
     if !input.chars().next().is_some_and(is_reference_char) {
         return Err(nom::Err::Error(nom::error::Error::new(
@@ -434,44 +435,17 @@ fn simple_reference(input: &str) -> IResult<&str, String> {
 }
 
 /// The byte offset just past the bare reference whose first character is at
-/// `start` of `text`.
-///
-/// A bare reference runs to whitespace, a parenthesis or a colon. A run of
-/// colons belongs to it only when a character that could start a bare
-/// reference follows the run and no versioned literal starts there: `a: b`,
-/// `a:(b)`, `a:"b"` and `a:~1{62}` still separate an ID from its values, and a
-/// bare reference never starts or ends with a colon. The parser and the
-/// concrete syntax tree both end a bare reference here, so they always agree.
+/// `start`. The parser and concrete syntax tree use the same boundary.
 pub(crate) fn bare_reference_end(text: &str, start: usize) -> usize {
-    let bytes = text.as_bytes();
     // Every byte that ends the reference is ASCII, so stepping a byte at a
     // time always stops at a character boundary.
+    let bytes = text.as_bytes();
     let mut end = start + 1;
-    while end < bytes.len() {
-        match bytes[end] {
-            b':' => {
-                let mut after = end;
-                while bytes.get(after) == Some(&b':') {
-                    after += 1;
-                }
-                let continues = bytes
-                    .get(after)
-                    .is_some_and(|next| !NOT_AFTER_INNER_COLONS.contains(next))
-                    && crate::reference_literal::prefix_end(&text[after..]).is_none();
-                if !continues {
-                    break;
-                }
-                end = after + 1;
-            }
-            b' ' | b'\t' | b'\n' | b'\r' | b'(' | b')' => break,
-            _ => end += 1,
-        }
+    while end < bytes.len() && !b" \t\n\r(:)".contains(&bytes[end]) {
+        end += 1;
     }
     end
 }
-
-/// What cannot start a bare reference after colons inside one.
-const NOT_AFTER_INNER_COLONS: &[u8] = b" \t\n\r(:)\"'`";
 
 /// The offset just past the delimited reference that starts at `start`, or
 /// `None` when nothing that far into `document` opens one.
@@ -655,16 +629,35 @@ fn nested_group<'a>(input: &'a str, state: &ParserState) -> IResult<&'a str, Lin
     let (body_input, _) = character('(', input, state, "\"(\"")?;
     state.check_depth(input, state.depth() + 1)?;
     let saved = state.enter_nested_context();
+    let previous_head = state
+        .inline_group_head
+        .replace(body_input.trim_start_matches(' ').as_ptr() as usize);
     let result = nested_group_body(body_input, state);
+    state.inline_group_head.set(previous_head);
     state.exit_nested_context(saved);
     result
 }
 
 fn nested_group_body<'a>(input: &'a str, state: &ParserState) -> IResult<&'a str, Link> {
-    match links(skip_empty_lines(input), state) {
+    let body_start = skip_empty_lines(input);
+    match links(body_start, state) {
         Ok((rest, body)) => {
-            let (rest, _) = whitespace(rest)?;
-            let (rest, _) = closing_parenthesis(rest, state)?;
+            let (close, _) = whitespace(rest)?;
+            let (rest, _) = closing_parenthesis(close, state)?;
+            let before_close = input[..input.len() - close.len()].trim_end_matches([' ', '\t']);
+            let head = &body[0];
+            if body_start.len() == input.len()
+                && !before_close.ends_with(['\r', '\n'])
+                && head.id.is_none()
+                && head.nested.is_none()
+                && !head.children.is_empty()
+            {
+                return layout_error(
+                    close,
+                    state,
+                    "the closing parenthesis on its own line for an indented group",
+                );
+            }
             return Ok((rest, Link::new_nested(body)));
         }
         Err(failure @ nom::Err::Failure(_)) => return Err(failure),
@@ -784,7 +777,28 @@ fn check_indentation<'a>(input: &'a str, state: &ParserState) -> IResult<&'a str
     }
 }
 
+fn layout_error<'a, T>(
+    input: &'a str,
+    state: &ParserState,
+    message: &'static str,
+) -> IResult<&'a str, T> {
+    state.expected_at(input, message);
+    Err(nom::Err::Failure(nom::error::Error::new(
+        input,
+        nom::error::ErrorKind::Verify,
+    )))
+}
+
 fn element<'a>(input: &'a str, state: &ParserState) -> IResult<&'a str, Link> {
+    if input.starts_with('\t') && input.as_ptr() as usize != state.inline_group_head.get() {
+        let after = input.trim_start_matches(is_horizontal_whitespace);
+        if !after.is_empty()
+            && !after.starts_with(['\r', '\n'])
+            && !(state.is_inside_nested_context() && after.starts_with(')'))
+        {
+            return layout_error(input, state, "spaces for indentation");
+        }
+    }
     let start = input;
     let (input, link) = any_link(input, state)?;
     // Only a line that parsed counts, so trailing spaces indented past the limit

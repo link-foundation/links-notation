@@ -286,18 +286,7 @@ func readCstReference(input, prepared string, start int) *CstNode {
 		}
 	}
 	end := start + 1
-	for end < len(prepared) {
-		if prepared[end] == ':' {
-			// Colons belong to the reference when a bare reference continues
-			// after them, as in 12:30 (issue #444).
-			after := innerColonsEnd(prepared, end)
-			if after < 0 {
-				break
-			}
-			end = after
-		} else if strings.IndexByte(bareReferenceEnd, prepared[end]) >= 0 {
-			break
-		}
+	for end < len(prepared) && strings.IndexByte(bareReferenceEnd, prepared[end]) < 0 {
 		end++
 	}
 	text := input[start:end]

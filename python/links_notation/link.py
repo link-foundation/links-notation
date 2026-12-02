@@ -148,7 +148,8 @@ class Link:
         from .format_config import FormatConfig
 
         if isinstance(less_parentheses, FormatConfig):
-            return self._format_with_config(less_parentheses, is_compound_value)
+            link = self._to_duplet(set()) if less_parentheses.duplet else self
+            return link._format_with_config(less_parentheses, is_compound_value)
 
         # Original implementation for backward compatibility
         # Empty link
@@ -224,6 +225,26 @@ class Link:
         less_parentheses has to keep them.
         """
         return len(self.values) == 1 and bool(self.values[0].values)
+
+    def _to_duplet(self, ancestors: set) -> "Link":
+        if not self.values:
+            return self
+        identity = id(self)
+        if identity in ancestors:
+            raise ValueError("duplet formatting requires an acyclic link tree")
+        ancestors.add(identity)
+        try:
+            values = [value._to_duplet(ancestors) for value in self.values]
+        finally:
+            ancestors.remove(identity)
+        if len(values) > 2:
+            tail = values[-1]
+            for value in reversed(values[1:-1]):
+                tail = Link(None, [value, tail])
+            values = [values[0], tail]
+        link = Link(self.id, values)
+        link._is_from_path_combination = self._is_from_path_combination
+        return link
 
     def _format_with_config(self, config: "FormatConfig", is_compound_value: bool = False) -> str:
         """
@@ -321,10 +342,8 @@ def quote_reference(reference: Optional[str]) -> str:
     or written as a versioned literal when it is empty or holds a control
     character. None is written as the empty string.
 
-    The answer is deliberately conservative, so the text also reads back with
-    releases older than the one that made bare ``12:30`` and ``tag #release``
-    legal (issue #444): a colon, a whitespace character, a parenthesis, a quote,
-    and a ``#`` that starts the text still ask for quotes.
+    Conservative quoting preserves the reference in any position,
+    including at the beginning of a line.
 
     >>> quote_reference("plain")
     'plain'

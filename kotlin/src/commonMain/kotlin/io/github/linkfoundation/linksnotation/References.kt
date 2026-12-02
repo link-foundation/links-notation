@@ -157,10 +157,8 @@ fun escapeReference(
  * it is; anything else is quoted, or written as a versioned literal when it is
  * empty or holds a control character. [minimal] is as for [escapeReference].
  *
- * The answer is deliberately conservative, so the text also reads back with
- * releases older than the one that made bare `12:30` and `tag #release` legal
- * (issue #444): a colon, a whitespace character, a parenthesis, a quote, and a
- * `#` that starts the text still ask for quotes.
+ * Conservative quoting preserves the reference in any position,
+ * including at the beginning of a line.
  *
  * ```
  * quoteReference("plain")     // "plain"

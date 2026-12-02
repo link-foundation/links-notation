@@ -124,8 +124,8 @@ namespace Link.Foundation.Links.Notation.Tests
         public static void IndentationInsideAGroupCountsOnTopOfTheGroupTest()
         {
             // `b` is inside one group and indented once within it.
-            Assert.True(Accepted("(a\n  b)\n", 2));
-            var error = TooDeep("(a\n  b)\n", 1);
+            Assert.True(Accepted("(a\n  b\n)\n", 2));
+            var error = TooDeep("(a\n  b\n)\n", 1);
 
             Assert.Equal((2, 3), (error.Line, error.Column));
         }

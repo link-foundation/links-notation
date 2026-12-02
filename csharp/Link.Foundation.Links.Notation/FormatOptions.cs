@@ -43,6 +43,9 @@ namespace Link.Foundation.Links.Notation
         /// </summary>
         public bool PreferInline { get; set; } = true;
 
+        /// <summary>Right-nest value lists longer than two.</summary>
+        public bool Duplet { get; set; }
+
         /// <summary>
         /// Check if line should be indented based on length
         /// </summary>

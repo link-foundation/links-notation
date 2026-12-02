@@ -67,12 +67,12 @@ final class CstTests: XCTestCase {
             try Parser().parseCst("a # b").tokens().map(\.kind.rawValue), ["reference", "whitespace", "comment"])
     }
 
-    func testColonsInsideABareReferenceBelongToIt() throws {
+    func testUnquotedColonSeparatesReferences() throws {
         // Issue #444: the tokenizer reads a bare reference as the grammar does.
         XCTAssertEqual(
-            try Parser().parseCst("time 12:30").tokens().map(\.description), ["time", " ", "12:30"])
+            try Parser().parseCst("time '12:30'").tokens().map(\.description), ["time", " ", "'12:30'"])
         XCTAssertEqual(
-            try Parser().parseCst("a:b: c").tokens().map(\.description), ["a:b", ":", " ", "c"])
+            try Parser().parseCst("a:b").tokens().map(\.description), ["a", ":", "b"])
         XCTAssertEqual(
             try Parser().parseCst("a:~1{62}").tokens().map(\.description), ["a", ":", "~1{62}"])
         XCTAssertEqual(try Parser().parseCst("a:\"b\"").tokens().map(\.description), ["a", ":", "\"b\""])

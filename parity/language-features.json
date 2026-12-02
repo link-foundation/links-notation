@@ -2574,6 +2574,265 @@
           ]
         }
       }
+    },
+    {
+      "id": "unambiguous-layout",
+      "description": "colon separator, single-reference IDs and rejection of unclear indentation",
+      "contract": "native-suite",
+      "implementations": {
+        "js": {
+          "status": "implemented",
+          "implementation": [
+            "js/src/grammar.pegjs"
+          ],
+          "evidence": [
+            "js/tests/BareReferenceColons.test.js"
+          ]
+        },
+        "rust": {
+          "status": "implemented",
+          "implementation": [
+            "rust/links-notation/src/parser.rs"
+          ],
+          "evidence": [
+            "rust/links-notation/tests/bare_reference_colons_tests.rs"
+          ]
+        },
+        "python": {
+          "status": "implemented",
+          "implementation": [
+            "python/links_notation/parser.py"
+          ],
+          "evidence": [
+            "python/tests/test_bare_reference_colons.py"
+          ]
+        },
+        "java": {
+          "status": "implemented",
+          "implementation": [
+            "java/src/main/java/io/github/linkfoundation/linksnotation/Parser.java"
+          ],
+          "evidence": [
+            "java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java"
+          ]
+        },
+        "go": {
+          "status": "implemented",
+          "implementation": [
+            "go/parser.go"
+          ],
+          "evidence": [
+            "go/bare_reference_colons_test.go"
+          ]
+        },
+        "csharp": {
+          "status": "implemented",
+          "implementation": [
+            "csharp/Link.Foundation.Links.Notation/Parser.peg"
+          ],
+          "evidence": [
+            "csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs"
+          ]
+        },
+        "php": {
+          "status": "implemented",
+          "implementation": [
+            "php/src/Parser.php"
+          ],
+          "evidence": [
+            "php/tests/BareReferenceColonsTest.php"
+          ]
+        },
+        "cpp": {
+          "status": "implemented",
+          "implementation": [
+            "cpp/src/parser.cpp"
+          ],
+          "evidence": [
+            "cpp/tests/bare_reference_colons_tests.cpp"
+          ]
+        },
+        "swift": {
+          "status": "implemented",
+          "implementation": [
+            "swift/Sources/LinksNotation/Grammar.swift"
+          ],
+          "evidence": [
+            "swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift"
+          ]
+        },
+        "kotlin": {
+          "status": "implemented",
+          "implementation": [
+            "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/Grammar.kt"
+          ],
+          "evidence": [
+            "kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "duplet-format",
+      "description": "opt-in recursive right-nesting of value lists longer than two without changing default arity",
+      "contract": "native-suite",
+      "implementations": {
+        "js": {
+          "status": "implemented",
+          "implementation": [
+            "js/src/Link.js"
+          ],
+          "evidence": [
+            "js/tests/BareReferenceColons.test.js"
+          ]
+        },
+        "rust": {
+          "status": "implemented",
+          "implementation": [
+            "rust/links-notation/src/lib.rs"
+          ],
+          "evidence": [
+            "rust/links-notation/tests/bare_reference_colons_tests.rs"
+          ]
+        },
+        "python": {
+          "status": "implemented",
+          "implementation": [
+            "python/links_notation/link.py"
+          ],
+          "evidence": [
+            "python/tests/test_bare_reference_colons.py"
+          ]
+        },
+        "java": {
+          "status": "implemented",
+          "implementation": [
+            "java/src/main/java/io/github/linkfoundation/linksnotation/Link.java"
+          ],
+          "evidence": [
+            "java/src/test/java/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.java"
+          ]
+        },
+        "go": {
+          "status": "implemented",
+          "implementation": [
+            "go/lino.go"
+          ],
+          "evidence": [
+            "go/bare_reference_colons_test.go"
+          ]
+        },
+        "csharp": {
+          "status": "implemented",
+          "implementation": [
+            "csharp/Link.Foundation.Links.Notation/LinkFormatExtensions.cs"
+          ],
+          "evidence": [
+            "csharp/Link.Foundation.Links.Notation.Tests/BareReferenceColonsTests.cs"
+          ]
+        },
+        "php": {
+          "status": "implemented",
+          "implementation": [
+            "php/src/Link.php"
+          ],
+          "evidence": [
+            "php/tests/BareReferenceColonsTest.php"
+          ]
+        },
+        "cpp": {
+          "status": "implemented",
+          "implementation": [
+            "cpp/src/link.cpp"
+          ],
+          "evidence": [
+            "cpp/tests/bare_reference_colons_tests.cpp"
+          ]
+        },
+        "swift": {
+          "status": "implemented",
+          "implementation": [
+            "swift/Sources/LinksNotation/Link.swift"
+          ],
+          "evidence": [
+            "swift/Tests/LinksNotationTests/BareReferenceColonsTests.swift"
+          ]
+        },
+        "kotlin": {
+          "status": "implemented",
+          "implementation": [
+            "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/Link.kt"
+          ],
+          "evidence": [
+            "kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/BareReferenceColonsTest.kt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "resolve-references",
+      "description": "optional consumer graph of exact string IDs with ordered, cycle-safe edges",
+      "contract": "documented-exception",
+      "implementations": {
+        "js": {
+          "status": "implemented",
+          "implementation": [
+            "js/src/resolveReferences.js"
+          ],
+          "evidence": [
+            "js/tests/ResolveReferences.test.js"
+          ]
+        },
+        "rust": {
+          "status": "implemented",
+          "implementation": [
+            "rust/links-notation/src/resolve.rs"
+          ],
+          "evidence": [
+            "rust/links-notation/tests/resolve_references_tests.rs"
+          ]
+        },
+        "python": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        },
+        "java": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        },
+        "go": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        },
+        "csharp": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        },
+        "php": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        },
+        "cpp": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        },
+        "swift": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        },
+        "kotlin": {
+          "status": "exception",
+          "reason": "The optional consumer resolver has JavaScript and Rust adapters. The parser contract is shared.",
+          "documentation": "parity/README.md"
+        }
+      }
     }
   ],
   "sources": {
@@ -2597,9 +2856,10 @@
         "js/src/index.js",
         "js/src/parser-generated.js",
         "js/src/quotes.js",
-        "js/src/references.js"
+        "js/src/references.js",
+        "js/src/resolveReferences.js"
       ],
-      "sha256": "04b72f6fb760134c3d86abe87ee71e85df5a965ee9788d3a0a33bb9f34debdd4"
+      "sha256": "e220861db965c7b606efa3c316ed3d4b2c49a058b0f7b865b57138bde65b5e4d"
     },
     "rust": {
       "files": [
@@ -2619,10 +2879,11 @@
         "rust/links-notation/src/parser_config.rs",
         "rust/links-notation/src/quotes.rs",
         "rust/links-notation/src/reference_literal.rs",
+        "rust/links-notation/src/resolve.rs",
         "rust/links-notation/src/stream_parser.rs",
         "rust/links-notation/src/syntax.rs"
       ],
-      "sha256": "017608ac9b8213418d3a923d75f205751148ce859112dadcd00d9423d6643d73"
+      "sha256": "40bc0bd63f6f8576b3189abadb446ae6a0869b95d3af9d9d6afd031b450a097b"
     },
     "python": {
       "files": [
@@ -2639,7 +2900,7 @@
         "python/links_notation/reference_literal.py",
         "python/links_notation/stream_parser.py"
       ],
-      "sha256": "4016bc1c8a268e4bbddd3b41964a898cdca68a095917ceba2438549fbdcfb8c2"
+      "sha256": "f03a11a5eb42e09020a54c843e9ecbb4f3637293b88b46d1f6dbe746fa3233a3"
     },
     "java": {
       "files": [
@@ -2648,6 +2909,7 @@
         "java/src/main/java/io/github/linkfoundation/linksnotation/CstBuilder.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/CstKind.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/CstNode.java",
+        "java/src/main/java/io/github/linkfoundation/linksnotation/FormatOptions.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/Link.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/LinksGroup.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/NestedFormat.java",
@@ -2659,7 +2921,7 @@
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParseRuntimeException.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParser.java"
       ],
-      "sha256": "02781c1b829b01dce81acf8d2b3792bf730e8b241cd33c6e792fc66a9e7c5ec0"
+      "sha256": "c4ade3f73c5c43c87b6734bcd1c83edb2847e0fa0ce25068caf50714e825fa6b"
     },
     "go": {
       "files": [
@@ -2673,7 +2935,7 @@
         "go/reference_literal.go",
         "go/stream_parser.go"
       ],
-      "sha256": "cae3f8694eccd8c64fd0257015825b740cf097c6fda45b002a5460495170999b"
+      "sha256": "b0a1712bfaa02fded4cff45019f59ff2ced35f7cea439942d949c9056a0da167"
     },
     "csharp": {
       "files": [
@@ -2708,7 +2970,7 @@
         "csharp/Link.Foundation.Links.Notation/_.cs",
         "csharp/Link.Foundation.Links.Notation/id.cs"
       ],
-      "sha256": "d6c06146f0c14fc5c6fbb94c46794fdb523c4ffa68e52214d60b30f9f3195bce"
+      "sha256": "8fb3fbb9eb445c8735a5a1a6ce98eb2967aaf93b548bd622e45e042592a46e10"
     },
     "php": {
       "files": [
@@ -2736,7 +2998,7 @@
         "php/src/StreamParseException.php",
         "php/src/StreamParser.php"
       ],
-      "sha256": "66f48a69c9a0fdde1a707b2f2541ce6fafbca23d76bdd039f3916eaf092837c1"
+      "sha256": "40f765cf9e650d8a98eed9403fa58d53514ff58f4f4bf5e3dc07e8b5070c42cb"
     },
     "cpp": {
       "files": [
@@ -2770,7 +3032,7 @@
         "cpp/src/unicode.cpp",
         "cpp/src/unicode.hpp"
       ],
-      "sha256": "742788abac15e63abb0ffa502fb5eadca5f1bda62cf4348c4ad56091af0e0e4c"
+      "sha256": "d76a547f8b1551024894ca1e33ee9b43098380027763938f6f937ebdc422b8a9"
     },
     "swift": {
       "files": [
@@ -2789,7 +3051,7 @@
         "swift/Sources/LinksNotation/Quotes.swift",
         "swift/Sources/LinksNotation/StreamParser.swift"
       ],
-      "sha256": "effd057f8c031d6be9141bae9c9a23234c02c49a3e0344f6e1a8972e13354a2d"
+      "sha256": "2b053dbdbac15044a706299a9162e6fdd8e0f9a014a8c7b734472c37aed51213"
     },
     "kotlin": {
       "files": [
@@ -2812,7 +3074,7 @@
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/References.kt",
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/StreamParser.kt"
       ],
-      "sha256": "cb5de0df7efa6e09c62109ecca0628fa02fbed65fb49322dc722039a0b2661e8"
+      "sha256": "199c0f8cac7b71d9244132887f20c14fe0f5d8397962095ab52748f8dc45f049"
     }
   }
 }

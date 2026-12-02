@@ -1,5 +1,11 @@
-(grammar: links-notation
-  (version: 0.21.1)
+(grammar:
+  links-notation
+  (version: 0.33.0)
+  (status: normative)
+  (conformance: "JS is the executable reference. Shared fixtures verify the hand-written ports.")
+  (identifier_model: "An ID is one decoded string. A link cannot be used as an ID.")
+  (layout: "Indent nonblank content with spaces. A leading tab outside quotes is a syntax error after comment blanking.")
+  (arity: "Links may have any number of values. Duplet formatting is an optional presentation of the tree.")
   (description: "Links Notation (Lino) grammar expressed in links-notation format")
 
   (document:
@@ -23,7 +29,8 @@
   (element:
     (alternative:
       (sequence any_link PUSH_INDENTATION links)
-      any_link))
+      any_link)
+    (condition: "A physical content line begins with spaces only, after comments have been blanked"))
 
   (any_link:
     (alternative:
@@ -42,7 +49,8 @@
   (nested_group_body:
     (alternative:
       (sequence skip_empty_lines links whitespace ")")
-      (sequence whitespace ")")))
+      (sequence whitespace ")"))
+    (condition: "If an anonymous value line starts on the opening line and has indented children, the closing parenthesis must start its own line"))
 
   (single_line_link:
     (sequence horizontal_whitespace reference horizontal_whitespace ":" single_line_values))
@@ -60,29 +68,38 @@
     (alternative nested_group reference))
 
   (reference:
-    (alternative delimited_reference simple_reference))
+    (alternative versioned_reference delimited_reference simple_reference)
+    (condition: "At a reference boundary ~[0-9]+{ starts a versioned literal"))
+
+  (versioned_reference:
+    (sequence "~1{" (zero_or_more (sequence hex_digit hex_digit)) "}")
+    (condition: "Hex pairs must decode as well-formed UTF-8"))
+
+  (hex_digit:
+    (alternative:
+      "0" "1" "2" "3" "4" "5" "6" "7" "8" "9" "a" "b" "c" "d" "e" "f" "A" "B" "C" "D" "E" "F"))
 
   (comment:
     (sequence comment_start (zero_or_more (not newline)))
     (condition: "Blanked before parsing: every character becomes a space")
-    (condition: "Read by default, and switchable off in every parser"))
+    (condition: "Read by default, and switchable off in every parser")
+    (condition: "Double slash is ordinary reference text")
+    (condition: "Quote a name that begins with # at the start of a line"))
 
   (comment_start:
     (alternative:
       (sequence start_of_line horizontal_whitespace "#")
       (sequence horizontal_whitespace_char "#" comment_follower)))
 
+  (start_of_line:
+    (alternative start_of_document (preceded_by newline)))
+
   (comment_follower:
     (alternative whitespace_char "(" ":" ")" EOF))
 
   (simple_reference:
-    (sequence reference_symbol
-      (zero_or_more (alternative reference_symbol inner_colons))))
-
-  (inner_colons:
-    (one_or_more ":")
-    (condition: "Followed by a reference_symbol that is not a delimiter")
-    (condition: "Not followed by a reference literal prefix ~[0-9]+{"))
+    (one_or_more reference_symbol)
+    (condition: "A colon always separates an ID from its values. Quote an ID or value containing a colon."))
 
   (delimiter:
     (alternative "\"" "'" "`"))
@@ -141,7 +158,8 @@
     (optional: "Optional - zero or one occurrence")
     (not: "Negation - character class exclusion")
     (start_of_document: "Holds only before the first character of the document")
-    (lookahead: "Match without consuming input"))
+    (lookahead: "Match without consuming input")
+    (preceded_by: "Test preceding input without consuming input"))
 
   (indentation_control:
     (description: "Semantic actions for indentation tracking")

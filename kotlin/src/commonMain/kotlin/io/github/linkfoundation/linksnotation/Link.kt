@@ -50,7 +50,33 @@ data class Link(
      * The link as Links Notation text written as [options] say, like
      * JavaScript `Link.format(formatOptions)`.
      */
-    fun format(options: FormatOptions): String = formatLinkWithOptions(this, options, isCompoundValue = false)
+    fun format(options: FormatOptions): String {
+        val link = if (options.duplet) toDuplet(mutableListOf()) else this
+        return formatLinkWithOptions(link, options, isCompoundValue = false)
+    }
+
+    private fun toDuplet(ancestors: MutableList<Link>): Link {
+        if (values.isEmpty()) return this
+        require(ancestors.none { it === this }) { "duplet formatting requires an acyclic link tree" }
+        ancestors.add(this)
+        val normalized =
+            try {
+                values.map { it.toDuplet(ancestors) }
+            } finally {
+                ancestors.removeAt(ancestors.lastIndex)
+            }
+        val duplets =
+            if (normalized.size <= 2) {
+                normalized
+            } else {
+                var tail = normalized.last()
+                for (index in normalized.lastIndex - 1 downTo 1) {
+                    tail = Link(null, listOf(normalized[index], tail))
+                }
+                listOf(normalized.first(), tail)
+            }
+        return Link(id, duplets).also { it.isFromPathCombination = isFromPathCombination }
+    }
 
     /** The same text as [format], like JavaScript `Link.toString()`. */
     override fun toString(): String = format()

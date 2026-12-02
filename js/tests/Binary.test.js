@@ -95,7 +95,7 @@ test('all native text models survive all binary options', () => {
     '("": () "" (b))',
     'a:\n  b\n  c',
     '"#x" "λ😀" "007" "18446744073709551615"',
-    '# comment\n(a # tail\n b)',
+    '# comment\n(a # tail\n b\n)',
   ]) {
     const model = new Parser().parse(source);
     for (const external of [false, true])

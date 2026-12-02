@@ -296,6 +296,39 @@
     /// </summary>
     private readonly HashSet<(int Location, bool Nested)> _unreadableLines = new HashSet<(int Location, bool Nested)>();
 
+    private static bool IsLineStart(string input, int offset)
+    {
+        while (offset > 0 && (input[offset - 1] == ' ' || input[offset - 1] == '\t')) offset--;
+        return offset == 0 || input[offset - 1] == '\r' || input[offset - 1] == '\n';
+    }
+
+    private bool CheckIndentationTab(Cursor state)
+    {
+        var input = state.Subject;
+        var start = state.Location;
+        if (start >= input.Length || input[start] != '\t' || !IsLineStart(input, start)) return true;
+        var after = start + 1;
+        while (after < input.Length && (input[after] == ' ' || input[after] == '\t')) after++;
+        if (after < input.Length && input[after] != '\r' && input[after] != '\n' &&
+            !(IsInsideNestedContext(state) && input[after] == ')'))
+        {
+            throw new ParseException(Source ?? input, start, new FormatException("use spaces for indentation"));
+        }
+        return true;
+    }
+
+    private Link<string> ReadNestedLink(Cursor state, int start, int firstLine, int close, IList<LinksGroup<string>> lines)
+    {
+        var head = lines[0];
+        if (start == firstLine && !IsLineStart(state.Subject, close) && head.Link.Id == null &&
+            !head.IsParenthesized && head.Groups is { Count: > 0 })
+        {
+            throw new ParseException(Source ?? state.Subject, close,
+                new FormatException("put the closing parenthesis on its own line for an indented group"));
+        }
+        return NestedLink(lines);
+    }
+
     private bool IsUnreadableLine(Cursor state) => _unreadableLines.Contains((state.Location, IsInsideNestedContext(state)));
 
     /// <summary>
@@ -317,7 +350,7 @@ line <LinksGroup<string>> = CHECK_INDENTATION l:element { l }
 // again after looking for children multiplied the work at every level of nesting.
 // A line is checked for depth once its link has parsed, and only then are the lines
 // indented under it read.
-element <LinksGroup<string>> = &{ !IsUnreadableLine(state) } s:here e:anyLink &{ WithinLineDepth(state, s) } l:indentedLinks? { WithChildren(e, l) }
+element <LinksGroup<string>> = &{ CheckIndentationTab(state) && !IsUnreadableLine(state) } s:here e:anyLink &{ WithinLineDepth(state, s) } l:indentedLinks? { WithChildren(e, l) }
 // Remember that this line could not be read. The predicate always fails, so
 // the `.` after it is never reached; it only tells Pegasus that this
 // alternative consumes input. Without it Pegasus treated `element` as possibly
@@ -351,7 +384,7 @@ singleLineAnyLink <Link<string>> = fl:singleLineLink eol { fl } / vl:singleLineV
 // nested too deeply is refused at its opening parenthesis.
 nestedGroup <Link<string>> = &"(" &{ WithinGroupDepth(state) } "(" ENTER_NESTED_CONTEXT body:nestedGroupBody { body }
 
-nestedGroupBody <Link<string>> = skipEmptyLines l:links _ ")" EXIT_NESTED_CONTEXT { NestedLink(l) }
+nestedGroupBody <Link<string>> = start:here skipEmptyLines first:here l:links _ close:here ")" EXIT_NESTED_CONTEXT { ReadNestedLink(state, start, first, close, l) }
 / _ ")" EXIT_NESTED_CONTEXT { new Link<string>(new List<Link<string>>()) }
 
 ENTER_NESTED_CONTEXT = #{ EnterNestedContext(state); }
@@ -375,20 +408,8 @@ literalReference <string> = &'~' &{
     ReferenceLiteral.TryRead(state.Subject, state.Location, out _quoteValue, out _quoteLength)
 } consumeQuoted { _quoteValue }
 
-// A bare reference may hold colons between its characters, so `12:30`,
-// `std::string` and `https://example.com/a#b` are each one reference
-// (issue #444). A run of colons belongs to the reference only when a character
-// that could start a bare reference follows it: `a: b`, `a:(b)`, `a:"b"` and
-// `a:~1{62}` still separate an ID from its values, and a bare reference never
-// starts or ends with a colon.
-simpleReference <string> = &{ !ReferenceLiteral.HasPrefix(state.Subject, state.Location) } "" referenceSymbol (referenceSymbol / innerColons)*
-
-// The whole test is a lookahead written without calling another rule: the tracer
-// that finds where a failed parse stopped sees every rule a lookahead enters, so a
-// run of colons that ends the reference leaves no trace in the error a document
-// that fails to parse reports. The character class is what can start a bare
-// reference, and "~" [0-9]+ "{" opens a versioned literal.
-innerColons = &(":"+ !("~" [0-9]+ "{") [^ \t\n\r(:)"'`]) ":"+
+// A bare colon always separates an ID from its values.
+simpleReference <string> = &{ !ReferenceLiteral.HasPrefix(state.Subject, state.Location) } "" referenceSymbol+
 
 quotedReference <string> = doubleQuotedUniversal / singleQuotedUniversal / backtickQuotedUniversal
 

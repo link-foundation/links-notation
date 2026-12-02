@@ -215,13 +215,9 @@ Console.WriteLine(links[0]); // (value ((id 1) (label one)))
 
 ### Colons, Empty Quotes and Quoting References
 
-A run of colons belongs to a bare reference when the reference has started and
-a character that can start a bare reference follows the run, so times, URLs and
-qualified names need no quotes: `12:30`, `std::string` and
-`https://example.com/a#b` are one reference each, and `a:b: c` has the ID
-`a:b`. A colon followed by whitespace, a parenthesis, a quote or a versioned
-literal (`a: b`, `a:(b)`, `a:"b"`, `a:~1{62}`) still separates an ID from its
-values.
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
 
 An even run of quotes followed by whitespace up to the end of its line (`a ""`)
 is the empty reference, whatever later lines hold; an even run followed directly
@@ -233,7 +229,7 @@ Both are deliberately conservative: colons, whitespace, parentheses, quotes and
 a leading `#` are still quoted, so the text also reads back with older releases.
 
 ```csharp
-var links = new Parser().Parse("meeting: 12:30 https://example.com/a#b\n");
+var links = new Parser().Parse("meeting: '12:30' 'https://example.com/a#b'\n");
 Console.WriteLine(links[0]); // (meeting: '12:30' 'https://example.com/a#b')
 
 Link<string>.QuoteReference("plain");  // plain

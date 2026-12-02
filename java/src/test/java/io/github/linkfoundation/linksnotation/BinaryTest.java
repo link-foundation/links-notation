@@ -70,7 +70,7 @@ class BinaryTest {
             "(\"\": () \"\" (b))",
             "a:\n  b\n  c",
             "\"#x\" \"λ😀\" \"007\" \"18446744073709551615\"",
-            "# comment\n(a # tail\n b)")) {
+            "# comment\n(a # tail\n b\n)")) {
       var model = new Parser().parse(source);
       for (boolean external : List.of(false, true))
         for (String arity : List.of("2", "2..3", "1.."))

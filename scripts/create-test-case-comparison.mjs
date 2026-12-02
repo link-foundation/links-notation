@@ -408,7 +408,7 @@ function buildDocument(baseDir) {
     }
   }
 
-  return { content, extracted };
+  return { content: `${content.trimEnd()}\n`, extracted };
 }
 
 /**

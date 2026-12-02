@@ -487,6 +487,9 @@ export class ParseError extends Error {
  * Options for formatting links
  */
 export interface FormatOptionsConfig {
+  /** Right-nest value lists longer than two. Defaults to false. */
+  duplet?: boolean;
+
   /**
    * If true, omit parentheses where safe (default: false)
    */
@@ -529,6 +532,9 @@ export interface FormatOptionsConfig {
  * Provides configuration options for controlling how Link objects are formatted.
  */
 export class FormatOptions {
+  /** Right-nest value lists longer than two. */
+  duplet: boolean;
+
   /**
    * If true, omit parentheses where safe
    */
@@ -743,3 +749,20 @@ export function decodeReferenceLiteral(literal: string): string;
 
 /** Write recursive nested lines, read by folding Parser.parseGroups(). No final newline. */
 export function formatNested(links: Link[], indent?: string): string;
+
+export interface ResolvedLink {
+  id: string | null;
+  defined: boolean;
+  /** Handles of adjacent nodes, in value order. */
+  values: number[];
+}
+
+export interface ResolvedGraph {
+  /** Local handles for textual identifiers. */
+  byId: Map<string, number>;
+  roots: number[];
+  nodes: ResolvedLink[];
+}
+
+/** Resolve textual references without mutating the input links. */
+export function resolveReferences(links: Link[]): ResolvedGraph;
