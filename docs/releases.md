@@ -139,6 +139,11 @@ PACKAGE_ARTIFACT=links-notation PACKAGE_VERSION=0.31.0 node scripts/ci/maven-cen
 AUDIT_EXPECT_PUBLISHED=true node scripts/release-audit.mjs
 ```
 
+The audit reports a missing GitHub release for an existing registry version
+as a notice on a pull request. On main it fails and names the exact tag and
+provider job to repair. Only a verified registry version with its matching
+GitHub release counts as delivered.
+
 Kotlin publishes `io.github.link-foundation.kotlin:links-notation` to the same
 Central namespace with the same four secrets. Kotlin/Native builds iOS klibs
 only on macOS, so `publish-kotlin.yml` runs the whole multiplatform publication
