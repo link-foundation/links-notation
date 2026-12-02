@@ -17,8 +17,6 @@ namespace Link.Foundation.Links.Notation
         /// <summary>What ends a bare reference.</summary>
         private const string BareReferenceEnd = " \t\r\n(:)";
 
-        /// <summary>What cannot start a bare reference after colons inside one.</summary>
-
         /// <summary>An open container (the document or a group) and the line being filled in it.</summary>
         private sealed class Container
         {

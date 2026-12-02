@@ -28,8 +28,6 @@ class Parser
      */
     public const DEFAULT_MAX_DEPTH = 64;
 
-    /** What cannot start a bare reference after colons inside one (issue #444). */
-
     /** @var int Maximum input size in bytes. */
     public int $maxInputSize;
 

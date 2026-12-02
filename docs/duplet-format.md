@@ -30,7 +30,7 @@ console.log(formatLinks(forest, new FormatOptions({ duplet: true })));
 | Go | `FormatWithConfig(links, config)` with `config.Duplet = true` |
 | Python | `format_links(links, FormatConfig(duplet=True))` |
 | C# | `links.Format(new FormatOptions { Duplet = true })` |
-| C++ | `format_links(links, config)` with `config.duplet = true` |
+| C++ | `format_links(links, config)` with `.duplet(true)` |
 | Swift | `formatLinks(links, options: FormatOptions(duplet: true))` |
 | Kotlin | `formatLinks(links, FormatOptions(duplet = true))` |
 | Java | `Link.formatLinks(links, new FormatOptions(false, true))` |

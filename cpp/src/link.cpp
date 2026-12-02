@@ -109,6 +109,11 @@ FormatConfigBuilder& FormatConfigBuilder::prefer_inline(bool value) {
   return *this;
 }
 
+FormatConfigBuilder& FormatConfigBuilder::duplet(bool value) {
+  config_.duplet = value;
+  return *this;
+}
+
 FormatConfig FormatConfigBuilder::build() const { return config_; }
 
 std::string Link::get_values_string() const {

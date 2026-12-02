@@ -335,9 +335,6 @@ class Link
         return false;
     }
 
-    /**
-     * Format the link using a FormatConfig object.
-     */
     /** @param array<int, true> $ancestors */
     private function toDuplet(array &$ancestors): Link
     {
@@ -370,6 +367,7 @@ class Link
         return $link;
     }
 
+    /** Format the link using a FormatConfig object. */
     private function formatWithConfig(FormatConfig $config, bool $isCompoundValue = false): string
     {
         // Empty link

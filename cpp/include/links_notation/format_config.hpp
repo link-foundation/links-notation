@@ -50,6 +50,7 @@ class FormatConfigBuilder {
   FormatConfigBuilder& group_consecutive(bool value);
   FormatConfigBuilder& indent_string(std::string value);
   FormatConfigBuilder& prefer_inline(bool value);
+  FormatConfigBuilder& duplet(bool value);
   FormatConfig build() const;
 
  private:

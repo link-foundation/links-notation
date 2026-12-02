@@ -29,8 +29,7 @@ TEST(BareReferenceColonsTests, RejectsAmbiguousSyntax) {
 TEST(BareReferenceColonsTests, DupletFormatting) {
   const std::string source = "(id: a b c d (nested: x y z))\n(u: a)\n(p: a b)";
   const std::string normal = "(id: a (b (c (d (nested: x (y z))))))\n(u: a)\n(p: a b)";
-  FormatConfig options;
-  options.duplet = true;
+  const auto options = FormatConfig::builder().duplet(true).build();
   for (const std::string& input : {source, normal}) {
     const auto links = parse(input);
     EXPECT_EQ(format_links(links, options), normal);
