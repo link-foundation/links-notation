@@ -16,7 +16,7 @@
     <!-- Microsoft.NET.Test.Sdk, xunit.runner.visualstudio and coverlet.collector
          are all VSTest components; under Microsoft.Testing.Platform xunit.v3
          provides the runner and none of them are used. -->
-    <PackageReference Include="xunit.v3" Version="4.0.3" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
     <PackageReference Include="Microsoft.ApplicationInsights" Version="3.2.0" PrivateAssets="all" />
     <!-- NuGet otherwise resolves xUnit's minimum transitive runner versions. -->
     <PackageReference Include="Microsoft.Testing.Extensions.Telemetry" Version="2.5.3" PrivateAssets="all" />
@@ -31,9 +31,9 @@
     <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" PrivateAssets="all" />
     <PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="11.0.0" PrivateAssets="all" />
     <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.0" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.Identity.Client" Version="4.92.0" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.92.0" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.23.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Identity.Client" Version="4.93.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.93.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.25.0" PrivateAssets="all" />
     <PackageReference Include="OpenTelemetry" Version="1.21.0" PrivateAssets="all" />
     <PackageReference Include="OpenTelemetry.Api" Version="1.21.0" PrivateAssets="all" />
     <PackageReference Include="OpenTelemetry.Api.ProviderBuilderExtensions" Version="1.21.0" PrivateAssets="all" />
