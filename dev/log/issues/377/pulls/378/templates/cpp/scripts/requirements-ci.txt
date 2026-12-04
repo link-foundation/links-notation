@@ -3,8 +3,8 @@
 # The release scripts themselves need only the standard library.
 pytest==9.2.0
 clang-format==23.1.5
-clang-tidy==23.1.4
+clang-tidy==23.1.6
 # Cppcheck 2.17.1
 cppcheck==1.5.3
-gcovr==8.8
-conan==2.34.0
+gcovr==8.9
+conan==2.35.0
