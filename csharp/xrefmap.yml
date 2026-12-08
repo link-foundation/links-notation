@@ -1674,6 +1674,19 @@ references:
   commentId: T:Link.Foundation.Links.Notation.FormatOptions
   fullName: Link.Foundation.Links.Notation.FormatOptions
   nameWithType: FormatOptions
+- uid: Link.Foundation.Links.Notation.FormatOptions.Duplet
+  name: Duplet
+  href: api/Link.Foundation.Links.Notation.FormatOptions.html#Link_Foundation_Links_Notation_FormatOptions_Duplet
+  commentId: P:Link.Foundation.Links.Notation.FormatOptions.Duplet
+  fullName: Link.Foundation.Links.Notation.FormatOptions.Duplet
+  nameWithType: FormatOptions.Duplet
+- uid: Link.Foundation.Links.Notation.FormatOptions.Duplet*
+  name: Duplet
+  href: api/Link.Foundation.Links.Notation.FormatOptions.html#Link_Foundation_Links_Notation_FormatOptions_Duplet_
+  commentId: Overload:Link.Foundation.Links.Notation.FormatOptions.Duplet
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.FormatOptions.Duplet
+  nameWithType: FormatOptions.Duplet
 - uid: Link.Foundation.Links.Notation.FormatOptions.GroupConsecutive
   name: GroupConsecutive
   href: api/Link.Foundation.Links.Notation.FormatOptions.html#Link_Foundation_Links_Notation_FormatOptions_GroupConsecutive

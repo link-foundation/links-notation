@@ -226,13 +226,9 @@ cst.ToSExpression();
 Console.WriteLine(links[0]); // (value ((id 1) (label one)))
 </code></pre>
 <h3 id="двоеточия-пустые-кавычки-и-запись-ссылок">Двоеточия, пустые кавычки и запись ссылок</h3>
-<p>Серия двоеточий принадлежит ссылке без кавычек, когда ссылка уже началась и
-после серии стоит символ, с которого может начаться такая ссылка, поэтому
-времени, URL и составным именам кавычки не нужны: <code>12:30</code>, <code>std::string</code> и
-<code>https://example.com/a#b</code> - каждая одна ссылка, а у <code>a:b: c</code> идентификатор
-<code>a:b</code>. Двоеточие, за которым идёт пробельный символ, скобка, кавычка или
-версионный литерал (<code>a: b</code>, <code>a:(b)</code>, <code>a:&quot;b&quot;</code>, <code>a:~1{62}</code>), по-прежнему отделяет
-идентификатор от значений.</p>
+<p>Двоеточие вне кавычек отделяет идентификатор от значений. <code>(owl:Class)</code>
+читается как <code>(owl: Class)</code>. Ссылку с двоеточием нужно взять в кавычки,
+например <code>'owl:Class'</code>, <code>'12:30'</code>, <code>'std::string'</code> или <code>'https://example.com/a#b'</code>.</p>
 <p>Чётная серия кавычек, за которой до конца строки идут только пробельные символы
 (<code>a &quot;&quot;</code>), - пустая ссылка, что бы ни было на следующих строках; чётная серия,
 сразу за которой идёт текст (<code>&quot;&quot;x</code>), по-прежнему открывает ссылку, которая может
@@ -241,7 +237,7 @@ Console.WriteLine(links[0]); // (value ((id 1) (label one)))
 этот текст, а <code>Link&lt;T&gt;.NeedsQuoting</code> сообщает, нужны ли ей кавычки. Оба метода
 намеренно осторожны: двоеточия, пробельные символы, скобки, кавычки и <code>#</code> в
 начале всё равно берутся в кавычки, поэтому текст читается и старыми версиями.</p>
-<pre><code class="lang-csharp">var links = new Parser().Parse(&quot;meeting: 12:30 https://example.com/a#b\n&quot;);
+<pre><code class="lang-csharp">var links = new Parser().Parse(&quot;meeting: '12:30' 'https://example.com/a#b'\n&quot;);
 Console.WriteLine(links[0]); // (meeting: '12:30' 'https://example.com/a#b')
 
 Link&lt;string&gt;.QuoteReference(&quot;plain&quot;);  // plain
