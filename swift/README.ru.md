@@ -17,7 +17,7 @@ iOS 16+ и Linux.
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.32.0"),
+    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.33.0"),
 ],
 targets: [
     .target(
@@ -410,12 +410,9 @@ print(formatLinks(plain))  // ('#' a b)
 
 ### Двоеточия внутри ссылок
 
-Двоеточия между двумя символами ссылки без кавычек принадлежат ей, поэтому
-`12:30`, `https://example.com/a#b` и `std::string` — это одиночные ссылки, а
-`a:b: c` — связь с идентификатором `a:b`. Двоеточие, за которым идёт пробельный
-символ, скобка, кавычка или версионный литерал, по-прежнему отделяет
-идентификатор от значений, поэтому `a: b`, `a:"b"`, `a:(b c)` и `a:~1{62}`
-читаются как раньше.
+Двоеточие вне кавычек отделяет идентификатор от значений. `(owl:Class)`
+читается как `(owl: Class)`. Ссылку с двоеточием нужно взять в кавычки,
+например `'owl:Class'`, `'12:30'`, `'std::string'` или `'https://example.com/a#b'`.
 
 ### Глубина вложенности
 

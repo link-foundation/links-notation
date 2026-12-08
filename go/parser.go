@@ -259,6 +259,10 @@ func (p *Parser) Parse(input string) ([]*Link, error) {
 func (p *Parser) parseRoot() (result []*internalLink, err error) {
 	defer func() {
 		if recovered := recover(); recovered != nil {
+			if syntax, ok := recovered.(*ParseError); ok {
+				result, err = nil, syntax
+				return
+			}
 			if literal, ok := recovered.(referenceLiteralError); ok {
 				result, err = nil, literal.err
 				return
@@ -570,6 +574,9 @@ func (p *Parser) parseElement(currentIndent int) *internalLink {
 		return nil
 	}
 
+	if line[rawIndent] == '\t' && (lineOffset == 0 || p.source[lineOffset-1] != '(') {
+		p.syntaxError(lineOffset+rawIndent, "Tab indentation is forbidden; use spaces")
+	}
 	contentOffset := lineOffset + leadingSpaceLength(line)
 	p.pos++
 
@@ -655,19 +662,18 @@ func (p *Parser) parseLineContent(content string, offset int) *internalLink {
 		return p.parseParenthesized(content[1:len(content)-1], offset)
 	}
 
-	// Try indented ID syntax: id:
-	if strings.HasSuffix(content, ":") {
-		ref, raw := p.extractReference(content[:len(content)-1], offset)
-		return &internalLink{id: &ref, rawID: raw, values: nil, isIndentedID: true}
-	}
-
-	// Try single-line link: id: values
+	// Read the optional identifier before the separator.
 	if colonPos := p.findColonOutsideQuotes(content, offset); colonPos >= 0 {
 		afterColon := content[colonPos+1:]
 		valuesPart := strings.TrimSpace(afterColon)
-		ref, raw := p.extractReference(content[:colonPos], offset)
+		id := strings.TrimSpace(content[:colonPos])
+		end, _ := p.extractNextValue(id, 0, offset)
+		if strings.HasPrefix(id, "(") || end != len(id) {
+			p.syntaxError(offset, "Expected a single reference before ':'")
+		}
+		ref, raw := p.extractReference(id, offset)
 		values := p.parseValues(valuesPart, offset+colonPos+1+leadingSpaceLength(afterColon))
-		return &internalLink{id: &ref, rawID: raw, values: values}
+		return &internalLink{id: &ref, rawID: raw, values: values, isIndentedID: valuesPart == ""}
 	}
 
 	// Simple value list
@@ -684,7 +690,18 @@ func (p *Parser) parseLineContent(content string, offset int) *internalLink {
 // MaxDepth; offset is where in the document its opening parenthesis is.
 func (p *Parser) parseParenthesized(inner string, offset int) *internalLink {
 	p.checkDepth(p.depth+1, offset)
-	return &internalLink{nested: p.parseNestedDocument(inner, offset+1), isNested: true}
+	nested := p.parseNestedDocument(inner, offset+1)
+	if len(nested) > 0 {
+		head := nested[0]
+		if head.id == nil && !head.isNested && len(head.children) > 0 &&
+			!strings.HasPrefix(strings.TrimLeft(inner, " \t"), "\n") &&
+			!strings.HasPrefix(strings.TrimLeft(inner, " \t"), "\r") &&
+			!strings.HasSuffix(strings.TrimRight(inner, " \t"), "\n") &&
+			!strings.HasSuffix(strings.TrimRight(inner, " \t"), "\r") {
+			p.syntaxError(offset+len(inner)+1, "Ambiguous group continuation; put the closing parenthesis on its own line")
+		}
+	}
+	return &internalLink{nested: nested, isNested: true}
 }
 
 // parseNestedDocument parses the text of a parenthesized group as a document of
@@ -716,9 +733,7 @@ func (p *Parser) parseNestedDocument(inner string, offset int) []*internalLink {
 }
 
 // findColonOutsideQuotes finds a colon that is not inside quotes or
-// parentheses, text starting at offset in the document. A run of colons inside
-// a bare reference, as in 12:30 or std::string, is part of the reference and
-// is passed over (issue #444).
+// parentheses, text starting at offset in the document.
 func (p *Parser) findColonOutsideQuotes(text string, offset int) int {
 	parenDepth := 0
 	i := 0
@@ -738,12 +753,6 @@ func (p *Parser) findColonOutsideQuotes(text string, offset int) int {
 		} else if char == ')' {
 			parenDepth--
 		} else if char == ':' {
-			if inBareReference {
-				if end := innerColonsEnd(text, i); end >= 0 {
-					i = end
-					continue
-				}
-			}
 			if parenDepth == 0 {
 				return i
 			}
@@ -760,30 +769,11 @@ func (p *Parser) findColonOutsideQuotes(text string, offset int) int {
 	return -1
 }
 
-// notAfterInnerColons lists what cannot start a bare reference after colons
-// inside one: what ends a bare reference, and the quotes.
-const notAfterInnerColons = " \t\n\r(:)\"'`"
-
-// innerColonsEnd is the position just past the run of colons at start of text
-// when the run belongs to the bare reference it is written in, or -1 when it
-// ends the reference. The byte before start must be part of a bare reference.
-// The run belongs to the reference when a character that could start a bare
-// reference follows it, and that is not the start of a versioned literal:
-// 12:30, std::string and https://example.com are each one reference, while
-// a: b, a:(b), a:"b" and a:~1{62} still separate an ID from its values
-// (issue #444).
-func innerColonsEnd(text string, start int) int {
-	after := start
-	for after < len(text) && text[after] == ':' {
-		after++
-	}
-	if after == start || after >= len(text) || strings.IndexByte(notAfterInnerColons, text[after]) >= 0 {
-		return -1
-	}
-	if literalPrefix.MatchString(text[after:]) {
-		return -1
-	}
-	return after
+func (p *Parser) syntaxError(offset int, message string) {
+	line, column, lineText := locate(p.source, offset)
+	err := &ParseError{Pos: offset, Line: line, Column: column, LineText: lineText}
+	err.Message = fmt.Sprintf("line %d, column %d: %s\n%s", line, column, message, err.Snippet())
+	panic(err)
 }
 
 // parseValues parses a space separated list of values; offset is where in the
@@ -805,6 +795,9 @@ func (p *Parser) parseValues(text string, offset int) []*internalLink {
 			break
 		}
 
+		if text[i] == ':' {
+			p.syntaxError(offset+i, "Unexpected ':' in values; quote references containing colons")
+		}
 		// Try to extract the next value
 		valueEnd, valueText := p.extractNextValue(text, i, offset)
 		if valueText != "" && strings.TrimSpace(valueText) != "" {
@@ -857,7 +850,7 @@ func (p *Parser) extractNextValue(text string, start, offset int) (int, string) 
 	// the grammar, so it does not carry the value past a space: ('x y) holds
 	// the two references 'x and y.
 	i := start
-	for i < len(text) && text[i] != ' ' {
+	for i < len(text) && strings.IndexByte(" \t\n\r:", text[i]) < 0 {
 		i++
 	}
 

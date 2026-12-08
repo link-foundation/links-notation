@@ -36,3 +36,4 @@ export {
 } from './Binary.js';
 
 export { formatNested } from './NestedFormat.js';
+export { resolveReferences } from './resolveReferences.js';

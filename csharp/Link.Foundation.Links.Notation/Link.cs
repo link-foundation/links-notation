@@ -173,10 +173,8 @@ namespace Link.Foundation.Links.Notation
         /// a versioned literal when it is empty or holds a control character.
         /// </summary>
         /// <remarks>
-        /// The answer is deliberately conservative, so the text also reads back with
-        /// releases older than the one that made bare <c>12:30</c> and <c>tag #release</c>
-        /// legal (issue #444): a colon, a whitespace character, a parenthesis, a quote, and
-        /// a <c>#</c> that starts the text still ask for quotes.
+        /// Conservative quoting preserves the reference in any position,
+        /// including at the beginning of a line.
         /// </remarks>
         /// <param name="reference">The text of one reference.</param>
         /// <returns>The reference as it should be written; <c>""</c> for <see langword="null"/>.</returns>

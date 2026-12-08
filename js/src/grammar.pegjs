@@ -79,6 +79,22 @@
     }
   }
 
+  function isLineStart(at) {
+    while (input[at - 1] === ' ' || input[at - 1] === '\t') at--;
+    return at === 0 || input[at - 1] === '\r' || input[at - 1] === '\n';
+  }
+
+  function checkIndentationTab(at) {
+    if (input[at] !== '\t' || !isLineStart(at)) return true;
+    let after = at + 1;
+    while (input[after] === ' ' || input[after] === '\t') after++;
+    if (after < input.length && !/[\r\n]/.test(input[after]) &&
+        !(isInsideNestedContext() && input[after] === ')')) {
+      error('use spaces for indentation');
+    }
+    return true;
+  }
+
   function isInsideNestedContext() {
     return contextStack.length > 0;
   }
@@ -152,7 +168,7 @@ line = CHECK_INDENTATION l:element { return l; }
 // again after looking for children doubled the work at every level of nesting.
 // Only a line that parsed counts towards the depth, so trailing spaces indented
 // past the limit are still read as the whitespace they are.
-element = &{ return !unreadableLines.has(lineKey(offset())); }
+element = &{ return checkIndentationTab(offset()) && !unreadableLines.has(lineKey(offset())); }
     start:HERE e:anyLink &{ return checkDepth(depth(), start); }
     saved:SAVE_INDENTATION l:(PUSH_INDENTATION @links)? {
     if (l === null) {
@@ -202,7 +218,13 @@ nestedGroup = start:HERE "(" &{ return checkDepth(depth() + 1, start); }
   // was opened in before failing, just as a parsed group does.
   / "(" &{ exitNestedContext(); return false; }
 
-nestedGroupBody = skipEmptyLines l:links _ ")" { return { nested: l }; }
+nestedGroupBody = leading:$(skipEmptyLines) l:links _ close:HERE ")" {
+    const head = l[0];
+    if (!leading && !isLineStart(close.start.offset) && head.id == null && head.values && head.children?.length) {
+      error('put the closing parenthesis on its own line for an indented group', close);
+    }
+    return { nested: l };
+  }
   / _ ")" { return { nested: [] }; }
 
 ENTER_NESTED_CONTEXT = &{ return enterNestedContext(); }
@@ -241,22 +263,9 @@ referenceLiteral = &'~' &{
   return decodeReferenceLiteral(literal);
 }
 
-// A bare reference may hold colons between its characters, so `12:30`,
-// `std::string` and `https://example.com/a#b` are each one reference
-// (issue #444). A run of colons belongs to the reference only when a character
-// that could start a bare reference follows it: `a: b`, `a:(b)`, `a:"b"` and
-// `a:~1{62}` still separate an ID from its values, and a bare reference never
-// starts or ends with a colon.
+// A bare colon always separates an ID from its values.
 simpleReference = &{ return !hasReferenceLiteralPrefix(input, offset()); }
- chars:$(referenceSymbol (referenceSymbol / innerColons)*) { return chars; }
-
-// The whole test is a lookahead, so a run of colons that ends the reference
-// leaves no trace in the error a document that fails to parse reports.
-innerColons = &(":"+ !referenceLiteralPrefix bareReferenceStart) ":"+
-
-bareReferenceStart = [^ \t\n\r(:)"'`]
-
-referenceLiteralPrefix = "~" [0-9]+ "{"
+ chars:$(referenceSymbol+) { return chars; }
 
 // Universal quoted reference - handles any N quotes for all quote types
 // Uses procedural parsing with input/offset() for clean, simple logic

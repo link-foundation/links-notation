@@ -12,7 +12,7 @@ Add the dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.link-foundation</groupId>
     <artifactId>links-notation</artifactId>
-    <version>0.32.0</version>
+    <version>0.33.0</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ Add the dependency to your `pom.xml`:
 Add the dependency to your `build.gradle`:
 
 ```groovy
-implementation 'io.github.link-foundation:links-notation:0.32.0'
+implementation 'io.github.link-foundation:links-notation:0.33.0'
 ```
 
 ### Local Development Setup
@@ -228,12 +228,13 @@ System.out.println(links.get(0).format(false)); // (value ((id 1) (label one)))
 
 ### Colons Inside References
 
-A colon between two characters of a bare reference belongs to it, so times,
-URLs and qualified names need no quotes. A colon followed by whitespace, a
-parenthesis, a quote or a versioned literal still ends an ID:
+An unquoted colon separates an ID from its values. `(owl:Class)` reads as
+`(owl: Class)`. Quote a reference containing a colon, for example
+`'owl:Class'`, `'12:30'`, `'std::string'`, or `'https://example.com/a#b'`.
 
 ```java
-List<Link> links = new Parser().parse("time 12:30\nurl https://example.com/a#b\nstd::string: type\n");
+List<Link> links = new Parser().parse(
+    "time '12:30'\nurl 'https://example.com/a#b'\n'std::string': type\n");
 System.out.println(Link.formatLinks(links));
 // (time '12:30')
 // (url 'https://example.com/a#b')

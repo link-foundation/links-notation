@@ -36,45 +36,13 @@ internal class Reading(
  */
 internal const val TOKEN_SEPARATORS = " \t\n\r(:)"
 
-/** What cannot start a bare reference after colons inside one: `bareReferenceStart = [^ \t\n\r(:)"'`]`. */
-private const val NOT_AFTER_INNER_COLONS = "$TOKEN_SEPARATORS$QUOTES"
-
-/**
- * Where the run of colons at [start] of [text] ends when it belongs to the bare
- * reference it follows, or -1 when there is no such run (issue #444): a
- * character that could start a bare reference follows it, and no versioned
- * literal prefix does. Callers check that a bare reference has started.
- */
-internal fun innerColonsEnd(
-    text: String,
-    start: Int,
-): Int {
-    var after = start
-    while (after < text.length && text[after] == ':') after++
-    if (after == start || after == text.length) return -1
-    if (text[after] in NOT_AFTER_INNER_COLONS || hasReferenceLiteralPrefix(text, after)) return -1
-    return after
-}
-
-/**
- * Where the bare reference that starts at [start] of [text] ends: at the first
- * separator, colons that a bare-reference character follows included.
- */
+/** Where the bare reference that starts at [start] of [text] ends. */
 internal fun bareReferenceEnd(
     text: String,
     start: Int,
 ): Int {
     var end = start + 1
-    while (end < text.length) {
-        if (text[end] == ':') {
-            val after = innerColonsEnd(text, end)
-            if (after < 0) break
-            end = after
-        } else if (text[end] in TOKEN_SEPARATORS) {
-            break
-        }
-        end++
-    }
+    while (end < text.length && text[end] !in TOKEN_SEPARATORS) end++
     return end
 }
 

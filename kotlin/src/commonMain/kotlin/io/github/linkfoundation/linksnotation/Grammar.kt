@@ -102,6 +102,21 @@ internal class Grammar(
         return maxOf(0, spaces - base)
     }
 
+    private fun isLineStart(offset: Int): Boolean {
+        var before = offset
+        while (before > 0 && input[before - 1] in " \t") before--
+        return before == 0 || input[before - 1] in "\r\n"
+    }
+
+    private fun checkIndentationTab(offset: Int) {
+        if (!at('\t') || !isLineStart(offset)) return
+        var after = offset + 1
+        while (after < input.length && input[after] in " \t") after++
+        if (after < input.length && input[after] !in "\r\n" && (contextStack.isEmpty() || input[after] != ')')) {
+            throw GrammarError(offset, "use spaces for indentation", depthLimit = null)
+        }
+    }
+
     // ---- terminals -------------------------------------------------------
 
     private fun fail(expected: String) {
@@ -223,6 +238,7 @@ internal class Grammar(
     //         / &{ remember unreadable; false } .
     private fun element(): RawItem? {
         val start = pos
+        checkIndentationTab(start)
         if (lineKey(pos) !in unreadableLines) {
             val link = anyLink()
             if (link != null) {
@@ -337,10 +353,18 @@ internal class Grammar(
     private fun nestedGroupBody(): RawItem? {
         val start = pos
         skipEmptyLines()
+        val inlineHead = pos == start
         val links = links()
         if (links != null) {
             whitespace()
-            if (literal(')', CLOSE)) return RawItem(nested = links)
+            val close = pos
+            if (literal(')', CLOSE)) {
+                val head = links.first()
+                if (inlineHead && !isLineStart(close) && head.id == null && head.values != null && !head.children.isNullOrEmpty()) {
+                    throw GrammarError(close, "put the closing parenthesis on its own line for an indented group", depthLimit = null)
+                }
+                return RawItem(nested = links)
+            }
         }
         pos = start
         whitespace()
@@ -443,26 +467,11 @@ internal class Grammar(
         return reading.value
     }
 
-    // simpleReference = &{ no literal prefix } $(referenceSymbol (referenceSymbol / innerColons)*)
-    // innerColons = &(":"+ !referenceLiteralPrefix bareReferenceStart) ":"+
-    //
-    // A bare reference may hold colons between its characters, so `12:30`,
-    // `std::string` and `https://example.com/a#b` are each one reference
-    // (issue #444). A run of colons belongs to the reference only when a
-    // character that could start a bare reference follows it: `a: b`, `a:(b)`,
-    // `a:"b"` and `a:~1{62}` still separate an ID from its values. The colon
-    // test is a lookahead that records no failure, so a document that fails to
-    // parse reports the same error as before.
+    // A bare colon always separates an ID from its values.
     private fun simpleReference(): String? {
         if (hasReferenceLiteralPrefix(input, pos)) return null
         val start = pos
         if (repeatClass(REFERENCE_SYMBOL, atLeastOne = true, ::isReferenceSymbol) < 0) return null
-        while (true) {
-            val after = innerColonsEnd(input, pos)
-            if (after < 0) break
-            pos = after
-            repeatClass(REFERENCE_SYMBOL, test = ::isReferenceSymbol)
-        }
         return input.substring(start, pos)
     }
 

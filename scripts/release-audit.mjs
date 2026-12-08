@@ -308,11 +308,15 @@ export async function audit({
       record.requests.push({ url, status: response.status });
       if (verbose) log(`GET ${url} -> ${response.status}`);
       await response.body?.cancel();
-      if (response.status === 404)
+      if (response.status === 404) {
+        const missing = `${target.name}: registry version ${record.version} has no GitHub release ${tag}`;
         report(
-          `${target.name}: registry version ${record.version} has no GitHub release ${tag}`,
+          expectPublished
+            ? `${missing}. To complete delivery, re-run the provider's publish job for ${record.version} and verify the release tag (docs/releases.md).`
+            : missing,
+          expectPublished,
         );
-      else if (!response.ok)
+      } else if (!response.ok)
         throw new Error(`GitHub release ${tag}: HTTP ${response.status}`);
       else {
         record.release = true;

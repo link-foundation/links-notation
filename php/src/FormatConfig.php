@@ -43,7 +43,8 @@ class FormatConfig
         ?int $maxInlineRefs = null,
         bool $groupConsecutive = false,
         string $indentString = '  ',
-        bool $preferInline = true
+        bool $preferInline = true,
+        public bool $duplet = false
     ) {
         $this->lessParentheses = $lessParentheses;
         $this->maxLineLength = $maxLineLength;

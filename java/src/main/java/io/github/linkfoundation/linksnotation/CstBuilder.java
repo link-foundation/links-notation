@@ -95,19 +95,7 @@ final class CstBuilder {
           value = quoted.value;
           quote = String.valueOf(character);
         } else {
-          while (end < prepared.length()) {
-            char next = prepared.charAt(end);
-            if (next == ':') {
-              // Colons belong to the reference when a bare reference continues
-              // after them, as in 12:30 (issue #444).
-              int after = Parser.innerColonsEnd(prepared, end);
-              if (after < 0) {
-                break;
-              }
-              end = after;
-            } else if (BARE_REFERENCE_END.indexOf(next) >= 0) {
-              break;
-            }
+          while (end < prepared.length() && BARE_REFERENCE_END.indexOf(prepared.charAt(end)) < 0) {
             end++;
           }
           value = input.substring(position, end);

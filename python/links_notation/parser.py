@@ -38,41 +38,6 @@ _COLON_OR_QUOTE = re.compile("[:\"'`]")
 #: open a quoted string.
 _PAREN_RUN_OR_QUOTE = re.compile("\\(+|\\)+|[\"'`]")
 
-#: What ends a bare reference: what separates tokens.
-_BARE_REFERENCE_END = frozenset(" \t\n\r(:)")
-
-#: What cannot start a bare reference after colons inside one.
-_NOT_AFTER_INNER_COLONS = _BARE_REFERENCE_END | frozenset("\"'`")
-
-#: The start of a versioned literal.
-_REFERENCE_LITERAL_PREFIX = re.compile(r"~[0-9]+\{")
-
-
-def inner_colons_end(text: str, position: int) -> int:
-    """
-    Where the run of colons at ``position`` ends when it belongs to the bare
-    reference written before it, or -1 when it separates an ID from its values.
-
-    A bare reference may hold colons between its characters, so ``12:30``,
-    ``std::string`` and ``https://example.com/a#b`` are each one reference
-    (issue #444). A run of colons belongs to the reference only when a character
-    that could start a bare reference follows it: ``a: b``, ``a:(b)``,
-    ``a:"b"`` and ``a:~1{62}`` still separate an ID from its values. The caller
-    makes sure a bare reference character comes right before the run, as a
-    bare reference never starts with a colon.
-    """
-    after = position
-    while after < len(text) and text[after] == ":":
-        after += 1
-    if (
-        after == position
-        or after == len(text)
-        or text[after] in _NOT_AFTER_INNER_COLONS
-        or _REFERENCE_LITERAL_PREFIX.match(text, after)
-    ):
-        return -1
-    return after
-
 
 class ParseError(Exception):
     """
@@ -104,6 +69,17 @@ class ParseError(Exception):
         self.column = column
         self.line_text = line_text
         self.max_depth = max_depth
+
+    @classmethod
+    def syntax(cls, document: str, offset: int, message: str) -> "ParseError":
+        line, column, line_text = _locate(document, offset)
+        return cls(
+            f"line {line}, column {column}: {message}\n{_quote(line, line_text, column)}",
+            offset=offset,
+            line=line,
+            column=column,
+            line_text=line_text,
+        )
 
     @classmethod
     def nesting_too_deep(cls, document: str, offset: int, max_depth: int) -> "ParseError":
@@ -428,7 +404,10 @@ class Parser:
             self.pos += 1
             return None
 
-        content_offset = self.line_offsets[self.pos] + len(line) - len(line.lstrip())
+        line_offset = self.line_offsets[self.pos]
+        if line[raw_indent] == "\t" and (line_offset == 0 or self.source[line_offset - 1] != "("):
+            raise ParseError.syntax(self.source, line_offset + raw_indent, "Tab indentation is forbidden; use spaces")
+        content_offset = line_offset + len(line) - len(line.lstrip())
         self.pos += 1
 
         # Try to parse the line
@@ -487,20 +466,19 @@ class Parser:
         if content.startswith("(") and self._find_matching_paren(content, 0, offset) == len(content) - 1:
             return self._parse_parenthesized(content[1:-1], offset)
 
-        # Try indented ID syntax: id:
-        if content.endswith(":"):
-            ref, raw = self._read_reference(content[:-1], offset)
-            return {"id": ref, "raw_id": raw, "values": [], "is_indented_id": True}
-
-        # Try single-line link: id: values
         colon_pos = self._find_colon_outside_quotes(content, offset)
         if colon_pos >= 0:
-            after_colon = content[colon_pos + 1 :]
+            values_start = colon_pos + 1
+            after_colon = content[values_start:]
             values_part = after_colon.strip()
-            values_offset = offset + colon_pos + 1 + len(after_colon) - len(after_colon.lstrip())
-            ref, raw = self._read_reference(content[:colon_pos], offset)
+            values_offset = offset + values_start + len(after_colon) - len(after_colon.lstrip())
+            identifier = content[:colon_pos].strip()
+            end, _ = self._extract_next_value(identifier, 0, offset)
+            if identifier.startswith("(") or end != len(identifier):
+                raise ParseError.syntax(self.source, offset, "Expected a single reference before ':'")
+            ref, raw = self._read_reference(identifier, offset)
             values = self._parse_values(values_part, values_offset)
-            return {"id": ref, "raw_id": raw, "values": values}
+            return {"id": ref, "raw_id": raw, "values": values, "is_indented_id": not values_part}
 
         # Simple value list
         values = self._parse_values(content, offset)
@@ -516,7 +494,21 @@ class Parser:
         level deeper than the line it is written on.
         """
         self._check_depth(self.depth + 1, offset)
-        return {"nested": self._parse_nested_document(inner, offset + 1)}
+        nested = self._parse_nested_document(inner, offset + 1)
+        if (
+            nested
+            and "id" not in nested[0]
+            and "nested" not in nested[0]
+            and nested[0].get("children")
+            and not inner.lstrip(" \t").startswith(("\n", "\r"))
+            and not inner.rstrip(" \t").endswith(("\n", "\r"))
+        ):
+            raise ParseError.syntax(
+                self.source,
+                offset + len(inner) + 1,
+                "Ambiguous group continuation; put the closing parenthesis on its own line",
+            )
+        return {"nested": nested}
 
     def _parse_nested_document(self, inner: str, offset: int) -> List[Dict]:
         """
@@ -596,8 +588,6 @@ class Parser:
         paren_depth = 0
         counted = 0
         position = 0
-        # Where the last delimited reference skipped ends: a token starts there.
-        token_floor = 0
 
         while True:
             found = _COLON_OR_QUOTE.search(text, position)
@@ -608,41 +598,15 @@ class Parser:
 
             if text[i] == ":":
                 if paren_depth == 0:
-                    inner_end = self._inner_colons_end(text, i, token_floor)
-                    if inner_end == -1:
-                        # Only return colon if it's outside quotes AND at parenthesis depth 0
-                        return i
-                    position = inner_end
-                else:
-                    position = i + 1
+                    return i
+                position = i + 1
             else:
                 end = self._skip_quoted_string(text, i, offset)
                 if end > i:
                     position = end
-                    token_floor = end
                 else:
                     position = i + 1
             counted = position
-
-    @staticmethod
-    def _inner_colons_end(text: str, position: int, token_floor: int) -> int:
-        """
-        Where the run of colons at ``position`` of ``text`` ends when it belongs
-        to a bare reference, as in ``12:30`` (issue #444), or -1 when it
-        separates an ID from its values. A delimited reference that ends at
-        ``token_floor`` was read before it, so a token starts there.
-
-        The colons belong to a bare reference only when one is written right
-        before them: not a delimited reference, and not a versioned literal.
-        """
-        if position == 0 or position == token_floor or text[position - 1] in _BARE_REFERENCE_END:
-            return -1
-        token_start = position - 1
-        while token_start > token_floor and text[token_start - 1] not in _BARE_REFERENCE_END:
-            token_start -= 1
-        if reference_literal_end(text, token_start) == position:
-            return -1
-        return inner_colons_end(text, position)
 
     def _parse_values(self, text: str, offset: int) -> List[Dict]:
         """Parse a space-separated list of values, which starts at ``offset``."""
@@ -659,6 +623,10 @@ class Parser:
             if i >= len(text):
                 break
 
+            if text[i] == ":":
+                raise ParseError.syntax(
+                    self.source, offset + i, "Unexpected ':' in values; quote references containing colons"
+                )
             # Try to extract the next value
             value_end, value_text = self._extract_next_value(text, i, offset)
             if value_text and value_text.strip():
@@ -697,7 +665,8 @@ class Parser:
         if text[start] == "(":
             end = self._find_matching_paren(text, start, offset)
             if end >= 0:
-                return (end + 1, text[start : end + 1])
+                end += 1
+                return (end, text[start:end])
             return (len(text), text[start:])
 
         # Regular value - read until space or end. A delimited reference was
@@ -705,9 +674,9 @@ class Parser:
         # reference and does not hide the spaces after it: ('x y) is the two
         # references 'x and y, as the reference grammar (js/src/grammar.pegjs)
         # reads it.
-        i = text.find(" ", start)
-        if i < 0:
-            i = len(text)
+        i = start
+        while i < len(text) and text[i] not in " \t\n\r:":
+            i += 1
 
         return (i, text[start:i])
 
@@ -737,7 +706,8 @@ class Parser:
         # Delimited references (any N quotes, or a bare delimiter pair)
         quoted = self._quoted_at(reference, 0, start)
         if quoted is not None:
-            return quoted[0], self.source[start : start + quoted[1]]
+            quoted_end = start + quoted[1]
+            return quoted[0], self.source[start:quoted_end]
         # Unquoted
         return reference, self.source[start:end]
 

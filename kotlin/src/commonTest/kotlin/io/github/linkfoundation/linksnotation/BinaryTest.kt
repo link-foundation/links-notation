@@ -64,7 +64,7 @@ class BinaryTest {
             "(\"\": () \"\" (b))",
             "a:\n  b\n  c",
             "\"#x\" \"λ😀\" \"007\" \"18446744073709551615\"",
-            "# comment\n(a # tail\n b)",
+            "# comment\n(a # tail\n b\n)",
         )) {
             val model = Parser().parse(source)
             for (external in listOf(false, true)) {

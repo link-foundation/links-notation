@@ -67,7 +67,13 @@ jobs:
           distribution: "temurin"
           cache: gradle
       - name: Test on the JVM, Node.js and WebAssembly
-        run: ./gradlew --no-daemon --console=plain jvmTest jsNodeTest wasmJsNodeTest
+        # Gradle normally retries Maven HTTP 429s after 1 and 2 seconds.
+        # Allow a longer rate-limit window without rerunning the test tasks.
+        run: |
+          ./gradlew --no-daemon --console=plain \
+            -Dorg.gradle.internal.repository.max.tentatives=4 \
+            -Dorg.gradle.internal.repository.initial.backoff=15000 \
+            jvmTest jsNodeTest wasmJsNodeTest
       - uses: actions/setup-node@v7.1.0
         with:
           node-version: "26.13.1"

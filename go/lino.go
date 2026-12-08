@@ -159,7 +159,35 @@ func (l *Link) Format(lessParentheses bool) string {
 
 // FormatWithConfig formats the link using a FormatConfig object.
 func (l *Link) FormatWithConfig(config *FormatConfig) string {
+	if config.Duplet {
+		l = l.toDuplet(make(map[*Link]bool))
+	}
 	return l.formatWithConfig(config, false)
+}
+
+func (l *Link) toDuplet(ancestors map[*Link]bool) *Link {
+	if len(l.Values) == 0 {
+		return l
+	}
+	if ancestors[l] {
+		panic("duplet formatting requires an acyclic link tree")
+	}
+	ancestors[l] = true
+	defer delete(ancestors, l)
+	normalized := *l
+	values := make([]*Link, len(l.Values))
+	for i, value := range l.Values {
+		values[i] = value.toDuplet(ancestors)
+	}
+	if len(values) > 2 {
+		tail := values[len(values)-1]
+		for i := len(values) - 2; i > 0; i-- {
+			tail = &Link{Values: []*Link{values[i], tail}}
+		}
+		values = []*Link{values[0], tail}
+	}
+	normalized.Values = values
+	return &normalized
 }
 
 func (l *Link) formatWithConfig(config *FormatConfig, isCompoundValue bool) string {
@@ -307,10 +335,8 @@ func escapeReference(reference string) string {
 // anything else is quoted, or written as a versioned literal when it is empty
 // or holds a control character.
 //
-// The answer is deliberately conservative, so the text also reads back with
-// releases older than the one that made bare 12:30 and tag #release legal
-// (issue #444): a colon, a whitespace character, a parenthesis, a quote, and a
-// # that starts the text still ask for quotes.
+// Conservative quoting preserves the reference in any position,
+// including at the beginning of a line.
 //
 //	QuoteReference("plain")     // plain
 //	QuoteReference("has space") // 'has space'

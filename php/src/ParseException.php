@@ -55,6 +55,15 @@ class ParseException extends Exception
         return $error;
     }
 
+    public static function syntax(string $document, int $offset, string $message): self
+    {
+        [$offset, $line, $column, $lineText] = self::locate($document, $offset);
+        $error = new self("line {$line}, column {$column}: {$message}\n" . self::quote($line, $lineText, $column));
+        $error->setPosition($offset, $line, $column, $lineText, null);
+
+        return $error;
+    }
+
     /**
      * Say where the offending position is: at byte $offset, on line $line at
      * $column, which reads $lineText; $maxDepth is set when the document is

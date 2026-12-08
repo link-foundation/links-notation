@@ -203,16 +203,6 @@ std::optional<std::size_t> reference_literal_end(std::string_view text, std::siz
   return std::nullopt;
 }
 
-std::optional<std::size_t> inner_colons_end(std::string_view text, std::size_t position) {
-  std::size_t after = position;
-  while (after < text.size() && text[after] == ':') ++after;
-  if (after == position || after >= text.size()) return std::nullopt;
-  const char next = text[after];
-  if (is_whitespace_byte(next) || next == '(' || next == ':' || next == ')' || is_quote(next)) return std::nullopt;
-  if (has_reference_literal_prefix(text.substr(after))) return std::nullopt;
-  return after;
-}
-
 std::optional<std::size_t> delimited_token_end(std::string_view document, std::size_t start,
                                                const DelimitedReferences& references) {
   if (const auto literal = reference_literal_end(document, start)) return literal;

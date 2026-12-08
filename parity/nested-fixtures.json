@@ -201,12 +201,12 @@
   },
   {
     "id": "colon-inside-references",
-    "input": "time 12:30\nurl https://example.com/a#b\ntype std::string\n",
+    "input": "time '12:30'\nurl 'https://example.com/a#b'\ntype 'std::string'\n",
     "nested": "time '12:30'\nurl 'https://example.com/a#b'\ntype 'std::string'"
   },
   {
     "id": "colon-after-reference-id",
-    "input": "a:b: c\nd:\"e f\"\ng:(h i)\nj :k\n",
+    "input": "'a:b': c\nd:\"e f\"\ng:(h i)\nj :k\n",
     "nested": "'a:b': c\nd: 'e f'\ng:\n  h i\nj: k"
   },
   {
@@ -273,5 +273,30 @@
     "id": "bare-name-descendant-singlet",
     "input": "(root: (branch (b)))",
     "nested": "root:\n  branch\n    (b)"
+  },
+  {
+    "id": "colon-without-spaces",
+    "input": "(owl:Class)\nowl:Class\n  kind owl.Class\n",
+    "nested": "owl: Class\nowl: Class\n(owl: Class) (kind owl.Class)"
+  },
+  {
+    "id": "quoted-identifier-spelling",
+    "input": "'a b': c d\n'owl:Class': \"rdfs:Class\" `owl:Class` ~1{613a62}\n",
+    "nested": "'a b': c d\n'owl:Class': 'rdfs:Class' 'owl:Class' 'a:b'"
+  },
+  {
+    "id": "ontology-bootstrap-comments",
+    "input": "\n#x: hidden\nlink: link link\n\ntype: type type # self-edge\n'#x': b #x\n// a comment\n",
+    "nested": "link: link link\ntype: type type\n'#x': b '#x'\n// a comment"
+  },
+  {
+    "id": "explicit-group-block",
+    "input": "a: (\n  b\n    c\n)",
+    "nested": "a:\n  (b) ((b) (c))"
+  },
+  {
+    "id": "tab-in-values",
+    "input": "a:\n\t# comment\n\t\n  b\tc",
+    "nested": "a:\n  b c"
   }
 ]

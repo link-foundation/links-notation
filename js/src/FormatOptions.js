@@ -14,6 +14,7 @@ export class FormatOptions {
    * @param {boolean} [options.groupConsecutive=false] - If true, group consecutive links with same ID
    * @param {string} [options.indentString="  "] - String to use for indentation
    * @param {boolean} [options.preferInline=true] - If true, prefer inline format when under thresholds
+   * @param {boolean} [options.duplet=false] - Right-nest lists of more than two values
    */
   constructor(options = {}) {
     this.lessParentheses = options.lessParentheses ?? false;
@@ -23,6 +24,7 @@ export class FormatOptions {
     this.groupConsecutive = options.groupConsecutive ?? false;
     this.indentString = options.indentString ?? '  ';
     this.preferInline = options.preferInline ?? true;
+    this.duplet = options.duplet ?? false;
   }
 
   /**

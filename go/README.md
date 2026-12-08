@@ -278,10 +278,9 @@ links, _ := lino.Parse(`("New York": city state)`)
 // Special characters
 links, _ := lino.Parse(`('key with: colons': 'value')`)
 
-// Colons between the characters of a bare reference belong to it, so times,
-// URLs and qualified names need no quotes; a colon followed by whitespace, a
-// parenthesis, a quote or a versioned literal still ends an ID
-links, _ = lino.Parse("time 12:30\nurl https://example.com/a#b\nstd::string: type")
+// Quote references with colons.
+links, _ = lino.Parse("time '12:30'\n" +
+    "url 'https://example.com/a#b'\n'std::string': type")
 ```
 
 ### Indented Syntax

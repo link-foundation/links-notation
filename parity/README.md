@@ -189,3 +189,23 @@ back as separate links. Java has no threshold formatter, as documented above.
 The existing exclusions for models that cannot read back from inline formatting
 (empty links used as values, and named empty-value links used as values) apply
 here too. A named empty-value root is written as `name:`.
+
+## Layout, duplets, and resolved graphs
+
+The shared text and syntax fixtures cover bare colon separators and quoted
+identifiers, blank lines, contextual hash comments, explicit parenthesized
+blocks, and tabs in values. Each native suite also rejects ambiguous inline
+group continuations, tab-indented content, compound IDs, and bare colons
+inside value references. The Go, Java, PHP, and Python parsers retain their
+legacy acceptance of an empty ID before a colon. New documents can spell
+an empty string ID portably with `~1{}`.
+
+The ten native suites pin the same recursive right-nested duplet form,
+unchanged default output, and idempotence. The option sits alongside the
+native formatting configuration and is off by default.
+See [duplet formatting](../docs/duplet-format.md).
+
+The optional graph resolver is exposed in JavaScript and Rust. The other
+eight bindings provide the same string-ID forest used by the resolver;
+their consumers can follow the graph-building algorithm documented with
+the [reference graph APIs](../docs/reference-graphs.md).
