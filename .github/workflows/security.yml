@@ -140,7 +140,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26.13.1'
       # moderate, not high: the minimatch (GHSA-g3hv-75wg-m249) and glob
@@ -163,7 +163,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26.13.1'
       - name: Test the yarn lock audit
