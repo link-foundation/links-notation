@@ -53,7 +53,7 @@ jobs:
       # npm itself does the publishing: trusted publishing needs npm >= 11.5.1,
       # and setup-node writes the registry entry ~/.npmrc that npm reads.
       - name: Setup Node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: "26.13.1"
           registry-url: "https://registry.npmjs.org"
