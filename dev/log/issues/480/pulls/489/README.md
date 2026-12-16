@@ -54,7 +54,7 @@ exercise values and IDs in nested, indented and single-line documents.
    edges and a backtick excluded its wrappers. See report.txt and
    [codec issue 109](https://github.com/link-foundation/lino-objects-codec/issues/109).
    A JS regression checks this case. Rust cannot construct such a str.
-5. The [binding matrix](../../../../../parity/README.md#serializer-quoting)
+5. The [binding matrix](../../../../../../parity/README.md#serializer-quoting)
    maps the API options. Shared text and nested vectors check the parsed
    values and canonical reformatting of the three spellings. Native quote
    tests check the public entry points. The failures were deterministic,
@@ -68,3 +68,13 @@ model LiNo's opening runs. Reusing the existing LiNo classifier keeps hash
 comments, literal prefixes and whitespace consistent across bindings.
 [MDN on toWellFormed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toWellFormed)
 explains why replacement is suitable for the probe and lossy for payloads.
+
+## CI follow-up
+
+The numbered excerpts in ci-646d3205.log show three independent failures.
+Composer validation required refreshing the lock hash after the version bump.
+Strict validation and PHP lint passed after regenerating it. Swift listed
+fixture IDs explicitly and Kotlin asserted the count at line 43. Both now
+include the new case, bringing the total to 48. The link checker resolved the
+matrix under dev instead of the repository root. The corrected path traverses
+all six parent directories.
