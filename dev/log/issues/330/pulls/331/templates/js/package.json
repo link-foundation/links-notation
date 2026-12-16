@@ -97,6 +97,9 @@
   "overrides": {
     "command-stream": {
       "cross-spawn": "^7.1.2"
+    },
+    "@peggyjs/from-mem": {
+      "semver": "$semver"
     }
   }
 }
