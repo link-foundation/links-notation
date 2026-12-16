@@ -328,12 +328,7 @@ func escapeReference(reference string) string {
 	return formatReference(reference)
 }
 
-// QuoteReference writes one reference so that a parser reads it back as
-// exactly this text, in the ID or value position of any link. It is the
-// function Format uses to write every reference (the same as
-// FormatBinaryReference): text that needs no delimiters is returned as it is;
-// anything else is quoted, or written as a versioned literal when it is empty
-// or holds a control character.
+// QuoteReference writes a readable token, retaining line breaks and tabs.
 //
 // Conservative quoting preserves the reference in any position,
 // including at the beginning of a line.
@@ -345,7 +340,51 @@ func escapeReference(reference string) string {
 //
 // It panics when reference is not valid UTF-8.
 func QuoteReference(reference string) string {
-	return escapeReference(reference)
+	return QuoteReferenceWith(reference, QuoteOptions{})
+}
+
+// QuoteOptions controls token spelling. Delimiter requests doubled escapes.
+type QuoteOptions struct {
+	Force, Doubled, Canonical bool
+	Delimiter                 string
+}
+
+// QuoteReferenceWith preserves tabs and line breaks unless Canonical is set.
+func QuoteReferenceWith(text string, options QuoteOptions) string {
+	const quotes = "'\"`"
+	if d := options.Delimiter; d != "" && (len(d) != 1 || !strings.Contains(quotes, d)) {
+		panic("invalid delimiter")
+	}
+	if options.Canonical {
+		return escapeReference(text)
+	}
+	probe := strings.NewReplacer("\n", " ", "\r", " ", "\t", " ").Replace(text)
+	raw := escapeReference(probe)
+	if strings.HasPrefix(raw, "~1{") {
+		return escapeReference(text)
+	}
+	if !options.Force && raw == text {
+		return text
+	}
+	best := ""
+	for _, c := range quotes {
+		q := string(c)
+		if strings.HasPrefix(text, q) {
+			continue
+		}
+		token := q + strings.ReplaceAll(text, q, q+q) + q
+		if options.Delimiter == q {
+			return token
+		}
+		if best == "" || len(token) < len(best) {
+			best = token
+		}
+	}
+	if !options.Doubled && options.Delimiter == "" && raw != probe && len(raw) < len(best) {
+		wrapper := raw[:(len(raw)-len(probe))/2]
+		return wrapper + text + wrapper
+	}
+	return best
 }
 
 // NeedsQuoting reports whether one reference has to be quoted (or written as a

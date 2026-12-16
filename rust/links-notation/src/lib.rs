@@ -1354,19 +1354,21 @@ fn group_consecutive_links(links: &[LiNo<String>]) -> Vec<LiNo<String>> {
 
 /// Escape a reference string by adding quotes if necessary.
 fn escape_reference(reference: &str) -> String {
-    quote_reference(reference)
+    reference_literal::format_reference(reference)
 }
 
-/// Writes one reference so that a parser reads it back as exactly this text,
-/// in the ID or value position of any link.
-///
-/// This is the function the formatter writes every reference with. Text that
-/// needs no delimiters is returned as it is; anything else is quoted, or
-/// written as a versioned literal when it is empty or holds a control
-/// character.
-///
-/// Conservative quoting preserves the reference in any position,
-/// including at the beginning of a line.
+/// Serializer options for [quote_reference_with]. Canonical selects the
+/// original document spelling. A preferred delimiter uses doubled escapes.
+#[derive(Clone, Copy, Default, Debug)]
+pub struct QuoteOptions {
+    pub force: bool,
+    pub delimiter: Option<char>,
+    pub doubled: bool,
+    pub canonical: bool,
+    pub legacy: bool,
+}
+
+/// Write a readable token, retaining line breaks and tabs.
 ///
 /// # Examples
 /// ```
@@ -1379,7 +1381,62 @@ fn escape_reference(reference: &str) -> String {
 /// assert_eq!(quote_reference(""), "~1{}");
 /// ```
 pub fn quote_reference(reference: &str) -> String {
-    reference_literal::format_reference(reference)
+    quote_reference_with(reference, QuoteOptions::default())
+}
+
+/// Write a token with explicit quoting options.
+/// Panics if the delimiter is not a single, double or backtick quote.
+pub fn quote_reference_with(text: &str, options: QuoteOptions) -> String {
+    let quotes = ['\'', '"', '`'];
+    assert!(
+        options.delimiter.is_none_or(|q| quotes.contains(&q)),
+        "invalid delimiter"
+    );
+    if options.canonical
+        || text.is_empty()
+        || text.bytes().any(|b| matches!(b,0..=8|11|12|14..=31|127))
+    {
+        return escape_reference(text);
+    }
+    let probe = text.replace(['\r', '\n', '\t'], " ");
+    let raw = escape_reference(&probe);
+    if !options.force && raw == text {
+        return text.to_owned();
+    }
+    if options.legacy && options.delimiter.is_none() {
+        if let Some(token) = quotes[..2]
+            .iter()
+            .copied()
+            .filter(|&q| !text.starts_with(q) && !text.ends_with(q))
+            .map(|q| format!("{q}{}{q}", text.replace(q, &format!("{q}{q}"))))
+            .min_by_key(String::len)
+        {
+            return token;
+        }
+        return if text.contains('`') {
+            encode_reference_literal(text)
+        } else {
+            format!("`{text}`")
+        };
+    }
+    let mut best = String::new();
+    for q in quotes {
+        if text.starts_with(q) {
+            continue;
+        }
+        let token = format!("{q}{}{q}", text.replace(q, &format!("{q}{q}")));
+        if options.delimiter == Some(q) {
+            return token;
+        }
+        if best.is_empty() || token.len() < best.len() {
+            best = token;
+        }
+    }
+    if !options.doubled && options.delimiter.is_none() && raw != probe && raw.len() < best.len() {
+        let wrapper = &raw[..(raw.len() - probe.len()) / 2];
+        return format!("{wrapper}{text}{wrapper}");
+    }
+    best
 }
 
 /// Whether one reference has to be quoted (or written as a versioned literal)

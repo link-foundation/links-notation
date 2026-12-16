@@ -180,20 +180,52 @@ class Link
     }
 
     /**
-     * Write one reference so that a parser reads it back as exactly this
-     * text, in the ID or value position of any link: the name escapeReference()
-     * gives the same function to code that thinks in quoting rather than
-     * escaping. Text that needs no delimiters is returned as it is; anything
-     * else is quoted, or written as a versioned literal when it is empty or
-     * holds a control character, and null gives ''.
+     * Write a readable token, retaining line breaks and tabs.
      *
      * Conservative quoting preserves the reference in any position,
      * including at the beginning of a line. `plain` gives `plain`, `has space` gives `'has space'`,
      * `#release` gives `'#release'` and '' gives `~1{}`.
      */
-    public static function quoteReference(?string $reference): string
-    {
-        return self::escapeReference($reference);
+    public static function quoteReference(
+        ?string $reference,
+        bool $force = false,
+        ?string $delimiter = null,
+        bool $doubled = false,
+        bool $canonical = false
+    ): string {
+        $quotes = ["'", '"', '`'];
+        if ($delimiter !== null && !in_array($delimiter, $quotes, true)) {
+            throw new \InvalidArgumentException('Invalid delimiter');
+        }
+        if ($canonical || $reference === null) {
+            return self::escapeReference($reference);
+        }
+        $probe = strtr($reference, "\r\n\t", '   ');
+        $raw = self::escapeReference($probe);
+        if (str_starts_with($raw, '~1{')) {
+            return self::escapeReference($reference);
+        }
+        if (!$force && $raw === $reference) {
+            return $reference;
+        }
+        $best = '';
+        foreach ($quotes as $quote) {
+            if (str_starts_with($reference, $quote)) {
+                continue;
+            }
+            $token = $quote . str_replace($quote, $quote . $quote, $reference) . $quote;
+            if ($quote === $delimiter) {
+                return $token;
+            }
+            if ($best === '' || strlen($token) < strlen($best)) {
+                $best = $token;
+            }
+        }
+        if (!$doubled && $delimiter === null && $raw !== $probe && strlen($raw) < strlen($best)) {
+            $wrapper = substr($raw, 0, intdiv(strlen($raw) - strlen($probe), 2));
+            return $wrapper . $reference . $wrapper;
+        }
+        return $best;
     }
 
     /**

@@ -39,7 +39,8 @@ class QuoteReferenceTest {
         assertEquals("'\"'", quoteReference("\""))
         assertEquals("\"'\"", quoteReference("'"))
         assertEquals("~1{}", quoteReference(""))
-        assertEquals("~1{610a62}", quoteReference("a\nb"))
+        assertEquals("'a\nb'", quoteReference("a\nb"))
+        assertEquals("'42'", quoteReferenceWith("42", force = true))
         for (text in listOf("has space", "12:30", "#release", "", "\"", "a\nb")) {
             assertTrue(needsQuoting(text), text)
         }

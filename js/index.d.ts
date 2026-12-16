@@ -139,14 +139,20 @@ export function escapeReference(
 /** Decode a complete escaped reference, including n-quotes and versioned literals. */
 export function unescapeReference(reference: string): string;
 
-/**
- * Write one reference so a parser reads it back as exactly this text, in an ID
- * or a value: the same function as `escapeReference`. Conservative: a colon, a
- * whitespace character, a parenthesis, a quote, and a leading `#` are quoted.
- */
+export interface QuoteReferenceOptions extends EscapeReferenceOptions {
+  /** Return exactly the previous escapeReference spelling. */
+  canonical?: boolean;
+  force?: boolean;
+  delimiter?: "'" | '"' | '`';
+  doubled?: boolean;
+  /** Permit unpaired surrogates for in-memory text only. */
+  legacy?: boolean;
+}
+
+/** Write a readable reference, preserving tabs and line breaks. */
 export function quoteReference(
   reference: string | null | undefined,
-  options?: EscapeReferenceOptions
+  options?: QuoteReferenceOptions
 ): string;
 
 /** Whether `quoteReference` changes the text: it cannot be written bare. */

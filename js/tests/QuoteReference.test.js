@@ -36,7 +36,7 @@ test('quoteReference quotes text a parser would read differently', () => {
   expect(quoteReference('"')).toBe("'\"'");
   expect(quoteReference("'")).toBe('"\'"');
   expect(quoteReference('')).toBe('~1{}');
-  expect(quoteReference('a\nb')).toBe('~1{610a62}');
+  expect(quoteReference('a\nb')).toBe("'a\nb'");
   for (const text of ['has space', '12:30', '#release', '', '"', 'a\nb']) {
     expect(needsQuoting(text)).toBe(true);
   }
@@ -187,4 +187,37 @@ test('every formatted link reads back as the same link', () => {
       tree(parser.parse(formatLinks(links)))
     );
   }
+});
+
+test('serializer quote policies preserve the original text', () => {
+  expect(quoteReference('42', { force: true })).toBe("'42'");
+  expect(quoteReference('a\nb', { canonical: true })).toBe('~1{610a62}');
+  expect(quoteReference("it's", { delimiter: "'" })).toBe("'it''s'");
+  expect(quoteReference('#\udc00', { legacy: true })).toBe("'#\udc00'");
+  expect(() => quoteReference('#\udc00')).toThrow(TypeError);
+  for (const text of [...TRICKY, ...texts(300, 480), '#\udc00']) {
+    for (const delimiter of ["'", '"', '`']) {
+      const token = quoteReference(text, {
+        legacy: true,
+        force: true,
+        delimiter,
+      });
+      expect(parser.parse(`(k ${token})`)[0].values[1].id).toBe(text);
+    }
+  }
+});
+
+test('shortest and codec spellings', () => {
+  expect(quoteReference('a\'"b')).toBe('`a\'"b`');
+  expect(quoteReference('a\'"b', { legacy: true })).toBe("'a''\"b'");
+  expect(quoteReference('a\'"`b')).toBe("'a''\"`b'");
+  expect(quoteReference('a\r\n\tb')).toBe("'a\r\n\tb'");
+  expect(quoteReference("end'", { delimiter: "'" })).toBe("'end'''");
+  expect(() => quoteReference('x', { delimiter: 'x' })).toThrow(TypeError);
+});
+
+test('legacy fallback preserves lone surrogates with every delimiter', () => {
+  const text = '\'\udc00\x60"';
+  const token = quoteReference(text, { legacy: true });
+  expect(parser.parse(`(k ${token})`)[0].values[1].id).toBe(text);
 });

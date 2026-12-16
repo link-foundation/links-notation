@@ -212,11 +212,7 @@ public class Link {
   }
 
   /**
-   * Write one reference so that a parser reads it back as exactly this text, in the ID or value
-   * position of any link: the name {@link #escapeReference(String)} gives the same function to code
-   * that thinks in quoting rather than escaping. Text that needs no delimiters is returned as it
-   * is; anything else is quoted, or written as a versioned literal when it is empty or holds a
-   * control character.
+   * Write a readable token, retaining line breaks and tabs.
    *
    * <p>Conservative quoting preserves the reference in any position, including at the beginning of
    * a line.
@@ -234,7 +230,34 @@ public class Link {
    * @throws IllegalArgumentException if the reference is not well-formed Unicode text
    */
   public static String quoteReference(String reference) {
-    return escapeReference(reference);
+    return quoteReference(reference, false, null, false, false);
+  }
+
+  /** Select a readable spelling or retain the canonical document spelling. */
+  public static String quoteReference(
+      String text, boolean force, Character delimiter, boolean doubled, boolean canonical) {
+    String quotes = "'\"`";
+    if (delimiter != null && quotes.indexOf(delimiter) < 0) {
+      throw new IllegalArgumentException("Invalid delimiter");
+    }
+    if (canonical || text == null) return escapeReference(text);
+    String probe = text.replace('\n', ' ').replace('\r', ' ').replace('\t', ' ');
+    String raw = escapeReference(probe);
+    if (raw.startsWith("~1{")) return escapeReference(text);
+    if (!force && raw.equals(text)) return text;
+    String best = "";
+    for (char c : quotes.toCharArray()) {
+      String q = String.valueOf(c);
+      if (text.startsWith(q)) continue;
+      String token = q + text.replace(q, q + q) + q;
+      if (delimiter != null && delimiter == c) return token;
+      if (best.isEmpty() || token.length() < best.length()) best = token;
+    }
+    if (!doubled && delimiter == null && !raw.equals(probe) && raw.length() < best.length()) {
+      String wrapper = raw.substring(0, (raw.length() - probe.length()) / 2);
+      return wrapper + text + wrapper;
+    }
+    return best;
   }
 
   /**

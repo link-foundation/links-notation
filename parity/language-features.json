@@ -1715,7 +1715,7 @@
     },
     {
       "id": "reference-quoting-api",
-      "description": "quoteReference and needsQuoting write one reference so a parser reads it back as exactly that text, quoting it only when it has to; the round trip is checked in ID, value, indented and nested positions",
+      "description": "Readable, forced, preferred-delimiter, doubled and canonical reference spelling with ID, value, indented and nested round trips",
       "contract": "native-suite",
       "implementations": {
         "js": {
@@ -2859,7 +2859,7 @@
         "js/src/references.js",
         "js/src/resolveReferences.js"
       ],
-      "sha256": "e220861db965c7b606efa3c316ed3d4b2c49a058b0f7b865b57138bde65b5e4d"
+      "sha256": "67a2e63fc939dc582ca5a4cfaea7eaa6ee70b2b77f3f547f5ad8a8081f331a2b"
     },
     "rust": {
       "files": [
@@ -2883,7 +2883,7 @@
         "rust/links-notation/src/stream_parser.rs",
         "rust/links-notation/src/syntax.rs"
       ],
-      "sha256": "40bc0bd63f6f8576b3189abadb446ae6a0869b95d3af9d9d6afd031b450a097b"
+      "sha256": "1fe8819876a10324620b6128dba4e86d0e18399ac3f77a75ee53f6ff11ac1949"
     },
     "python": {
       "files": [
@@ -2900,7 +2900,7 @@
         "python/links_notation/reference_literal.py",
         "python/links_notation/stream_parser.py"
       ],
-      "sha256": "f03a11a5eb42e09020a54c843e9ecbb4f3637293b88b46d1f6dbe746fa3233a3"
+      "sha256": "b362c7bff3b77452bad42dae5e3a376f663a387b4d253dc6a8da614be00f8442"
     },
     "java": {
       "files": [
@@ -2921,7 +2921,7 @@
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParseRuntimeException.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParser.java"
       ],
-      "sha256": "c4ade3f73c5c43c87b6734bcd1c83edb2847e0fa0ce25068caf50714e825fa6b"
+      "sha256": "ef684e81ee22fba018ab6b82f422b095c5403039f300e7219ce01aa94305f949"
     },
     "go": {
       "files": [
@@ -2935,7 +2935,7 @@
         "go/reference_literal.go",
         "go/stream_parser.go"
       ],
-      "sha256": "b0a1712bfaa02fded4cff45019f59ff2ced35f7cea439942d949c9056a0da167"
+      "sha256": "03b33511b395318de40decc9f7b15172a43b184d4810a3d1fc8bcdb07953206e"
     },
     "csharp": {
       "files": [
@@ -2970,7 +2970,7 @@
         "csharp/Link.Foundation.Links.Notation/_.cs",
         "csharp/Link.Foundation.Links.Notation/id.cs"
       ],
-      "sha256": "0dd3f92cc4e6e2c3e4d08cca818f6b2650750f2218152e0b521d45757ac7c270"
+      "sha256": "a003aa2e7ff337389f1cbd17e308f3cea428fd62af6d07fd4b5ca4d1e4ef54bf"
     },
     "php": {
       "files": [
@@ -2998,7 +2998,7 @@
         "php/src/StreamParseException.php",
         "php/src/StreamParser.php"
       ],
-      "sha256": "75cda912c090cacb5dff023b75337d23c7477fe99323f81d61f4c9868f78af95"
+      "sha256": "82c8e0d10d5ac2d35a50b7fbc627bceb635e3b8fd6bdab6029a28ae49748c34f"
     },
     "cpp": {
       "files": [
@@ -3032,7 +3032,7 @@
         "cpp/src/unicode.cpp",
         "cpp/src/unicode.hpp"
       ],
-      "sha256": "9dfa815184801ef9e6f0dddb4d946dc591f6ecbdfe83d897adae32063bfb4bf8"
+      "sha256": "0509a67df76817aa54a6c4f8a69e98fca052cda8cd9f50bfd27df4a6d55107d7"
     },
     "swift": {
       "files": [
@@ -3051,7 +3051,7 @@
         "swift/Sources/LinksNotation/Quotes.swift",
         "swift/Sources/LinksNotation/StreamParser.swift"
       ],
-      "sha256": "2b053dbdbac15044a706299a9162e6fdd8e0f9a014a8c7b734472c37aed51213"
+      "sha256": "b7c063daeeb776d02b40cd844280a9d401b38064b18eb9316b90e3b77b70ad02"
     },
     "kotlin": {
       "files": [
@@ -3074,7 +3074,7 @@
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/References.kt",
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/StreamParser.kt"
       ],
-      "sha256": "199c0f8cac7b71d9244132887f20c14fe0f5d8397962095ab52748f8dc45f049"
+      "sha256": "1900cbf9574a5256f3537a4e71460d2b748230f0ee5fb43ceb09cf3d2ef93380"
     }
   }
 }

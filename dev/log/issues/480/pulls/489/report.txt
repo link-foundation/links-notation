@@ -1,0 +1,11 @@
+While testing the compatibility path from #105 for link-foundation/links-notation#480 I reproduced a remaining JS case in js/src/format.js (blob fd4cafb7465fc205aa5d78bef6880c12d4bc403a). From the installed JS checkout, run with Node 22+:
+
+```js
+import { escapeReference } from './src/format.js';
+const value = "'\udc00\x60\"";
+console.log(escapeReference({value}));
+```
+
+The first and last characters exclude both preferred delimiters. The backtick rules out the next fallback. The final encodeReferenceLiteral call throws “Reference must be well-formed Unicode text”. In-memory parsing can preserve all the code units.
+
+Workaround and proposed fix: before encoding ill-formed strings, pick a delimiter different from the first character and double every occurrence including the final one. For example, wrap this input in double quotes after replacing each double quote with two. Check that parsing the result in a value position returns the exact input. Keep UTF-8 literal validation strict. After the serializer policy in https://github.com/link-foundation/links-notation/pull/489 ships, the legacy option could replace this logic. Check the equivalent Python and .NET fallbacks too.

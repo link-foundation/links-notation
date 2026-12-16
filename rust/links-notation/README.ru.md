@@ -15,7 +15,7 @@
 [dependencies]
 links-notation = { path = "." }  # Для локальной разработки
 # Или из реестра:
-# links-notation = "0.33.0"
+# links-notation = "0.34.0"
 ```
 
 ### Из исходного кода

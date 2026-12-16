@@ -46,13 +46,16 @@ inline std::string escape_reference(const char* reference, bool minimal = false)
   return escape_reference(std::string_view(reference), minimal);
 }
 
-/// Writes one reference so that a parser reads it back as exactly this text,
-/// in the ID or value position of any link: the same function as
-/// escape_reference, under the name code that thinks in quoting rather than
-/// escaping looks for. Text that needs no delimiters is returned as it is;
-/// anything else is quoted, or written as a versioned literal when it is empty
-/// or holds a control character. `minimal` is as for escape_reference.
-///
+struct QuoteOptions {
+  bool force = false;
+  std::optional<char> delimiter = std::nullopt;
+  bool doubled = false;
+  bool canonical = false;
+};
+
+std::string quote_reference_with(std::string_view text, QuoteOptions options, bool minimal = false);
+
+/// Writes a readable reference, preserving tabs and line breaks.
 /// Conservative quoting preserves the reference in any position,
 /// including at the beginning of a line.
 ///

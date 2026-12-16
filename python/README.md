@@ -228,8 +228,7 @@ Format a list of links into Links Notation.
 ### quote_reference and needs_quoting
 
 - `quote_reference(reference: Optional[str]) -> str`: one reference written so
-  a parser reads it back as exactly this text; the same as
-  `Link.escape_reference`
+  a parser reads it back exactly, preserving line breaks and tabs
 - `needs_quoting(reference: str) -> bool`: whether `quote_reference` changes
   the text; raises `TypeError` for anything but a string
 
@@ -275,7 +274,7 @@ its line is the empty reference, so `a ""` on one line never reaches into the
 lines after it.
 
 `quote_reference(text)` writes one reference so that a parser reads it back as
-exactly `text` (it is `Link.escape_reference` under a quoting name), and
+exactly `text`, and
 `needs_quoting(text)` reports whether that changes the text. Both stay
 conservative: colons, whitespace, parentheses, quotes and a leading `#` are
 still quoted.

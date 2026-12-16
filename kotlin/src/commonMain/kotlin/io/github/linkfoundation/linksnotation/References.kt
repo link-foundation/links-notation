@@ -150,12 +150,7 @@ fun escapeReference(
 }
 
 /**
- * Write one reference so that a parser reads it back as exactly this text, in
- * the ID or value position of any link, like JavaScript `quoteReference`: the
- * name [escapeReference] gives the same function to code that thinks in
- * quoting rather than escaping. Text that needs no delimiters is returned as
- * it is; anything else is quoted, or written as a versioned literal when it is
- * empty or holds a control character. [minimal] is as for [escapeReference].
+ * Write a readable token, retaining line breaks and tabs.
  *
  * Conservative quoting preserves the reference in any position,
  * including at the beginning of a line.
@@ -172,7 +167,37 @@ fun escapeReference(
 fun quoteReference(
     reference: String?,
     minimal: Boolean = false,
-): String = escapeReference(reference, minimal)
+): String = quoteReferenceWith(reference, minimal)
+
+/** Select a readable spelling or retain the canonical document spelling. */
+fun quoteReferenceWith(
+    reference: String?,
+    minimal: Boolean = false,
+    force: Boolean = false,
+    delimiter: Char? = null,
+    doubled: Boolean = false,
+    canonical: Boolean = false,
+): String {
+    val quotes = "'\"`"
+    require(delimiter == null || delimiter in quotes)
+    if (canonical || reference == null) return escapeReference(reference, minimal)
+    val probe = reference.replace('\n', ' ').replace('\r', ' ').replace('\t', ' ')
+    val raw = formatReference(probe)
+    if (raw.startsWith("~1{")) return formatReference(reference)
+    if (!force && probe == reference && escapeReference(reference, minimal) == reference) return reference
+    var best = ""
+    for (q in quotes) {
+        if (reference.startsWith(q)) continue
+        val token = q + reference.replace(q.toString(), "$q$q") + q
+        if (delimiter == q) return token
+        if (best.isEmpty() || token.length < best.length) best = token
+    }
+    if (!doubled && delimiter == null && raw != probe && raw.length < best.length) {
+        val wrapper = raw.take((raw.length - probe.length) / 2)
+        return wrapper + reference + wrapper
+    }
+    return best
+}
 
 /**
  * Whether one reference has to be quoted (or written as a versioned literal) to

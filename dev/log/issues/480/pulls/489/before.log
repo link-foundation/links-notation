@@ -1,0 +1,45 @@
+bun test v1.4.5 (a7733435c)
+
+js/tests/QuoteReference.test.js:
+(pass) quoteReference writes text that needs no delimiters as it is [1.85ms]
+34 |   expect(quoteReference('#release')).toBe("'#release'");
+35 |   expect(quoteReference('(a)')).toBe("'(a)'");
+36 |   expect(quoteReference('"')).toBe("'\"'");
+37 |   expect(quoteReference("'")).toBe('"\'"');
+38 |   expect(quoteReference('')).toBe('~1{}');
+39 |   expect(quoteReference('a\nb')).toBe("'a\nb'");
+                                      ^
+error: expect(received).toBe(expected)
+
+- "'a
+- b'"
++ "~1{610a62}"
+
+- Expected  - 2
++ Received  + 1
+
+      at <anonymous> (/tmp/gh-issue-solver-1797407443780/js/tests/QuoteReference.test.js:39:34)
+(fail) quoteReference quotes text a parser would read differently [26.06ms]
+(pass) quoteReference is escapeReference [1.10ms]
+(pass) needsQuoting refuses what is not text [0.48ms]
+(pass) every quoted reference reads back in every position [235.06ms]
+(pass) every formatted link reads back as the same link [11.37ms]
+188 |     );
+189 |   }
+190 | });
+191 |
+192 | test('serializer quote policies preserve the original text', () => {
+193 |   expect(quoteReference('42', {force:true})).toBe("'42'");
+                                                   ^
+error: expect(received).toBe(expected)
+
+Expected: "'42'"
+Received: "42"
+
+      at <anonymous> (/tmp/gh-issue-solver-1797407443780/js/tests/QuoteReference.test.js:193:46)
+(fail) serializer quote policies preserve the original text [0.53ms]
+
+ 5 pass
+ 2 fail
+ 15224 expect() calls
+Ran 7 tests across 1 file. [330.00ms]

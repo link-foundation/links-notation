@@ -75,7 +75,10 @@ TEST(QuoteReferenceTests, QuotesTextAParserWouldReadDifferently) {
   EXPECT_EQ(quote_reference("\""), "'\"'");
   EXPECT_EQ(quote_reference("'"), "\"'\"");
   EXPECT_EQ(quote_reference(""), "~1{}");
-  EXPECT_EQ(quote_reference("a\nb"), "~1{610a62}");
+  EXPECT_EQ(quote_reference("a\nb"), "'a\nb'");
+  QuoteOptions options;
+  options.force = true;
+  EXPECT_EQ(quote_reference_with("42", options), "'42'");
   for (const std::string text : {"has space", "12:30", "#release", "", "\"", "a\nb"}) {
     EXPECT_TRUE(needs_quoting(text)) << text;
   }

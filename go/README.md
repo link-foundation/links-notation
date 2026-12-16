@@ -188,10 +188,8 @@ func NeedsQuoting(reference string) bool
 ```
 
 `QuoteReference` writes one reference so that a parser reads it back as exactly
-that text, in the ID or value position of any link, the way `Format` writes
-every reference: text that needs no delimiters is returned as it is, anything
-else is quoted, or written as a versioned literal (`~1{...}`) when it is empty
-or holds a control character. `NeedsQuoting` reports whether `QuoteReference`
+that text. Tabs and line breaks stay readable. `NeedsQuoting` reports whether
+`QuoteReference`
 changes the text. Both are conservative: a colon, whitespace, a parenthesis, a
 quote and a leading `#` are always quoted, so the text reads back with older
 releases too.

@@ -15,7 +15,7 @@ Or add the dependency to your `composer.json`:
 ```json
 {
     "require": {
-        "link-foundation/links-notation": "^0.33"
+        "link-foundation/links-notation": "^0.34"
     }
 }
 ```
@@ -378,8 +378,7 @@ Represents a single link with an id and values.
 - `getValuesString(): string` - format the values without the surrounding link
 - `toLinkOrIdString(): string` - format as an id when the link is a bare reference
 - `static escapeReference(?string $reference): string` - quote a reference when needed
-- `static quoteReference(?string $reference): string` - the same function as `escapeReference`, under the
-  name the other bindings share
+- `static quoteReference(?string $reference): string` - preserve tabs and line breaks
 - `static needsQuoting(string $reference): bool` - `true` when `quoteReference` would change the reference
 - `getRawId(): ?string` / `setRawId(?string $rawId): void` - the ID exactly as the document wrote it
 - `getQuote(): ?string` - the quote character the ID was written between, or `null`

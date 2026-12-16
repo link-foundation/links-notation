@@ -1460,5 +1460,143 @@
     ],
     "format": "(a: (b c))",
     "lessParentheses": "a: (b c)"
+  },
+  {
+    "id": "serializer-quotes",
+    "feature": "quoted-references",
+    "input": "(k 42 '42' '42' true 'true' 'true' ~1{66697273740a7365636f6e64} 'first\nsecond' 'first\nsecond' ~1{09} '\t' '\t' `A \"quote\" and 'another'` `A \"quote\" and 'another'` \"A \"\"quote\"\" and 'another'\" \"'start\" \"'start\" \"'start\" \"end'\" \"end'\" \"end'\" '''a'\"`b''' 'a''\"`b' 'a''\"`b' `'both\"` `'both\"` `'both\"` ~1{} ~1{} ~1{})",
+    "expected": [
+      {
+        "id": null,
+        "values": [
+          {
+            "id": "k",
+            "values": []
+          },
+          {
+            "id": "42",
+            "values": []
+          },
+          {
+            "id": "42",
+            "values": []
+          },
+          {
+            "id": "42",
+            "values": []
+          },
+          {
+            "id": "true",
+            "values": []
+          },
+          {
+            "id": "true",
+            "values": []
+          },
+          {
+            "id": "true",
+            "values": []
+          },
+          {
+            "id": "first\nsecond",
+            "values": []
+          },
+          {
+            "id": "first\nsecond",
+            "values": []
+          },
+          {
+            "id": "first\nsecond",
+            "values": []
+          },
+          {
+            "id": "\t",
+            "values": []
+          },
+          {
+            "id": "\t",
+            "values": []
+          },
+          {
+            "id": "\t",
+            "values": []
+          },
+          {
+            "id": "A \"quote\" and 'another'",
+            "values": []
+          },
+          {
+            "id": "A \"quote\" and 'another'",
+            "values": []
+          },
+          {
+            "id": "A \"quote\" and 'another'",
+            "values": []
+          },
+          {
+            "id": "'start",
+            "values": []
+          },
+          {
+            "id": "'start",
+            "values": []
+          },
+          {
+            "id": "'start",
+            "values": []
+          },
+          {
+            "id": "end'",
+            "values": []
+          },
+          {
+            "id": "end'",
+            "values": []
+          },
+          {
+            "id": "end'",
+            "values": []
+          },
+          {
+            "id": "a'\"`b",
+            "values": []
+          },
+          {
+            "id": "a'\"`b",
+            "values": []
+          },
+          {
+            "id": "a'\"`b",
+            "values": []
+          },
+          {
+            "id": "'both\"",
+            "values": []
+          },
+          {
+            "id": "'both\"",
+            "values": []
+          },
+          {
+            "id": "'both\"",
+            "values": []
+          },
+          {
+            "id": "",
+            "values": []
+          },
+          {
+            "id": "",
+            "values": []
+          },
+          {
+            "id": "",
+            "values": []
+          }
+        ]
+      }
+    ],
+    "format": "(k 42 42 42 true true true ~1{66697273740a7365636f6e64} ~1{66697273740a7365636f6e64} ~1{66697273740a7365636f6e64} ~1{09} ~1{09} ~1{09} `A \"quote\" and 'another'` `A \"quote\" and 'another'` `A \"quote\" and 'another'` \"'start\" \"'start\" \"'start\" \"end'\" \"end'\" \"end'\" '''a'\"`b''' '''a'\"`b''' '''a'\"`b''' `'both\"` `'both\"` `'both\"` ~1{} ~1{} ~1{})",
+    "lessParentheses": "k 42 42 42 true true true ~1{66697273740a7365636f6e64} ~1{66697273740a7365636f6e64} ~1{66697273740a7365636f6e64} ~1{09} ~1{09} ~1{09} `A \"quote\" and 'another'` `A \"quote\" and 'another'` `A \"quote\" and 'another'` \"'start\" \"'start\" \"'start\" \"end'\" \"end'\" \"end'\" '''a'\"`b''' '''a'\"`b''' '''a'\"`b''' `'both\"` `'both\"` `'both\"` ~1{} ~1{} ~1{}"
   }
 ]
