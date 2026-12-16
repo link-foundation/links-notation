@@ -31,7 +31,13 @@ def test_quote_reference_quotes_text_a_parser_would_read_differently():
     assert quote_reference('"') == "'\"'"
     assert quote_reference("'") == '"\'"'
     assert quote_reference("") == "~1{}"
-    assert quote_reference("a\nb") == "~1{610a62}"
+    assert quote_reference("a\nb") == "'a\nb'"
+    assert quote_reference("42", force=True) == "'42'"
+    assert quote_reference("it's", delimiter="'") == "'it''s'"
+    assert quote_reference("a\nb", canonical=True) == "~1{610a62}"
+    assert quote_reference("a'\"b", legacy=True) == "'a''\"b'"
+    token = quote_reference("#\udc00", legacy=True)
+    assert Parser().parse(f"(k {token})")[0].values[1].id == "#\udc00"
     for text in ["has space", "12:30", "#release", "", '"', "a\nb"]:
         assert needs_quoting(text) is True
 

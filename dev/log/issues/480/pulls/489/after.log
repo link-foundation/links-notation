@@ -1,0 +1,17 @@
+bun test v1.4.5 (a7733435c)
+
+tests/QuoteReference.test.js:
+(pass) quoteReference writes text that needs no delimiters as it is [1.22ms]
+(pass) quoteReference quotes text a parser would read differently [1.20ms]
+(pass) quoteReference is escapeReference [0.93ms]
+(pass) needsQuoting refuses what is not text [0.28ms]
+(pass) every quoted reference reads back in every position [182.98ms]
+(pass) every formatted link reads back as the same link [12.01ms]
+(pass) serializer quote policies preserve the original text [10.34ms]
+(pass) shortest and codec spellings [0.20ms]
+(pass) legacy fallback preserves lone surrogates with every delimiter [0.07ms]
+
+ 9 pass
+ 0 fail
+ 16228 expect() calls
+Ran 9 tests across 1 file. [226.00ms]

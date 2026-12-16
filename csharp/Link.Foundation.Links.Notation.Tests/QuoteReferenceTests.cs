@@ -56,7 +56,13 @@ namespace Link.Foundation.Links.Notation.Tests
             Assert.Equal("'\"'", Link<string>.QuoteReference("\""));
             Assert.Equal("\"'\"", Link<string>.QuoteReference("'"));
             Assert.Equal("~1{}", Link<string>.QuoteReference(""));
-            Assert.Equal("~1{610a62}", Link<string>.QuoteReference("a\nb"));
+            Assert.Equal("'a\nb'", Link<string>.QuoteReference("a\nb"));
+            Assert.Equal("'42'", Link<string>.QuoteReferenceWith("42", force: true));
+            Assert.Equal("'it''s'", Link<string>.QuoteReferenceWith("it's", delimiter: '\''));
+            Assert.Equal("~1{610a62}", Link<string>.QuoteReferenceWith("a\nb", canonical: true));
+            Assert.Equal("'a''\"b'", Link<string>.QuoteReferenceWith("a'\"b", legacy: true));
+            var token = Link<string>.QuoteReferenceWith("#\udc00", legacy: true);
+            Assert.Equal("#\udc00", new Parser().Parse($"(k {token})").First().Values![1].Id);
             foreach (var text in new[] { "has space", "12:30", "#release", "", "\"", "a\nb" })
             {
                 Assert.True(Link<string>.NeedsQuoting(text));

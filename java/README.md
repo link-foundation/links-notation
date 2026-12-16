@@ -12,7 +12,7 @@ Add the dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.link-foundation</groupId>
     <artifactId>links-notation</artifactId>
-    <version>0.33.0</version>
+    <version>0.34.0</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ Add the dependency to your `pom.xml`:
 Add the dependency to your `build.gradle`:
 
 ```groovy
-implementation 'io.github.link-foundation:links-notation:0.33.0'
+implementation 'io.github.link-foundation:links-notation:0.34.0'
 ```
 
 ### Local Development Setup
@@ -368,7 +368,7 @@ Represents a single link with ID and values.
 - `static quoteReference(String reference)` - Write one reference so that a
   parser reads it back as exactly this text in the ID or value position of any
   link: bare when it needs no delimiters, otherwise quoted, or a versioned
-  literal (`~1{...}`) when it is empty or holds a control character. It is
+  literal for empty text and controls other than tabs and line breaks. It is
   conservative: a colon, whitespace, a parenthesis, a quote and a leading `#`
   are always quoted, so the text also reads back with older releases
   (`quoteReference("12:30")` is `'12:30'`, `quoteReference("#release")` is

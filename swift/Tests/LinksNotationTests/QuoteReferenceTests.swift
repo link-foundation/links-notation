@@ -29,7 +29,8 @@ final class QuoteReferenceTests: XCTestCase {
         XCTAssertEqual(quoteReference("\""), "'\"'")
         XCTAssertEqual(quoteReference("'"), "\"'\"")
         XCTAssertEqual(quoteReference(""), "~1{}")
-        XCTAssertEqual(quoteReference("a\nb"), "~1{610a62}")
+        XCTAssertEqual(quoteReference("a\nb"), "'a\nb'")
+        XCTAssertEqual("'42'", quoteReferenceWith("42", force: true))
         for text in ["has space", "12:30", "#release", "", "\"", "a\nb"] {
             XCTAssertTrue(needsQuoting(text), text)
         }

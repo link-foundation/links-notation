@@ -77,10 +77,41 @@ std::string escape_reference(const std::optional<std::string>& reference, bool m
   return escape_reference(std::string_view(*reference), minimal);
 }
 
-std::string quote_reference(std::string_view reference, bool minimal) { return escape_reference(reference, minimal); }
+std::string quote_reference(std::string_view reference, bool minimal) {
+  return quote_reference_with(reference, {}, minimal);
+}
 
 std::string quote_reference(const std::optional<std::string>& reference, bool minimal) {
-  return escape_reference(reference, minimal);
+  return reference ? quote_reference(*reference, minimal) : "";
+}
+
+std::string quote_reference_with(std::string_view text, QuoteOptions options, bool minimal) {
+  if (options.delimiter && !detail::is_quote(*options.delimiter)) throw std::invalid_argument("Invalid delimiter");
+  if (options.canonical) return escape_reference(text, minimal);
+  std::string probe(text);
+  for (char& c : probe) {
+    if (c == '\n' || c == '\r' || c == '\t') c = ' ';
+  }
+  const auto raw = format_reference(probe);
+  if (raw.compare(0, 3, "~1{") == 0) return format_reference(text);
+  if (!options.force && probe == text && escape_reference(text, minimal) == text) return std::string(text);
+  std::string best;
+  for (char q : {'\'', '"', '`'}) {
+    if (text.front() == q) continue;
+    std::string token(1, q);
+    for (char c : text) {
+      token += c;
+      if (c == q) token += q;
+    }
+    token += q;
+    if (options.delimiter == q) return token;
+    if (best.empty() || token.size() < best.size()) best = token;
+  }
+  if (!options.doubled && !options.delimiter && raw != probe && raw.size() < best.size()) {
+    const auto wrapper = raw.substr(0, (raw.size() - probe.size()) / 2);
+    return wrapper + std::string(text) + wrapper;
+  }
+  return best;
 }
 
 bool needs_quoting(std::string_view reference, bool minimal) {

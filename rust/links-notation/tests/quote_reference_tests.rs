@@ -26,7 +26,48 @@ fn quote_reference_quotes_text_a_parser_would_read_differently() {
     assert_eq!(quote_reference("\""), "'\"'");
     assert_eq!(quote_reference("'"), "\"'\"");
     assert_eq!(quote_reference(""), "~1{}");
-    assert_eq!(quote_reference("a\nb"), "~1{610a62}");
+    assert_eq!(quote_reference("a\nb"), "'a\nb'");
+    use links_notation::{QuoteOptions, quote_reference_with};
+    assert_eq!(
+        quote_reference_with(
+            "42",
+            QuoteOptions {
+                force: true,
+                ..Default::default()
+            }
+        ),
+        "'42'"
+    );
+    assert_eq!(
+        quote_reference_with(
+            "it's",
+            QuoteOptions {
+                delimiter: Some('\''),
+                ..Default::default()
+            }
+        ),
+        "'it''s'"
+    );
+    assert_eq!(
+        quote_reference_with(
+            "a\nb",
+            QuoteOptions {
+                canonical: true,
+                ..Default::default()
+            }
+        ),
+        "~1{610a62}"
+    );
+    assert_eq!(
+        quote_reference_with(
+            "a'\"b",
+            QuoteOptions {
+                legacy: true,
+                ..Default::default()
+            }
+        ),
+        "'a''\"b'"
+    );
     for text in ["has space", "12:30", "#release", "", "\"", "a\nb"] {
         assert!(needs_quoting(text), "{text:?}");
     }

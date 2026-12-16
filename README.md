@@ -362,10 +362,10 @@ All ten language implementations (C#, JavaScript, Rust, Python, Go, Java, PHP, C
 | Language | Tests | Test categories |
 | --- | --- | --- |
 | Python | 304 | 31 |
-| JavaScript | 379 | 38 |
+| JavaScript | 382 | 38 |
 | Rust | 452 | 36 |
 | C# | 349 | 33 |
-| Go | 184 | 23 |
+| Go | 185 | 23 |
 | Java | 236 | 22 |
 | PHP | 289 | 29 |
 | C++ | 402 | 35 |

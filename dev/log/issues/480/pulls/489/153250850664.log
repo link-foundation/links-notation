@@ -1,0 +1,35 @@
+2026-12-16T07:51:56.6211347Z # npm audit report
+2026-12-16T07:51:56.6211542Z
+2026-12-16T07:51:56.6211680Z minimatch  11.0.6 - 11.0.9
+2026-12-16T07:51:56.6212242Z minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache - https://github.com/advisories/GHSA-3924-r96c-gp9w
+2026-12-16T07:51:56.6212673Z fix available via `npm audit fix`
+2026-12-16T07:51:56.6212866Z node_modules/minimatch
+2026-12-16T07:51:56.6212959Z
+2026-12-16T07:51:56.6213042Z semver  7.0.0 - 7.8.5
+2026-12-16T07:51:56.6213235Z Severity: moderate
+2026-12-16T07:51:56.6213785Z node-semver has Regular Expression Denial of Service (ReDoS) in range parsing - https://github.com/advisories/GHSA-rfgr-cjwv-66j6
+2026-12-16T07:51:56.6214200Z fix available via `npm audit fix --force`
+2026-12-16T07:51:56.6214475Z Will install command-stream@2.4.0, which is a breaking change
+2026-12-16T07:51:56.6214990Z node_modules/@peggyjs/from-mem/node_modules/semver
+2026-12-16T07:51:56.6215208Z   @peggyjs/from-mem  <=3.1.3
+2026-12-16T07:51:56.6215408Z   Depends on vulnerable versions of semver
+2026-12-16T07:51:56.6215608Z   node_modules/@peggyjs/from-mem
+2026-12-16T07:51:56.6215786Z     peggy  4.0.1 - 5.1.0
+2026-12-16T07:51:56.6215999Z     Depends on vulnerable versions of @peggyjs/from-mem
+2026-12-16T07:51:56.6216203Z     node_modules/peggy
+2026-12-16T07:51:56.6216361Z       meta-language  *
+2026-12-16T07:51:56.6216536Z       Depends on vulnerable versions of peggy
+2026-12-16T07:51:56.6216927Z       node_modules/meta-language
+2026-12-16T07:51:56.6217127Z         command-stream  >=2.5.0
+2026-12-16T07:51:56.6217324Z         Depends on vulnerable versions of meta-language
+2026-12-16T07:51:56.6217597Z         node_modules/browser-commander/node_modules/command-stream
+2026-12-16T07:51:56.6217827Z         node_modules/command-stream
+2026-12-16T07:51:56.6217940Z
+2026-12-16T07:51:56.6218041Z 6 vulnerabilities (1 low, 5 moderate)
+2026-12-16T07:51:56.6218161Z
+2026-12-16T07:51:56.6218288Z To address issues that do not require attention, run:
+2026-12-16T07:51:56.6218538Z   npm audit fix
+2026-12-16T07:51:56.6218619Z
+2026-12-16T07:51:56.6218748Z To address all issues (including breaking changes), run:
+2026-12-16T07:51:56.6218944Z   npm audit fix --force
+2026-12-16T07:51:56.6546424Z ##[error]Process completed with exit code 1.

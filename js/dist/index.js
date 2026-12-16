@@ -278,7 +278,45 @@ function referenceQuote(raw) {
   return reading !== null && reading.length === raw.length ? raw[0] : null;
 }
 function quoteReference(reference, options = {}) {
-  return escapeReference(reference, options);
+  const { canonical, force, delimiter, doubled, legacy, minimal } = options;
+  if (delimiter !== undefined && !QUOTES.includes(delimiter)) {
+    throw new TypeError("Expected a single, double or backtick quote");
+  }
+  if (reference == null || canonical)
+    return escapeReference(reference, options);
+  const text = legacy ? reference.toWellFormed() : reference;
+  if (!text || /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/u.test(text)) {
+    if (text === reference)
+      return formatReference(reference);
+  }
+  const probe = text.replace(/[\t\r\n]/g, " ");
+  const raw = formatReference(probe);
+  if (!force && probe === text && (minimal ? escapeReference(text, { minimal }) : raw) === text)
+    return reference;
+  if (legacy && !delimiter) {
+    const choices = ["'", '"'].filter((q) => !reference.startsWith(q) && !reference.endsWith(q)).map((q) => q + reference.replaceAll(q, q + q) + q);
+    if (choices.length)
+      return choices.sort((a, b) => a.length - b.length)[0];
+    if (!reference.includes("`"))
+      return "`" + reference + "`";
+    if (text === reference)
+      return encodeReferenceLiteral(reference);
+  }
+  let best;
+  for (const quote of ["'", '"', "`"]) {
+    if (reference.startsWith(quote))
+      continue;
+    const token = quote + reference.replaceAll(quote, quote + quote) + quote;
+    if (delimiter === quote)
+      return token;
+    if (!best || token.length < best.length)
+      best = token;
+  }
+  if (!doubled && !delimiter && raw !== probe && raw.length < best.length && QUOTES.includes(raw[0])) {
+    const wrapper = raw.slice(0, (raw.length - probe.length) / 2);
+    return wrapper + reference + wrapper;
+  }
+  return best;
 }
 function needsQuoting(reference, options = {}) {
   if (typeof reference !== "string") {

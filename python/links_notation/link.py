@@ -5,7 +5,7 @@ Link class representing a Lino link with optional ID and values.
 from typing import TYPE_CHECKING, List, Optional, Union
 
 from .quotes import reference_quote
-from .reference_literal import format_reference
+from .reference_literal import encode_reference_literal, format_reference
 
 if TYPE_CHECKING:
     from .format_config import FormatConfig
@@ -333,17 +333,16 @@ class Link:
         return "\n".join(lines)
 
 
-def quote_reference(reference: Optional[str]) -> str:
-    """
-    Write one reference so that a parser reads it back as exactly this text, in
-    the ID or value position of any link: the name :meth:`Link.escape_reference`
-    gives the same function to code that thinks in quoting rather than escaping.
-    Text that needs no delimiters is returned as it is; anything else is quoted,
-    or written as a versioned literal when it is empty or holds a control
-    character. None is written as the empty string.
-
-    Conservative quoting preserves the reference in any position,
-    including at the beginning of a line.
+def quote_reference(
+    reference: Optional[str],
+    *,
+    force: bool = False,
+    delimiter: Optional[str] = None,
+    doubled: bool = False,
+    canonical: bool = False,
+    legacy: bool = False,
+) -> str:
+    """Write a readable token. Legacy mode preserves surrogate code units in memory.
 
     >>> quote_reference("plain")
     'plain'
@@ -354,7 +353,42 @@ def quote_reference(reference: Optional[str]) -> str:
     >>> quote_reference("")
     '~1{}'
     """
-    return Link.escape_reference(reference)
+    quotes = ("'", '"', "`")
+    if delimiter is not None and delimiter not in quotes:
+        raise ValueError("Invalid delimiter")
+    if reference is None or canonical:
+        return Link.escape_reference(reference)
+    text = reference.encode("utf8", "replace").decode() if legacy else reference
+    probe = text.replace("\n", " ").replace("\t", " ").replace("\r", " ")
+    raw = format_reference(probe)
+    if raw.startswith("~1{") and text == reference:
+        return format_reference(reference)
+    if not force and raw == text:
+        return reference
+    if legacy and delimiter is None:
+        choices = [
+            q + reference.replace(q, q + q) + q
+            for q in quotes[:2]
+            if not reference.startswith(q) and not reference.endswith(q)
+        ]
+        if choices:
+            return min(choices, key=len)
+        if "`" not in reference:
+            return "`" + reference + "`"
+        if text == reference:
+            return encode_reference_literal(reference)
+    candidates = []
+    for q in quotes:
+        if reference.startswith(q):
+            continue
+        token = q + reference.replace(q, q + q) + q
+        if delimiter == q:
+            return token
+        candidates.append(token)
+    if not doubled and delimiter is None and raw != probe and raw[0] in quotes:
+        wrapper = raw[: (len(raw) - len(probe)) // 2]
+        candidates.append(wrapper + reference + wrapper)
+    return min(candidates, key=len)
 
 
 def needs_quoting(reference: str) -> bool:

@@ -19,10 +19,10 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | Language | Total Tests | Test Categories |
 |----------|-------------|----------------|
 | Python | 304 | 31 |
-| JavaScript | 379 | 38 |
+| JavaScript | 382 | 38 |
 | Rust | 452 | 36 |
 | C# | 349 | 33 |
-| Go | 184 | 23 |
+| Go | 185 | 23 |
 | Java | 236 | 22 |
 | PHP | 289 | 29 |
 | C++ | 402 | 35 |
@@ -974,22 +974,26 @@ Go keeps most of its tests in a single file rather than one file per category, s
 
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
 |-----------|---|---|---|---|---|---|---|---|---|---|
-| every formatted link reads back as the same link | [✅](python/tests/test_quote_reference.py#L143) | [✅](js/tests/QuoteReference.test.js#L169) | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L184) | ❌ | ❌ | [✅](php/tests/QuoteReferenceTest.php#L172) | [✅](cpp/tests/quote_reference_tests.cpp#L120) | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L81) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L85) |
-| every quoted reference reads back in every position | [✅](python/tests/test_quote_reference.py#L127) | [✅](js/tests/QuoteReference.test.js#L148) | [✅](rust/links-notation/tests/quote_reference_tests.rs#L130) | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L133) | [✅](go/quote_reference_test.go#L91) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L119) | [✅](php/tests/QuoteReferenceTest.php#L147) | [✅](cpp/tests/quote_reference_tests.cpp#L97) | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L47) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L59) |
-| is escape reference | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/quote_reference_tests.cpp#L84) | ❌ | ❌ |
-| needs quoting refuses null | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L77) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L57) | ❌ | ❌ | ❌ | ❌ |
-| needs quoting refuses what is not text | [✅](python/tests/test_quote_reference.py#L45) | [✅](js/tests/QuoteReference.test.js#L55) | ❌ | ❌ | ❌ | ❌ | [✅](php/tests/QuoteReferenceTest.php#L141) | [✅](cpp/tests/quote_reference_tests.cpp#L92) | ❌ | ❌ |
-| quote reference is escape reference | [✅](python/tests/test_quote_reference.py#L39) | [✅](js/tests/QuoteReference.test.js#L45) | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L67) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L49) | [✅](php/tests/QuoteReferenceTest.php#L133) | ❌ | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L38) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L49) |
+| every formatted link reads back as the same link | [✅](python/tests/test_quote_reference.py#L149) | [✅](js/tests/QuoteReference.test.js#L169) | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L190) | ❌ | ❌ | [✅](php/tests/QuoteReferenceTest.php#L173) | [✅](cpp/tests/quote_reference_tests.cpp#L123) | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L82) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L86) |
+| every quoted reference reads back in every position | [✅](python/tests/test_quote_reference.py#L133) | [✅](js/tests/QuoteReference.test.js#L148) | [✅](rust/links-notation/tests/quote_reference_tests.rs#L171) | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L139) | [✅](go/quote_reference_test.go#L91) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L120) | [✅](php/tests/QuoteReferenceTest.php#L148) | [✅](cpp/tests/quote_reference_tests.cpp#L100) | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L48) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L60) |
+| forced quote | ❌ | ❌ | ❌ | ❌ | [✅](go/quote_reference_test.go#L118) | ❌ | ❌ | ❌ | ❌ | ❌ |
+| is escape reference | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/quote_reference_tests.cpp#L87) | ❌ | ❌ |
+| legacy fallback preserves lone surrogates with every delimiter | ❌ | [✅](js/tests/QuoteReference.test.js#L219) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| needs quoting refuses null | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L83) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L58) | ❌ | ❌ | ❌ | ❌ |
+| needs quoting refuses what is not text | [✅](python/tests/test_quote_reference.py#L51) | [✅](js/tests/QuoteReference.test.js#L55) | ❌ | ❌ | ❌ | ❌ | [✅](php/tests/QuoteReferenceTest.php#L142) | [✅](cpp/tests/quote_reference_tests.cpp#L95) | ❌ | ❌ |
+| quote reference is escape reference | [✅](python/tests/test_quote_reference.py#L45) | [✅](js/tests/QuoteReference.test.js#L45) | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L73) | ❌ | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L50) | [✅](php/tests/QuoteReferenceTest.php#L134) | ❌ | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L39) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L50) |
 | quote reference is the reference formatter | ❌ | ❌ | ❌ | ❌ | [✅](go/quote_reference_test.go#L50) | ❌ | ❌ | ❌ | ❌ | ❌ |
-| quote reference is what the formatter writes | ❌ | ❌ | [✅](rust/links-notation/tests/quote_reference_tests.rs#L36) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| quote reference is what the formatter writes | ❌ | ❌ | [✅](rust/links-notation/tests/quote_reference_tests.rs#L77) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | quote reference quotes text a parser would read differently | [✅](python/tests/test_quote_reference.py#L26) | [✅](js/tests/QuoteReference.test.js#L31) | [✅](rust/links-notation/tests/quote_reference_tests.rs#L21) | ❌ | [✅](go/quote_reference_test.go#L29) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L34) | [✅](php/tests/QuoteReferenceTest.php#L118) | ❌ | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L24) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L34) |
 | quote reference writes text that needs no delimiters as it is | [✅](python/tests/test_quote_reference.py#L20) | [✅](js/tests/QuoteReference.test.js#L24) | [✅](rust/links-notation/tests/quote_reference_tests.rs#L13) | ❌ | [✅](go/quote_reference_test.go#L18) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/QuoteReferenceTest.java#L26) | [✅](php/tests/QuoteReferenceTest.php#L110) | ❌ | [✅](swift/Tests/LinksNotationTests/QuoteReferenceTests.swift#L17) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/QuoteReferenceTest.kt#L26) |
 | quotes text a parser would read differently | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/quote_reference_tests.cpp#L70) | ❌ | ❌ |
+| serializer quote policies preserve the original text | ❌ | [✅](js/tests/QuoteReference.test.js#L192) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| shortest and codec spellings | ❌ | [✅](js/tests/QuoteReference.test.js#L210) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | text a parser would read differently is quoted | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L50) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | text that needs no delimiters is written as it is | ❌ | ❌ | ❌ | [✅](csharp/Link.Foundation.Links.Notation.Tests/QuoteReferenceTests.cs#L40) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | writes text that needs no delimiters as it is | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/quote_reference_tests.cpp#L63) | ❌ | ❌ |
 
-**Category totals:** Python: 6, JavaScript: 6, Rust: 4, C#: 6, Go: 4, Java: 5, PHP: 6, C++: 6, Swift: 5, Kotlin: 5
+**Category totals:** Python: 6, JavaScript: 9, Rust: 4, C#: 6, Go: 5, Java: 5, PHP: 6, C++: 6, Swift: 5, Kotlin: 5
 
 ## Reference Fidelity
 
@@ -1746,12 +1750,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (8 missing):
+**Quote Reference** (12 missing):
+- forcedquote
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefusesnull
 - quotereferenceisthereferenceformatter
 - quotereferenceiswhattheformatterwrites
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
@@ -1887,7 +1895,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - vecstringtoanonymouslink
 - vecstrtoanonymouslink
 
-**Total missing: 549 tests**
+**Total missing: 553 tests**
 
 ### JavaScript Missing Tests
 
@@ -2302,7 +2310,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (8 missing):
+**Quote Reference** (9 missing):
+- forcedquote
 - isescapereference
 - needsquotingrefusesnull
 - quotereferenceisthereferenceformatter
@@ -2442,7 +2451,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 475 tests**
+**Total missing: 476 tests**
 
 ### Rust Missing Tests
 
@@ -2821,14 +2830,18 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (10 missing):
+**Quote Reference** (14 missing):
 - everyformattedlinkreadsbackasthesamelink
+- forcedquote
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefusesnull
 - needsquotingrefuseswhatisnottext
 - quotereferenceisescapereference
 - quotereferenceisthereferenceformatter
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
@@ -2924,7 +2937,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 402 tests**
+**Total missing: 406 tests**
 
 ### C# Missing Tests
 
@@ -3370,14 +3383,18 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (8 missing):
+**Quote Reference** (12 missing):
+- forcedquote
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefuseswhatisnottext
 - quotereferenceisthereferenceformatter
 - quotereferenceiswhattheformatterwrites
 - quotereferencequotestextaparserwouldreaddifferently
 - quotereferencewritestextthatneedsnodelimitersasitis
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - writestextthatneedsnodelimitersasitis
 
 **Resolve References** (5 missing):
@@ -3516,7 +3533,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 504 tests**
+**Total missing: 508 tests**
 
 ### Go Missing Tests
 
@@ -4111,14 +4128,17 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (10 missing):
+**Quote Reference** (13 missing):
 - everyformattedlinkreadsbackasthesamelink
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefusesnull
 - needsquotingrefuseswhatisnottext
 - quotereferenceisescapereference
 - quotereferenceiswhattheformatterwrites
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
@@ -4283,7 +4303,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 665 tests**
+**Total missing: 668 tests**
 
 ### Java Missing Tests
 
@@ -4844,13 +4864,17 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (9 missing):
+**Quote Reference** (13 missing):
 - everyformattedlinkreadsbackasthesamelink
+- forcedquote
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefuseswhatisnottext
 - quotereferenceisthereferenceformatter
 - quotereferenceiswhattheformatterwrites
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
@@ -5000,7 +5024,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 617 tests**
+**Total missing: 621 tests**
 
 ### PHP Missing Tests
 
@@ -5495,12 +5519,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (8 missing):
+**Quote Reference** (12 missing):
+- forcedquote
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefusesnull
 - quotereferenceisthereferenceformatter
 - quotereferenceiswhattheformatterwrites
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
@@ -5656,7 +5684,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 564 tests**
+**Total missing: 568 tests**
 
 ### C++ Missing Tests
 
@@ -6036,13 +6064,17 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (8 missing):
+**Quote Reference** (12 missing):
+- forcedquote
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefusesnull
 - quotereferenceisescapereference
 - quotereferenceisthereferenceformatter
 - quotereferenceiswhattheformatterwrites
 - quotereferencequotestextaparserwouldreaddifferently
 - quotereferencewritestextthatneedsnodelimitersasitis
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 
@@ -6184,7 +6216,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 452 tests**
+**Total missing: 456 tests**
 
 ### Swift Missing Tests
 
@@ -6603,13 +6635,17 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - referencesarequotedwhenformatted
 - syntaxerrorscarrythejavascriptmessage
 
-**Quote Reference** (9 missing):
+**Quote Reference** (13 missing):
+- forcedquote
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefusesnull
 - needsquotingrefuseswhatisnottext
 - quotereferenceisthereferenceformatter
 - quotereferenceiswhattheformatterwrites
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
@@ -6747,7 +6783,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 483 tests**
+**Total missing: 487 tests**
 
 ### Kotlin Missing Tests
 
@@ -7164,13 +7200,17 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - snippetpointsacaretattheoffendingcharacter
 - summaryreadsasasentence
 
-**Quote Reference** (9 missing):
+**Quote Reference** (13 missing):
+- forcedquote
 - isescapereference
+- legacyfallbackpreserveslonesurrogateswitheverydelimiter
 - needsquotingrefusesnull
 - needsquotingrefuseswhatisnottext
 - quotereferenceisthereferenceformatter
 - quotereferenceiswhattheformatterwrites
 - quotestextaparserwouldreaddifferently
+- serializerquotepoliciespreservetheoriginaltext
+- shortestandcodecspellings
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
@@ -7305,4 +7345,4 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 474 tests**
+**Total missing: 478 tests**

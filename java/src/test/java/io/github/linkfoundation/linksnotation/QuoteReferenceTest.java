@@ -39,7 +39,8 @@ class QuoteReferenceTest {
     assertEquals("'\"'", Link.quoteReference("\""));
     assertEquals("\"'\"", Link.quoteReference("'"));
     assertEquals("~1{}", Link.quoteReference(""));
-    assertEquals("~1{610a62}", Link.quoteReference("a\nb"));
+    assertEquals("'a\nb'", Link.quoteReference("a\nb"));
+    assertEquals("'42'", Link.quoteReference("42", true, null, false, false));
     for (String text : List.of("has space", "12:30", "#release", "", "\"", "a\nb")) {
       assertTrue(Link.needsQuoting(text), text);
     }

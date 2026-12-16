@@ -49,12 +49,7 @@ public func escapeReference(_ reference: String?, minimal: Bool = false) -> Stri
     return delimiter + text + delimiter
 }
 
-/// One reference written so that a parser reads it back as exactly this text,
-/// in the ID or value position of any link: the name `escapeReference(_:minimal:)`
-/// gives the same function to code that thinks in quoting rather than
-/// escaping (`quoteReference` of the JavaScript package). Text that needs no
-/// delimiters is returned as it is; anything else is quoted, or written as a
-/// versioned literal when it is empty or holds a control character.
+/// Write a readable token, retaining line breaks and tabs.
 ///
 /// Conservative quoting preserves the reference in any position,
 /// including at the beginning of a line.
@@ -64,7 +59,39 @@ public func escapeReference(_ reference: String?, minimal: Bool = false) -> Stri
 ///     quoteReference("#release")   // "'#release'"
 ///     quoteReference("")           // "~1{}"
 public func quoteReference(_ reference: String?, minimal: Bool = false) -> String {
-    escapeReference(reference, minimal: minimal)
+    quoteReferenceWith(reference, minimal: minimal)
+}
+
+/// Write one token. Work with scalars so combining marks cannot hide quotes.
+public func quoteReferenceWith(
+    _ reference: String?, minimal: Bool = false, force: Bool = false,
+    delimiter: Unicode.Scalar? = nil, doubled: Bool = false, canonical: Bool = false
+) -> String {
+    if let delimiter { precondition(quoteScalars.contains(delimiter)) }
+    guard let text = reference, !canonical else { return escapeReference(reference, minimal: minimal) }
+    var probe = ""
+    for c in text.unicodeScalars {
+        probe.unicodeScalars.append(c == "\n" || c == "\r" || c == "\t" ? " " : c)
+    }
+    let raw = escapeReference(probe)
+    if raw.hasPrefix("~1{") { return escapeReference(text) }
+    if !force && probe == text && escapeReference(text, minimal: minimal) == text { return text }
+    var best = ""
+    for q in quoteScalars where text.unicodeScalars.first != q {
+        var token = String(q)
+        for c in text.unicodeScalars {
+            token.unicodeScalars.append(c)
+            if c == q { token.unicodeScalars.append(c) }
+        }
+        token.unicodeScalars.append(q)
+        if delimiter == q { return token }
+        if best.isEmpty || token.utf8.count < best.utf8.count { best = token }
+    }
+    if !doubled && delimiter == nil && raw != probe && raw.utf8.count < best.utf8.count {
+        let wrapper = String(raw.unicodeScalars.prefix((raw.utf8.count - probe.utf8.count) / 2))
+        return wrapper + text + wrapper
+    }
+    return best
 }
 
 /// Whether one reference has to be quoted (or written as a versioned literal)

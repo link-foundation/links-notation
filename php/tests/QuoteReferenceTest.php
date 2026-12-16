@@ -124,7 +124,8 @@ class QuoteReferenceTest extends TestCase
         self::assertSame("'\"'", Link::quoteReference('"'));
         self::assertSame('"\'"', Link::quoteReference("'"));
         self::assertSame('~1{}', Link::quoteReference(''));
-        self::assertSame('~1{610a62}', Link::quoteReference("a\nb"));
+        self::assertSame("'a\nb'", Link::quoteReference("a\nb"));
+        self::assertSame("'42'", Link::quoteReference("42", force: true));
         foreach (['has space', '12:30', '#release', '', '"', "a\nb"] as $text) {
             self::assertTrue(Link::needsQuoting($text), $text);
         }

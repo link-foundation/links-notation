@@ -166,11 +166,7 @@ namespace Link.Foundation.Links.Notation
         }
 
         /// <summary>
-        /// Writes one reference so that a parser reads it back as exactly this text, in the
-        /// ID or value position of any link: the name <see cref="EscapeReference"/> gives
-        /// the same function to code that thinks in quoting rather than escaping. Text that
-        /// needs no delimiters is returned as it is; anything else is quoted, or written as
-        /// a versioned literal when it is empty or holds a control character.
+        /// Write a readable token, retaining line breaks and tabs.
         /// </summary>
         /// <remarks>
         /// Conservative quoting preserves the reference in any position,
@@ -186,7 +182,48 @@ namespace Link.Foundation.Links.Notation
         /// Link&lt;string&gt;.QuoteReference("");          // ~1{}
         /// </code>
         /// </example>
-        public static string QuoteReference(string? reference) => EscapeReference(reference);
+        public static string QuoteReference(string? reference) => QuoteReferenceWith(reference);
+
+        /// <summary>Write a readable token, optionally preserving unpaired surrogates in memory.</summary>
+        public static string QuoteReferenceWith(string? reference, bool force = false, char? delimiter = null,
+            bool doubled = false, bool canonical = false, bool legacy = false)
+        {
+            const string quotes = "'\"`";
+            if (delimiter.HasValue && !quotes.Contains(delimiter.Value))
+                throw new ArgumentOutOfRangeException(nameof(delimiter));
+            if (canonical || string.IsNullOrEmpty(reference)) return EscapeReference(reference);
+            var text = legacy ? Encoding.UTF8.GetString(Encoding.UTF8.GetBytes(reference)) : reference;
+            var probe = text.Replace('\n', ' ').Replace('\r', ' ').Replace('\t', ' ');
+            var raw = EscapeReference(probe);
+            if (raw.StartsWith("~1{", StringComparison.Ordinal) && text == reference) return EscapeReference(reference);
+            if (!force && raw == text) return reference;
+            var best = "";
+            if (legacy && delimiter == null)
+            {
+                foreach (var q in quotes.Substring(0, 2))
+                {
+                    if (reference.StartsWith(q) || reference.EndsWith(q)) continue;
+                    var token = q + reference.Replace(q.ToString(), new string(q, 2)) + q;
+                    if (best.Length == 0 || token.Length < best.Length) best = token;
+                }
+                if (best.Length > 0) return best;
+                if (!reference.Contains('`')) return "`" + reference + "`";
+                if (text == reference) return ReferenceLiteral.Encode(reference);
+            }
+            foreach (var q in quotes)
+            {
+                if (reference.StartsWith(q)) continue;
+                var token = q + reference.Replace(q.ToString(), new string(q, 2)) + q;
+                if (delimiter == q) return token;
+                if (best.Length == 0 || token.Length < best.Length) best = token;
+            }
+            if (!doubled && delimiter == null && raw != probe && quotes.Contains(raw[0]) && raw.Length < best.Length)
+            {
+                var wrapper = raw.Substring(0, (raw.Length - probe.Length) / 2);
+                return wrapper + reference + wrapper;
+            }
+            return best;
+        }
 
         /// <summary>
         /// Reports whether one reference has to be quoted (or written as a versioned

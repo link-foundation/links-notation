@@ -209,3 +209,44 @@ The optional graph resolver is exposed in JavaScript and Rust. The other
 eight bindings provide the same string-ID forest used by the resolver;
 their consumers can follow the graph-building algorithm documented with
 the [reference graph APIs](../docs/reference-graphs.md).
+
+## Serializer quoting
+
+Use the public quote helper for a single ID or value. It preserves CR, LF and
+tabs. For each delimiter it can double embedded quotes. It also compares the
+shortest safe odd raw wrapper used by the document formatter. The shorter
+spelling wins. Ties favor doubling, then single quotes, double quotes and
+backticks in that order. A matching leading character would enlarge the
+opening run, so that delimiter is skipped. A trailing one can be doubled.
+Empty text and other C0 controls or DEL still use a versioned literal.
+
+- `force` quotes even bare tokens such as `42` and `true`.
+- `delimiter` prefers a specific quote when quoting, with doubled escapes.
+  If that quote opens the content, the shortest safe doubled alternative wins.
+- `doubled` excludes raw runs. With no preference all three quotes compete.
+- `canonical` selects the exact 0.33 document spelling and takes precedence.
+  The existing document, nested, binary and escape writers retain this form.
+- `legacy` in the four object codec bindings prefers single and double quotes,
+  excluding matching edges, then unused backticks, then a literal. An explicit
+  delimiter takes precedence. JS, Python and .NET can classify a sanitized
+  copy while emitting the original in-memory surrogate code units, using a
+  safe doubled wrapper if encoding would lose data. Rust strings are UTF-8.
+  Never send unpaired surrogates through UTF-8 transport.
+
+| Binding | Explicit string example |
+| --- | --- |
+| JS | `quoteReference('42', { force: true })` |
+| Python | `quote_reference("42", force=True)` |
+| Rust | `quote_reference_with("42", opts)` |
+| C# | `Link<string>.QuoteReferenceWith("42", force: true)` |
+| Go | `QuoteReferenceWith("42", QuoteOptions{Force: true})` |
+| Java | `Link.quoteReference("42", true, null, false, false)` |
+| PHP | `Link::quoteReference("42", force: true)` |
+| Swift | `quoteReferenceWith("42", force: true)` |
+| Kotlin | `quoteReferenceWith("42", force = true)` |
+| C++ | `QuoteOptions o; o.force = true; quote_reference_with("42", o);` |
+
+In Rust set `opts.force = true` on default `QuoteOptions`.
+Java takes force, delimiter, doubled and canonical in that order. The
+`serializer-quotes` corpus row pairs canonical, forced and legacy tokens with
+one expected tree. Each native suite also exercises its public helper.

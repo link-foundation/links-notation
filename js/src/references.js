@@ -1,6 +1,7 @@
 import { QUOTES, readReference } from './quotes.js';
 import {
   decodeReferenceLiteral,
+  encodeReferenceLiteral,
   formatReference,
   hasReferenceLiteralPrefix,
 } from './ReferenceLiteral.js';
@@ -81,25 +82,60 @@ export function referenceQuote(raw) {
 }
 
 /**
- * Write one reference so that a parser reads it back as exactly this text, in
- * the ID or value position of any link: the name `escapeReference` gives the
- * same function to code that thinks in quoting rather than escaping. Text that
- * needs no delimiters is returned as it is; anything else is quoted, or written
- * as a versioned literal when it is empty or holds a control character.
- *
- * Conservative quoting preserves the reference in any position,
- * including at the beginning of a line.
- * @param {string|null|undefined} reference - The text of one reference
- * @param {{minimal?: boolean}} [options] - As for {@link escapeReference}
- * @returns {string} The reference as it should be written
- * @example
- * quoteReference('plain'); // 'plain'
- * quoteReference('has space'); // "'has space'"
- * quoteReference('#release'); // "'#release'"
- * quoteReference(''); // '~1{}'
+ * Write one token. Prefer the shortest safe spelling, breaking ties in
+ * single, double, backtick order. A preferred delimiter implies doubling.
+ * @param {string|null|undefined} reference
+ * @param {import('../index').QuoteReferenceOptions} [options]
  */
 export function quoteReference(reference, options = {}) {
-  return escapeReference(reference, options);
+  const { canonical, force, delimiter, doubled, legacy, minimal } = options;
+  if (delimiter !== undefined && !QUOTES.includes(delimiter)) {
+    throw new TypeError('Expected a single, double or backtick quote');
+  }
+  if (reference == null || canonical)
+    return escapeReference(reference, options);
+  // Only the classifier sees replacement characters. Preserve the exact
+  // code units in legacy in-memory output.
+  const text = legacy ? reference.toWellFormed() : reference;
+  if (!text || /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/u.test(text)) {
+    if (text === reference) return formatReference(reference);
+  }
+  const probe = text.replace(/[\t\r\n]/g, ' ');
+  const raw = formatReference(probe);
+  if (
+    !force &&
+    probe === text &&
+    (minimal ? escapeReference(text, { minimal }) : raw) === text
+  )
+    return reference;
+  if (legacy && !delimiter) {
+    const choices = ["'", '"']
+      .filter((q) => !reference.startsWith(q) && !reference.endsWith(q))
+      .map((q) => q + reference.replaceAll(q, q + q) + q);
+    if (choices.length) return choices.sort((a, b) => a.length - b.length)[0];
+    if (!reference.includes('`')) return '`' + reference + '`';
+    if (text === reference) return encodeReferenceLiteral(reference);
+  }
+  let best;
+  for (const quote of ["'", '"', '`']) {
+    // A leading matching character would extend the opening run.
+    if (reference.startsWith(quote)) continue;
+    const token = quote + reference.replaceAll(quote, quote + quote) + quote;
+    if (delimiter === quote) return token;
+    if (!best || token.length < best.length) best = token;
+  }
+  // The canonical writer already finds the shortest odd raw wrapper.
+  if (
+    !doubled &&
+    !delimiter &&
+    raw !== probe &&
+    raw.length < best.length &&
+    QUOTES.includes(raw[0])
+  ) {
+    const wrapper = raw.slice(0, (raw.length - probe.length) / 2);
+    return wrapper + reference + wrapper;
+  }
+  return best;
 }
 
 /**

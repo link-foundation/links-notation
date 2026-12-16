@@ -17,7 +17,7 @@ version number, so add the repository to your package's dependencies:
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.33.0"),
+    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.34.0"),
 ],
 targets: [
     .target(
@@ -100,7 +100,7 @@ public func quoteReference(_ reference: String?, minimal: Bool = false) -> Strin
 public func needsQuoting(_ reference: String, minimal: Bool = false) -> Bool
 ```
 
-`quoteReference` is `escapeReference` under the name the other bindings share,
+`quoteReference` keeps tabs and line breaks,
 and `needsQuoting(reference)` tells whether it would change the text.
 
 ### Parser

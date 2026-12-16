@@ -276,8 +276,8 @@ needsQuoting('tag'); // false
 needsQuoting('#release'); // true
 ```
 
-`quoteReference` is `escapeReference` under the name the other bindings
-share, and `needsQuoting(reference)` tells whether it would change the
+`quoteReference` keeps line breaks and tabs. Use `{ canonical: true }` for
+`escapeReference` output. `needsQuoting(reference)` tells whether it changes the
 reference. Both are conservative: whitespace, colons, parentheses, quotes and a
 leading `#` are always quoted, so the result reads back as the same single
 reference wherever it is placed in a document, including the start of a line.
@@ -560,8 +560,9 @@ Represents a single link with ID and values.
 - `escapeReference(reference, options)` - Quote a reference; `minimal: true`
   allows ordinary prose on a text document line
 - `unescapeReference(reference)` - Decode a complete serialized reference
-- `quoteReference(reference, options)` - The same function as
-  `escapeReference`
+- `quoteReference(reference, options)` - Supports `force`, `delimiter`,
+  `doubled`, `legacy` and `canonical`. See the
+  [policy guide](../parity/README.md#serializer-quoting).
 - `needsQuoting(reference, options)` - `true` when `quoteReference` would
   change the reference
 

@@ -4,11 +4,11 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4e039e5038a03440a9894a70055c2c8e",
+    "content-hash": "f6b0c525973974cc4084fc2bda8bd221",
     "packages": [
         {
             "name": "link-foundation/links-notation",
-            "version": "0.33.0",
+            "version": "0.34.0",
             "dist": {
                 "type": "path",
                 "url": "../../php",

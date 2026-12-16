@@ -1,0 +1,57 @@
+function quoteText(str) {
+  if (str === '') {
+    return EMPTY_REFERENCE;
+  }
+
+  const hasSingle = str.includes("'");
+  const hasDouble = str.includes('"');
+
+  if (hasSingle && !hasDouble) {
+    return `"${str}"`;
+  }
+
+  if (!hasSingle) {
+    return `'${str}'`;
+  }
+
+  // Both quotes: double the less frequent one to minimize escaping.
+  const singleQuoteCount = str.split("'").length - 1;
+  const doubleQuoteCount = str.split('"').length - 1;
+  const candidates =
+    doubleQuoteCount < singleQuoteCount ? ['"', "'"] : ["'", '"'];
+
+  for (const quote of candidates) {
+    if (!str.startsWith(quote) && !str.endsWith(quote)) {
+      return `${quote}${str.replaceAll(quote, quote + quote)}${quote}`;
+    }
+  }
+
+  if (!str.includes('`')) {
+    return `\`${str}\``;
+  }
+
+  return encodeReferenceLiteral(str);
+}
+export function escapeReference(options = {}) {
+  const { value } = options;
+  // Numbers and booleans don't need escaping
+  if (typeof value === 'number' || typeof value === 'boolean') {
+    return String(value);
+  }
+
+  const str = String(value);
+
+  // Keep the indented format's doubled quotes and verbatim line breaks/tabs.
+  if (/['"\r\n\t]/.test(str)) {
+    return quoteText(str);
+  }
+
+  const wellFormed = str.toWellFormed();
+  const escaped = quoteNotationReference(wellFormed);
+  if (wellFormed === str) {
+    return escaped;
+  }
+
+  // Use the sanitized text only to decide whether the original needs quotes.
+  return escaped === wellFormed ? str : quoteText(str);
+}

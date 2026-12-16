@@ -35,7 +35,7 @@ func TestQuoteReferenceQuotesTextAParserWouldReadDifferently(t *testing.T) {
 		`"`:         `'"'`,
 		"'":         `"'"`,
 		"":          "~1{}",
-		"a\nb":      "~1{610a62}",
+		"a\nb":      "'a\nb'",
 	}
 	for text, expected := range cases {
 		if got := QuoteReference(text); got != expected {
@@ -112,5 +112,11 @@ func TestEveryQuotedReferenceReadsBackInEveryPosition(t *testing.T) {
 				t.Errorf("text %q written %q: Parse(%q) = %s, want %s", text, written, document, got, expected)
 			}
 		}
+	}
+}
+
+func TestForcedQuote(t *testing.T) {
+	if QuoteReferenceWith("42", QuoteOptions{Force: true}) != "'42'" {
+		t.Fatal("missing forced delimiter")
 	}
 }
