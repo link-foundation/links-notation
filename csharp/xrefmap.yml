@@ -2125,6 +2125,24 @@ references:
   fullName.vb: Link.Foundation.Links.Notation.Link(Of TLinkAddress).QuoteReference
   nameWithType: Link<TLinkAddress>.QuoteReference
   nameWithType.vb: Link(Of TLinkAddress).QuoteReference
+- uid: Link.Foundation.Links.Notation.Link`1.QuoteReferenceWith(System.String,System.Boolean,System.Nullable{System.Char},System.Boolean,System.Boolean,System.Boolean)
+  name: QuoteReferenceWith(string?, bool, char?, bool, bool, bool)
+  href: api/Link.Foundation.Links.Notation.Link-1.html#Link_Foundation_Links_Notation_Link_1_QuoteReferenceWith_System_String_System_Boolean_System_Nullable_System_Char__System_Boolean_System_Boolean_System_Boolean_
+  commentId: M:Link.Foundation.Links.Notation.Link`1.QuoteReferenceWith(System.String,System.Boolean,System.Nullable{System.Char},System.Boolean,System.Boolean,System.Boolean)
+  name.vb: QuoteReferenceWith(String, Boolean, Char?, Boolean, Boolean, Boolean)
+  fullName: Link.Foundation.Links.Notation.Link<TLinkAddress>.QuoteReferenceWith(string?, bool, char?, bool, bool, bool)
+  fullName.vb: Link.Foundation.Links.Notation.Link(Of TLinkAddress).QuoteReferenceWith(String, Boolean, Char?, Boolean, Boolean, Boolean)
+  nameWithType: Link<TLinkAddress>.QuoteReferenceWith(string?, bool, char?, bool, bool, bool)
+  nameWithType.vb: Link(Of TLinkAddress).QuoteReferenceWith(String, Boolean, Char?, Boolean, Boolean, Boolean)
+- uid: Link.Foundation.Links.Notation.Link`1.QuoteReferenceWith*
+  name: QuoteReferenceWith
+  href: api/Link.Foundation.Links.Notation.Link-1.html#Link_Foundation_Links_Notation_Link_1_QuoteReferenceWith_
+  commentId: Overload:Link.Foundation.Links.Notation.Link`1.QuoteReferenceWith
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.Link<TLinkAddress>.QuoteReferenceWith
+  fullName.vb: Link.Foundation.Links.Notation.Link(Of TLinkAddress).QuoteReferenceWith
+  nameWithType: Link<TLinkAddress>.QuoteReferenceWith
+  nameWithType.vb: Link(Of TLinkAddress).QuoteReferenceWith
 - uid: Link.Foundation.Links.Notation.Link`1.RawId
   name: RawId
   href: api/Link.Foundation.Links.Notation.Link-1.html#Link_Foundation_Links_Notation_Link_1_RawId
