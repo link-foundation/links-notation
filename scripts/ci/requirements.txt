@@ -5,4 +5,4 @@ pypi-attestations>=0.0.32
 zizmor==1.33.1
 
 # Native resolver for reproducible Python project and requirements locks.
-uv==0.13.10
+uv==0.13.15
