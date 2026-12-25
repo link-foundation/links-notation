@@ -81,4 +81,18 @@ public static class SharedTextParityTests
             }
         }
     }
+
+    [Fact(Timeout = 30000)]
+    public static void SharedDiagnostics()
+    {
+        static string At(DocumentChecker.Position p) => $"{p.Line}:{p.Column}";
+        foreach (var row in File.ReadLines(Path.Combine(AppContext.BaseDirectory, "Protocol", "diagnostics.tsv")))
+        {
+            TestContext.Current.CancellationToken.ThrowIfCancellationRequested();
+            var fields = row.Split('\t');
+            var diagnostics = DocumentChecker.Check(fields[1].Replace("\\n", "\n").Replace("\\r", "\r"));
+            var actual = string.Join(",", diagnostics.Select(d => d.Rule + "@" + At(d.Start) + (d.First == null ? "" : "/" + At(d.First))));
+            Assert.Equal(fields[2], actual.Length == 0 ? "-" : actual);
+        }
+    }
 }

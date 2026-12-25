@@ -43,6 +43,7 @@ include(GNUInstallDirs)
 
 add_library(links_notation
   src/binary.cpp
+  src/check_document.cpp
   src/comments.cpp
   src/cst.cpp
   src/indented_document.cpp
