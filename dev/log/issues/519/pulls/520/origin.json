@@ -1,0 +1,4 @@
+{
+  "body": "`implementations:` we don't usually repeat these in links notation in single file, that is breaks references semantics.\r\n\r\n`implementations:` means we define global link `implementations` with reference `implementations`, which is not correct. If you want to have ability to repeat these, we need to make it just `implementations` - meaning a reference, not a definition of link with reference.\r\n\r\nConsult with github.com/link-foundation/links-notation, report there this as common mistake, and we should have some kind of checker in links notation and here, so we don't repeat such semantic mistake in the future.\r\n\r\nLinks Notation is not JSON or YAML. It has other philosophy. And it should be both well documented and verifiable. In links notation everything is reference/link, not value.\r\n\r\nDouble check it is applied across the codebase.",
+  "html_url": "https://github.com/link-foundation/universal-translator/pull/82#issuecomment-8077977517"
+}

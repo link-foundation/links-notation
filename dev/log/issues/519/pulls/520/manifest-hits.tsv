@@ -1,0 +1,12 @@
+link-assistant/agent	js/package.json
+link-assistant/calculator	web/package.json
+link-assistant/formal-ai	scripts/work-item-qualification/runtime-dependencies/package.json
+link-assistant/hive-mind	package.json
+link-assistant/meta-expression	package.json
+link-foundation/bridge	package.json
+link-foundation/link-cli	js/client/package.json
+link-foundation/link-cli	js/server/package.json
+link-foundation/lino-objects-codec	js/package.json
+link-foundation/lino-objects-codec	package.json
+link-foundation/start	js/package.json
+link-foundation/universal-translator	package.json
