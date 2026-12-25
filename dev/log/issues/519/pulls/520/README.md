@@ -36,6 +36,17 @@ node js/bin/lino-check.js examples/inventory.lino
 
 [graph]: https://github.com/link-foundation/links-notation/pull/456
 
+As a separate cross-check, `node experiments/issue-519/compare.mjs`
+compares duplicate detection with actual graph resolution for 2,028
+three-line documents. It combines 13 forms of a head and a middle line,
+four endings and three indentation levels. All agreed. This covers the
+case where a group such as `(x:)` acquires children under an indented
+ID while the same group at the root remains a leaf.
+
+For the package suite use `bun test ./js/tests/` from the root. Without
+the leading dot and slash, Bun also selects archived template tests that
+expect to run in other repositories.
+
 ## Decisions and evidence by requirement
 
 1. **Keep the language open to other interpretations.** Rejecting duplicate
