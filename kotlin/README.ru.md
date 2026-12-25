@@ -15,7 +15,7 @@ JavaScript (Node.js) и WebAssembly (`wasmJs`).
 
 ```kotlin
 dependencies {
-    implementation("io.github.link-foundation.kotlin:links-notation:0.34.0")
+    implementation("io.github.link-foundation.kotlin:links-notation:0.35.0")
 }
 ```
 

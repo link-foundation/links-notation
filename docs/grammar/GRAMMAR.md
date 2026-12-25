@@ -27,7 +27,7 @@ boundaries; quote an existing reference with that spelling.
 
 ## Formal grammar
 
-[grammar.lino](grammar.lino) is the normative grammar for version 0.34.0,
+[grammar.lino](grammar.lino) is the normative grammar for version 0.35.0,
 including lexical conditions and indentation actions. The
 [EBNF](links-notation.ebnf) and [syntax diagrams](syntax-diagrams.md) show the
 same rules. The [JS grammar](../../js/src/grammar.pegjs) is executable, and the
