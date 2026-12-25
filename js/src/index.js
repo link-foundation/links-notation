@@ -37,3 +37,4 @@ export {
 
 export { formatNested } from './NestedFormat.js';
 export { resolveReferences } from './resolveReferences.js';
+export { checkDocument } from './CheckDocument.js';

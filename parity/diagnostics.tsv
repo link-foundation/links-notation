@@ -1,0 +1,17 @@
+inventory	inventory:\n  first:\n    implementations: js\n  second:\n    implementations: rust	duplicate-definition@5:5/3:5
+relations	inventory:\n  first:\n    implementations js\n  second:\n    implementations rust	-
+mixed	x:\r\n  # x: skipped\r\n  a\r\n'x': b\r\n"x": c	duplicate-definition@4:1/1:1,duplicate-definition@5:1/1:1
+references	x x x\nx:\nx: a\nx:	-
+forward-cycle	a: b a\nb: a missing	-
+independent	a: c	-
+paths	a: b\n  c\n  d	-
+groups	p (x: a) ('x': b)	duplicate-definition@1:11/1:4
+astral	😀 (a: b) (a: c)	duplicate-definition@1:12/1:5
+nested	root:\n  x:\n    x: a	duplicate-definition@3:5/2:3
+multiline	'a\nb': v\n'a\nb': v	duplicate-definition@3:1/1:1
+literal	x: a\n~1{78}: b	duplicate-definition@2:1/1:1,encoded-text@2:1
+empty	~1{}: x\n~1{}: y	duplicate-definition@2:1/1:1
+style	(1: a%20b 0xCAFE dXVpZA==)	prefer-indentation@1:1,numeric-id@1:2,percent-encoding@1:5,hex-encoding@1:11,base64-encoding@1:18
+readable	price: 42 100% 'a%20b' ~1{00}	-
+group-list	root: (first x) (second y)	prefer-indentation@1:7
+necessary	((a b))\n()\n(a)	-
