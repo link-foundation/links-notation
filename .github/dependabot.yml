@@ -136,6 +136,7 @@ updates:
       - "/experiments/issue-314/ports/csharp-differential"
       - "/experiments/issue-314/ports/csharp-probe"
       - "/experiments/issue-315/csharp-probe"
+      - "/experiments/issue-519"
     schedule:
       interval: "daily"
     groups:
