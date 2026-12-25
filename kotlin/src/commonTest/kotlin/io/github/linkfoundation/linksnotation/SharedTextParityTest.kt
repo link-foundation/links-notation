@@ -40,7 +40,7 @@ class SharedTextParityTest {
 
     @Test
     fun sharedTextParity() {
-        assertEquals(48, PARITY_CASES.size)
+        assertEquals(49, PARITY_CASES.size)
         for (case in PARITY_CASES) {
             assertCase(case)
         }

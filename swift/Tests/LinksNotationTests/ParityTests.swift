@@ -27,7 +27,7 @@ final class ParityTests: XCTestCase {
                 "single-quote-characters", "multiline-even-run", "hash-values", "colon-inside-references",
                 "colon-after-reference-id", "colon-without-spaces", "quoted-identifier-spelling",
                 "ontology-bootstrap-comments", "explicit-group-block", "tab-in-values",
-                "serializer-quotes",
+                "serializer-quotes", "shared-relation",
             ])
     }
 
