@@ -141,3 +141,30 @@ fn anonymous_threshold_round_trip() {
         }
     }
 }
+
+#[test]
+fn shared_diagnostics() {
+    for row in include_str!("../../../parity/diagnostics.tsv").lines() {
+        let fields: Vec<_> = row.split('\t').collect();
+        let source = fields[1].replace("\\n", "\n").replace("\\r", "\r");
+        let diagnostics = links_notation::lint_document(&source).unwrap();
+        let actual = diagnostics
+            .iter()
+            .map(|d| {
+                let (line, col) = d.start;
+                let first = d
+                    .first
+                    .map(|(l, c)| format!("/{l}:{c}"))
+                    .unwrap_or_default();
+                format!("{}@{line}:{col}{first}", d.rule)
+            })
+            .collect::<Vec<_>>()
+            .join(",");
+        assert_eq!(
+            if actual.is_empty() { "-" } else { &actual },
+            fields[2],
+            "{}",
+            fields[0]
+        );
+    }
+}

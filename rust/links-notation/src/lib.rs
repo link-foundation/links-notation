@@ -1,6 +1,10 @@
 pub mod binary;
 pub mod comments;
 pub mod cst;
+pub mod diagnostics;
+pub use diagnostics::{
+    DocumentDiagnostic, DocumentPosition, Severity, lint_document, lint_document_with_rules,
+};
 pub mod format_config;
 mod nested_format;
 pub use nested_format::{format_nested, format_nested_with_indent};

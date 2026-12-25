@@ -20,6 +20,7 @@ from .binary import (
     Section,
 )
 from .binary import format_document as format_binary_document
+from .check import DocumentDiagnostic, check_document
 from .comments import strip_comments
 from .cst import CstKind, CstNode, build_cst
 from .format_config import FormatConfig
@@ -58,6 +59,8 @@ def _read_version() -> str:
 __version__ = _read_version()
 
 __all__ = [
+    "DocumentDiagnostic",
+    "check_document",
     "decode_reference_literal",
     "encode_reference_literal",
     "ArityRange",
