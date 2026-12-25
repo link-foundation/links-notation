@@ -35,6 +35,21 @@ modules, so bundlers need no polyfills. For example, esbuild bundles it with
 imported Node's `events` module, and browser bundles needed the `events`
 package installed as a polyfill.
 
+### Check a whole document
+
+```js
+import { checkDocument } from 'links-notation';
+
+const source = 'first:\n  implements: js\nsecond:\n  implements: rust';
+const [report] = checkDocument(source);
+console.log(report.rule, report.start.line, report.first.line);
+// duplicate-definition 4 2
+```
+
+Use `implements js` and `implements rust` to share a relation. Plain parsing
+still accepts both forms. See the [checker guide](../docs/checking-documents.md)
+for CLI, JSON, editor positions and per-rule severity.
+
 ### Local Development Setup
 
 For contributors working on the source code:

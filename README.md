@@ -36,6 +36,35 @@ number of references to other links.
 
 ## Quick Start
 
+### Reuse a relation across records
+
+In the [reference graph](docs/reference-graphs.md), an ID has one meaning
+throughout a document. This parses, but defines `implementations` twice.
+
+```lino
+inventory:
+  first:
+    implementations: js
+  second:
+    implementations: rust
+```
+
+For a shared relation, drop the colon at both uses. Each anonymous link
+now starts with a reference to the same `implementations` ID.
+
+```lino
+inventory:
+  first:
+    implementations js
+  second:
+    implementations rust
+```
+
+For a named link, define it once and use its ID elsewhere. The optional
+[document checker](docs/checking-documents.md) points to both sites
+(line 5 and line 3, column 5) and leaves the decision to you. Try
+`npx lino-check examples/inventory.lino` after installing the npm package.
+
 ### C&#35;
 
 ```csharp
