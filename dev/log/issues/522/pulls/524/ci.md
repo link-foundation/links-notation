@@ -11,7 +11,7 @@
 - [Freshness on #513][fresh] failed at line 269 of the run log. Vite
   ^8.4.5 lagged 8.4.6. Refresh ranges and locks together and run
   `python3 scripts/ci/check-dependencies.py`. The registry check returned
-  137 releases across 219 declarations.
+  159 releases across 244 declarations.
 - [Maven floor on #521][floor] failed at line 714 of the job log. Surefire
   3.7.0 rejects Maven 3.6.3. The Source Plugin now has the same minimum.
   Both 3.9.0 and the 3.10.3 wrapper ran the Java suite with the new plugins.
@@ -79,3 +79,31 @@ establish the status of hosted scans, container scans or release delivery.
 [mac3]: https://github.com/link-foundation/links-notation/actions/runs/51964555719/job/160675721976
 [main]: https://github.com/link-foundation/links-notation/actions/runs/51980960430
 [original]: https://github.com/link-foundation/links-notation/actions/runs/51993014366
+
+## Rust snapshots
+
+Use one shared CARGO_TARGET_DIR, one build job, CARGO_INCREMENTAL=0 and
+Rust 1.101.0. Run the repository's Rust target budget check before and
+after the build. Run `python3 experiments/issue-522/inline-rust.py`, then
+run Cargo check, test and Clippy with
+`--workspace --manifest-path ci-logs/rust-scripts/Cargo.toml`. The
+scratch workspace isolates each script's declared dependencies and runs
+278 tests. The three scripts in #298 omit rust-paths.rs, so only their
+scratch copies use the #330 helper. The scripts still have Clippy style
+suggestions and 33 rustfmt differences, also present before this update.
+No new deprecation surfaced.
+
+Run `python3 experiments/issue-437/osv-scan.py ci-logs/rust-scripts/Cargo.lock`
+to include the scratch workspace in the advisory check. The first run
+flagged chrono 0.4.46. After the [migration](migrations.md#inline-rust-manifests),
+183 packages from 36 locks returned no advisory matches.
+
+Run `bash experiments/issue-522/test-rust-templates.sh` to restore the
+original sources, documentation and tests at both recorded revisions.
+The archive omits those files. Overlay this PR's manifests, locks, scripts
+and workflows. Update version assertions in scratch tests for the new
+pins, including checking for the bundled Secretlint preset. The test
+harness clears RUST_ROOT before starting and checks the precondition
+instead of mutating process state inside a Rust 2024 test. These restored
+suites passed 242 and 299 tests respectively. Clippy reported style
+suggestions in the archived code.

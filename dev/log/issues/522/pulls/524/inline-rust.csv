@@ -1,0 +1,74 @@
+Script,Dependency,Before,After,Registry
+dev/log/issues/298/pulls/299/templates/rust-publish-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/298/pulls/299/templates/rust-smoke-test-published-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/298/pulls/299/templates/rust-wait-for-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/298/pulls/299/templates/rust-wait-for-crate.rs,ureq,2,3.6.0,3.6.0
+dev/log/issues/330/pulls/331/templates/rust/scripts/bump-version.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-cargo-lock.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-cargo-lock.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-changelog-fragment.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-crate-size.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-file-size.rs,walkdir,2,3.1.1,3.1.1
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-release-needed.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-release-needed.rs,serde,1,1.0.230,1.0.230
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-release-needed.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-release-needed.rs,ureq,2,3.6.0,3.6.0
+dev/log/issues/330/pulls/331/templates/rust/scripts/check-version-modification.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/collect-changelog.rs,chrono,0.4,Replaced by time,0.4.46
+dev/log/issues/330/pulls/331/templates/rust/scripts/collect-changelog.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/collect-changelog.rs,time,,0.3.55,0.3.55
+dev/log/issues/330/pulls/331/templates/rust/scripts/create-changelog-fragment.rs,chrono,0.4,Replaced by time,0.4.46
+dev/log/issues/330/pulls/331/templates/rust/scripts/create-changelog-fragment.rs,getrandom,0.2,0.4.4,0.4.4
+dev/log/issues/330/pulls/331/templates/rust/scripts/create-changelog-fragment.rs,time,,0.3.55,0.3.55
+dev/log/issues/330/pulls/331/templates/rust/scripts/create-github-release.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/create-github-release.rs,serde,1,1.0.230,1.0.230
+dev/log/issues/330/pulls/331/templates/rust/scripts/create-github-release.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/330/pulls/331/templates/rust/scripts/detect-code-changes.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/get-bump-type.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/get-version.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/publish-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/smoke-test-published-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/version-and-commit.rs,chrono,0.4,Replaced by time,0.4.46
+dev/log/issues/330/pulls/331/templates/rust/scripts/version-and-commit.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/version-and-commit.rs,serde,1,1.0.230,1.0.230
+dev/log/issues/330/pulls/331/templates/rust/scripts/version-and-commit.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/330/pulls/331/templates/rust/scripts/version-and-commit.rs,time,,0.3.55,0.3.55
+dev/log/issues/330/pulls/331/templates/rust/scripts/version-and-commit.rs,ureq,2,3.6.0,3.6.0
+dev/log/issues/330/pulls/331/templates/rust/scripts/wait-for-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/330/pulls/331/templates/rust/scripts/wait-for-crate.rs,ureq,2,3.6.0,3.6.0
+dev/log/issues/377/pulls/378/templates/rust/scripts/bump-version.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-cargo-lock.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-cargo-lock.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-changelog-fragment.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-crate-size.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-file-size.rs,walkdir,2,3.1.1,3.1.1
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-release-needed.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-release-needed.rs,serde,1,Removed (unused),1.0.230
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-release-needed.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-release-needed.rs,ureq,2,3.6.0,3.6.0
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-version-modification.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/check-version-modification.rs,toml,0.8,1.2.3,1.2.3+spec-1.1.0
+dev/log/issues/377/pulls/378/templates/rust/scripts/collect-changelog.rs,chrono,0.4,Replaced by time,0.4.46
+dev/log/issues/377/pulls/378/templates/rust/scripts/collect-changelog.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/collect-changelog.rs,time,,0.3.55,0.3.55
+dev/log/issues/377/pulls/378/templates/rust/scripts/create-changelog-fragment.rs,chrono,0.4,Replaced by time,0.4.46
+dev/log/issues/377/pulls/378/templates/rust/scripts/create-changelog-fragment.rs,getrandom,0.2,0.4.4,0.4.4
+dev/log/issues/377/pulls/378/templates/rust/scripts/create-changelog-fragment.rs,time,,0.3.55,0.3.55
+dev/log/issues/377/pulls/378/templates/rust/scripts/create-github-release.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/create-github-release.rs,serde,1,1.0.230,1.0.230
+dev/log/issues/377/pulls/378/templates/rust/scripts/create-github-release.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/377/pulls/378/templates/rust/scripts/detect-code-changes.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/get-bump-type.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/get-version.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/publish-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/registry.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/377/pulls/378/templates/rust/scripts/registry.rs,ureq,2,3.6.0,3.6.0
+dev/log/issues/377/pulls/378/templates/rust/scripts/smoke-test-published-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/version-and-commit.rs,chrono,0.4,Replaced by time,0.4.46
+dev/log/issues/377/pulls/378/templates/rust/scripts/version-and-commit.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/version-and-commit.rs,serde,1,Removed (unused),1.0.230
+dev/log/issues/377/pulls/378/templates/rust/scripts/version-and-commit.rs,serde_json,1,1.0.157,1.0.157
+dev/log/issues/377/pulls/378/templates/rust/scripts/version-and-commit.rs,time,,0.3.55,0.3.55
+dev/log/issues/377/pulls/378/templates/rust/scripts/version-and-commit.rs,ureq,2,3.6.0,3.6.0
+dev/log/issues/377/pulls/378/templates/rust/scripts/wait-for-crate.rs,regex,1,1.13.2,1.13.2
+dev/log/issues/377/pulls/378/templates/rust/scripts/wait-for-crate.rs,ureq,2,3.6.0,3.6.0

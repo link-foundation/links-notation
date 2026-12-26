@@ -34,10 +34,9 @@
 //!
 //! ```cargo
 //! [dependencies]
-//! regex = "1"
-//! ureq = "2"
-//! serde = { version = "1", features = ["derive"] }
-//! serde_json = "1"
+//! regex = "1.13.2"
+//! ureq = "3.6.0"
+//! serde_json = "1.0.157"
 //! ```
 
 use std::env;

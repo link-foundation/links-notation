@@ -90,3 +90,32 @@
 [mem]: https://github.com/peggyjs/from-mem/releases/tag/v4.0.0
 [hook]: https://github.com/jaredwray/hookified/releases/tag/v3.0.0
 [bcl]: https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/11.0.1
+
+## Inline Rust manifests
+
+The two Cargo.lock files for the Rust templates omit the Cargo blocks in
+the release scripts. A separate [script inventory](inline-rust.csv) covers
+67 original declarations in 38 files, including the #298 archive. The
+original scripts used chrono, which OSV flags at every version under
+[RUSTSEC-2026-0543][chrono]. Replace it with time 0.3.55 for UTC dates
+and filename timestamps as in [template #334][template334]. Both templates
+now test zero padding on leap day. The checks also cover the change to
+[getrandom::fill][random] and generation of random stop-command tokens.
+
+Follow the [ureq migration][ureq] for headers, timeouts, HTTP status
+errors and response bodies. Preserve transient handling for 429 and 5xx
+and separate missing versions from failed lookups. The [TOML changelog][toml]
+retains the value parsing API used here. Keep regex for shared path and
+release naming modules. Remove unused serde declarations where registry
+code works with serde_json values. Related upstream investigations cover
+[unused dependencies][template270], [registry uncertainty][template218]
+and [crate visibility][template143].
+
+[chrono]: https://rustsec.org/advisories/RUSTSEC-2026-0543.html
+[random]: https://github.com/rust-random/getrandom/blob/master/CHANGELOG.md
+[ureq]: https://github.com/algesten/ureq/blob/main/MIGRATE-2-to-3.md
+[toml]: https://github.com/toml-rs/toml/blob/main/crates/toml/CHANGELOG.md
+[template334]: https://github.com/link-foundation/rust-ai-driven-development-pipeline-template/issues/334
+[template270]: https://github.com/link-foundation/rust-ai-driven-development-pipeline-template/issues/270
+[template218]: https://github.com/link-foundation/rust-ai-driven-development-pipeline-template/issues/218
+[template143]: https://github.com/link-foundation/rust-ai-driven-development-pipeline-template/issues/143

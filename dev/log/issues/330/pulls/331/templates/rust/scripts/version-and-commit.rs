@@ -16,11 +16,11 @@
 //!
 //! ```cargo
 //! [dependencies]
-//! regex = "1"
-//! chrono = "0.4"
-//! ureq = "2"
-//! serde = { version = "1", features = ["derive"] }
-//! serde_json = "1"
+//! regex = "1.13.2"
+//! time = "0.3.55"
+//! ureq = "3.6.0"
+//! serde = { version = "1.0.230", features = ["derive"] }
+//! serde_json = "1.0.157"
 //! ```
 
 // `rust-script --test` builds this file as a test harness, where `main` is not
@@ -28,8 +28,6 @@
 // The real (non-test) build still denies dead code.
 #![cfg_attr(test, allow(dead_code))]
 
-#[cfg(not(test))]
-use chrono::Utc;
 use regex::Regex;
 #[cfg(not(test))]
 use serde::Deserialize;
@@ -40,6 +38,8 @@ use std::path::{Path, PathBuf};
 #[cfg(not(test))]
 use std::process::exit;
 use std::process::Command;
+#[cfg(not(test))]
+use time::OffsetDateTime;
 
 #[path = "release-naming.rs"]
 mod release_naming;
@@ -290,10 +290,10 @@ fn check_tag_exists(tag_prefix: &str, version: &str) -> bool {
 fn check_version_on_crates_io(crate_name: &str, version: &str) -> bool {
     let url = format!("https://crates.io/api/v1/crates/{}/{}", crate_name, version);
     match ureq::get(&url)
-        .set("User-Agent", "rust-script-version-and-commit")
+        .header("User-Agent", "rust-script-version-and-commit")
         .call()
     {
-        Ok(response) => response.status() == 200,
+        Ok(response) => response.status().as_u16() == 200,
         Err(_) => false,
     }
 }
@@ -302,12 +302,12 @@ fn check_version_on_crates_io(crate_name: &str, version: &str) -> bool {
 fn get_max_published_version(crate_name: &str) -> Option<(u32, u32, u32)> {
     let url = format!("https://crates.io/api/v1/crates/{}", crate_name);
     match ureq::get(&url)
-        .set("User-Agent", "rust-script-version-and-commit")
+        .header("User-Agent", "rust-script-version-and-commit")
         .call()
     {
         Ok(response) => {
-            if response.status() == 200 {
-                if let Ok(body) = response.into_string() {
+            if response.status().as_u16() == 200 {
+                if let Ok(body) = response.into_body().read_to_string() {
                     if let Ok(data) = serde_json::from_str::<CratesIoCrate>(&body) {
                         if let Some(versions) = data.versions {
                             let mut max: Option<(u32, u32, u32)> = None;
@@ -421,7 +421,7 @@ fn remove_changelog_fragments(files: &[PathBuf]) {
 
 #[cfg(not(test))]
 fn collect_changelog(changelog_dir: &str, changelog_file: &str, version: &str) {
-    let date_str = Utc::now().format("%Y-%m-%d").to_string();
+    let date_str = OffsetDateTime::now_utc().date().to_string();
     collect_changelog_with_date(changelog_dir, changelog_file, version, &date_str);
 }
 

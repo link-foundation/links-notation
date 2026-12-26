@@ -76,7 +76,7 @@ exclude prereleases. GitHub action SHAs preserve immutable pinning.
 | Area | Inventory and approach |
 | --- | --- |
 | JavaScript and TypeScript | [npm, Bun and Yarn](npm.csv) |
-| Rust | [Cargo](cargo.csv) |
+| Rust | [Cargo](cargo.csv) and [inline scripts](inline-rust.csv) |
 | Python | [PyPI, uv and requirements locks](pypi.csv) |
 | PHP | [Composer](composer.csv) |
 | Java and Kotlin | [Maven](maven.csv), [Gradle](gradle.csv), [plugins](gradle-plugin.csv) |

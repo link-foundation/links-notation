@@ -6,7 +6,7 @@
 //!
 //! ```cargo
 //! [dependencies]
-//! walkdir = "2"
+//! walkdir = "3.1.1"
 //! ```
 
 use std::collections::BTreeSet;
