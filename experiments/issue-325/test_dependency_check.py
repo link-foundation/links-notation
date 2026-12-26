@@ -249,7 +249,11 @@ class DependencyCheckTests(unittest.TestCase):
                 "</dependency></dependencies></profile></profiles></project>"
             )
             dependency = CHECK.Dependency(
-                pom, "maven", "com.google.googlejavaformat:google-java-format", "1.37.0", "1.37.0"
+                pom,
+                "maven",
+                "com.google.googlejavaformat:google-java-format",
+                "1.37.0",
+                "1.37.0",
             )
             self.assertIs(CHECK.update(dependency, "2.0.0"), True)
             self.assertIn("<version>2.0.0</version>", pom.read_text())
@@ -350,7 +354,7 @@ class DependencyCheckTests(unittest.TestCase):
                 '    id("com.vanniktech.maven.publish") version "0.37.0"\n'
                 "}\n"
                 'version = "0.29.0"\n'
-                'ktlint {\n    version.set("1.8.0")\n}\n'
+                'ktlint {\n    version.set("2.0.0")\n}\n'
             )
             properties = root / "kotlin/gradle/wrapper/gradle-wrapper.properties"
             properties.parent.mkdir(parents=True)
@@ -369,17 +373,17 @@ class DependencyCheckTests(unittest.TestCase):
                 [
                     ("gradle-plugin", "org.jetbrains.kotlin.multiplatform", "2.4.21"),
                     ("gradle-plugin", "com.vanniktech.maven.publish", "0.37.0"),
-                    ("maven", "com.pinterest.ktlint:ktlint-cli", "1.8.0"),
+                    ("maven", "io.github.ktlint.core:ktlint-cli", "2.0.0"),
                     ("gradle", "gradle", "9.8.2"),
                 ],
             )
             CHECK.update(records[0], "2.5.0")
             CHECK.update(records[1], "0.38.0")
-            CHECK.update(records[2], "1.9.0")
+            CHECK.update(records[2], "2.1.0")
             text = build.read_text()
             self.assertIn('kotlin("multiplatform") version "2.5.0"', text)
             self.assertIn('id("com.vanniktech.maven.publish") version "0.38.0"', text)
-            self.assertIn('version.set("1.9.0")', text)
+            self.assertIn('version.set("2.1.0")', text)
             self.assertIn('version = "0.29.0"', text)
             digest = "a" * 64
             with (
@@ -427,7 +431,9 @@ class DependencyCheckTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             pom = Path(temporary) / "pom.xml"
             pom.write_text(
-                "<project><properties><junit.version>6.0.0</junit.version></properties><dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>${junit.version}</version></dependency></project>"
+                "<project><properties><junit.version>6.0.0</junit.version></properties>"
+                "<dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId>"
+                "<version>${junit.version}</version></dependency></project>"
             )
             CHECK.update(
                 CHECK.Dependency(
@@ -600,7 +606,6 @@ class DependencyCheckTests(unittest.TestCase):
                 self.assertTrue(CHECK.main())
                 self.assertIn("registry unavailable", errors.getvalue())
 
-
     def test_warn_only_turns_outdated_declarations_into_warnings(self):
         # Push and scheduled runs on main (issue #377, best practice 17).
         dependency = CHECK.Dependency(
@@ -631,6 +636,7 @@ class DependencyCheckTests(unittest.TestCase):
                 contextlib.redirect_stderr(io.StringIO()),
             ):
                 self.assertTrue(CHECK.main())
+
 
 if __name__ == "__main__":
     # A leaked HTTP response surfaces only as a ResourceWarning in a

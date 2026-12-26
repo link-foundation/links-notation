@@ -7,11 +7,11 @@ plugins {
     kotlin("multiplatform") version "2.5.0"
     id("com.android.kotlin.multiplatform.library") version "9.5.3" apply false
     id("com.vanniktech.maven.publish") version "0.37.0"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 group = "io.github.link-foundation.kotlin"
-version = "0.35.0"
+version = "0.35.1"
 
 // Android needs an SDK. CI runners have one; elsewhere the Android target is
 // left out rather than failing the build of every other target.
@@ -270,17 +270,17 @@ plugins.withType<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsRootPlugin>
     }
 }
 plugins.withType<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsPlugin> {
-    the<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsEnvSpec>().version.set("26.13.1")
+    the<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsEnvSpec>().version.set("26.15.1")
 }
 plugins.withType<org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsPlugin> {
-    the<org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsEnvSpec>().version.set("26.13.1")
+    the<org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsEnvSpec>().version.set("26.15.1")
 }
 // rootPackageJson currently misses changes in resolutions (upstream report in
 // the issue evidence). Refresh with rootPackageJson --rerun kotlinUpgradeYarnLock.
 plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlugin> {
     the<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnRootExtension>().apply {
-        resolution("glob", "^14.0.6")
-        resolution("minimatch", "^11.0.9")
+        resolution("glob", "^15.0.15")
+        resolution("minimatch", "^11.0.27")
     }
 }
 
@@ -336,53 +336,10 @@ mavenPublishing {
 }
 
 ktlint {
-    version.set("1.8.0")
+    version.set("2.0.0")
     filter {
         // The generated parity fixtures are not hand formatted.
         exclude { it.file.path.contains("/build/generated/") }
-    }
-}
-
-// Select current formatter dependencies explicitly: ktlint otherwise keeps old
-// transitive minima, including vulnerable logback-core (issue #405).
-// Its compiler/daemon/script-runtime stay at ktlint's embedded 2.2.21:
-// 2.4.21 fails initialization (ktlint/ktlint#3403; reviewed experiment logs).
-val formatterDependencyVersions =
-    mapOf(
-        "ch.qos.logback:logback-classic" to "1.6.6",
-        "ch.qos.logback:logback-core" to "1.6.6",
-        "com.github.ajalt.clikt:clikt" to "5.1.0",
-        "com.github.ajalt.clikt:clikt-jvm" to "5.1.0",
-        "dev.drewhamilton.poko:poko-annotations" to "0.23.2",
-        "dev.drewhamilton.poko:poko-annotations-jvm" to "0.23.2",
-        "io.github.detekt.sarif4k:sarif4k" to "0.8.0",
-        "io.github.detekt.sarif4k:sarif4k-jvm" to "0.8.0",
-        "io.github.oshai:kotlin-logging" to "8.0.7",
-        "io.github.oshai:kotlin-logging-jvm" to "8.0.7",
-        "org.ec4j.core:ec4j-core" to "1.2.0",
-        "org.jetbrains.kotlin:kotlin-reflect" to "2.4.21",
-        "org.jetbrains.kotlin:kotlin-stdlib" to "2.4.21",
-        "org.jetbrains.kotlin:kotlin-stdlib-common" to "2.4.21",
-        "org.jetbrains.kotlin:kotlin-stdlib-jdk7" to "2.4.21",
-        "org.jetbrains.kotlin:kotlin-stdlib-jdk8" to "2.4.21",
-        "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm" to "1.11.0",
-        "org.jetbrains.kotlinx:kotlinx-io-bytestring" to "0.9.3",
-        "org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm" to "0.9.3",
-        "org.jetbrains.kotlinx:kotlinx-io-core" to "0.9.3",
-        "org.jetbrains.kotlinx:kotlinx-io-core-jvm" to "0.9.3",
-        "org.jetbrains.kotlinx:kotlinx-serialization-core" to "1.13.0",
-        "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm" to "1.13.0",
-        "org.jetbrains.kotlinx:kotlinx-serialization-json" to "1.13.0",
-        "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm" to "1.13.0",
-        "org.jetbrains:annotations" to "26.1.0",
-        "org.slf4j:slf4j-api" to "2.0.20",
-    )
-configurations.matching { it.name.startsWith("ktlint") }.configureEach {
-    resolutionStrategy.eachDependency {
-        formatterDependencyVersions["${requested.group}:${requested.name}"]?.let {
-            useVersion(it)
-            because("Use the reviewed issue-405 formatter dependency graph")
-        }
     }
 }
 

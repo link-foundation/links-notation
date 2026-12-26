@@ -357,12 +357,12 @@ def manifests(root=ROOT):
                     if match[1] == "kotlin":
                         plugin = "org.jetbrains.kotlin." + plugin
                     add(path, "gradle-plugin", plugin, match[3])
-                # ktlint { version.set("1.8.0") } is the ktlint the plugin runs.
+                # ktlint { version.set("2.0.0") } is the ktlint the plugin runs.
                 match = re.search(
                     r'\bktlint\s*\{[^}]*?\bversion\.set\("([^"]+)"\)', text
                 )
                 if match:
-                    add(path, "maven", "com.pinterest.ktlint:ktlint-cli", match[1])
+                    add(path, "maven", "io.github.ktlint.core:ktlint-cli", match[1])
             elif path.name == "gradle-wrapper.properties":
                 # ./gradlew downloads this Gradle, so it is the build's toolchain.
                 match = re.search(
