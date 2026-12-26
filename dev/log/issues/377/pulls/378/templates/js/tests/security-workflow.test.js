@@ -124,7 +124,7 @@ describe('security workflow', () => {
     expect(auditedLocks).toEqual(listPackageLocks());
     expect(audit).toContain('    timeout-minutes: 10');
     expect(audit).toContain('uses: actions/setup-node@v7');
-    expect(audit).toContain('node-version: 26.13.1');
+    expect(audit).toContain('node-version: 26.15.1');
     expect(audit).toContain('working-directory: ${{ matrix.directory }}');
     expect(audit).toContain(
       'run: npm audit --package-lock-only --audit-level=high'

@@ -95,8 +95,8 @@
     ]
   },
   "overrides": {
-    "@peggyjs/from-mem": {
-      "semver": "$semver"
+    "meta-language": {
+      "peggy": "5.1.1"
     }
   }
 }

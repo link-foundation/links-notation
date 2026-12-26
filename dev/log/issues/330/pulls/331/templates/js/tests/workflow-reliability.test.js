@@ -345,7 +345,7 @@ describe('workflow reliability policy', () => {
     ).devDependencies.playwright;
 
     expect(previewRegenJob).toContain('container:');
-    expect(imageVersion).toBe('1.65.1');
+    expect(imageVersion).toBe('1.66.1');
     expect(packageVersion).toBe(imageVersion);
     expect(previewRegenJob).toContain(
       'npm ci --ignore-scripts --no-audit --no-fund'
@@ -430,7 +430,7 @@ describe('workflow reliability policy', () => {
 
     expect(packageStepIndex).toBeGreaterThanOrEqual(0);
     expect(uploadStepIndex).toBeGreaterThan(packageStepIndex);
-    expect(desktopPackageJob).toContain("node-version: '26.13.1'");
+    expect(desktopPackageJob).toContain("node-version: '26.15.1'");
     expect(desktopPackageJob).not.toContain("node-version: '20.x'");
     expect(desktopPackageJob).toContain('shell: bash');
     expect(desktopPackageJob).toContain('npm run example:desktop:package');
@@ -613,7 +613,7 @@ describe('npm user config cleanup', () => {
       const job = getJobBlock(workflow, jobName);
 
       expectOrdered(job, [
-        'uses: actions/setup-node@v7.1.0',
+        'uses: actions/setup-node@v7.2.0',
         '- name: Remove deprecated npm auth config',
         '- name: Install dependencies',
       ]);
