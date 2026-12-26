@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "links-notation"
-version = "0.35.0"
+version = "0.35.1"
 description = "Python implementation of the Links Notation parser"
 readme = "README.md"
 license = "Unlicense"
@@ -31,7 +31,7 @@ dependencies = []
 
 [project.optional-dependencies]
 test = ["pytest>=9.2.0", "pytest-timeout>=2.4.0"]
-lint = ["black>=26.10.1", "isort>=9.0.2", "flake8>=7.5.0", "mypy>=2.4.1"]
+lint = ["black>=26.12.0", "isort>=9.0.2", "flake8>=7.5.0", "mypy>=2.5.0"]
 dev = ["links-notation[test,lint]"]
 
 [project.urls]
