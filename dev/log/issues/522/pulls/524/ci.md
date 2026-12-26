@@ -37,6 +37,7 @@
 | Python | sdist, wheel, Black, isort, flake8, mypy and 865 tests |
 | PHP | Composer, lint and 319 tests with 18,171 assertions |
 | Java | Spotless, package and 249 tests on both Maven versions |
+| Kotlin | ktlint, 390 JVM, 381 JS and 381 Wasm tests with zero skips |
 | Kotlin JS | Yarn lock audit and Mocha discovery with TeamCity reporter |
 | C# | SDK 11.0.101 restore, format, build, 398 tests and debug example |
 | Swift | Build, format, tests and a separate 20,000-vector differential |
@@ -49,6 +50,20 @@ large input. A producer used to receive SIGPIPE when grep stopped early,
 which made a successful match fail under pipefail. The test exercises both
 match and miss cases. The dependency checker tests cover the ktlint group
 migration. The Dependabot tests exercise missing directories and labels.
+
+A combined clean build ran into memory pressure while running Wasm.
+Two quote timing assertions exceeded their two-second limit and the
+process was stopped. Running the Gradle tasks in separate invocations
+with one worker and a 416 MiB heap passed without changing any bounds.
+The Wasm tests ran with the global browser tools directory moved aside.
+KGP left it absent. The Wasm lock contained no dependencies. The JS lock
+matched the committed file byte for byte.
+
+Before the formatter constraints, OSV flagged Guava 33.3.1-jre,
+OpenTelemetry API 1.41.0 and org.lz4 1.7.1. The final OSV query across
+100 distinct [JVM artifacts](jvm.csv) returned zero known advisories.
+The unused global browser lock had 52 advisory matches across 23 packages.
+The Node-only runner no longer installs that lock.
 
 Security checks used npm audit in all ten npm roots, Bun audit, Yarn
 lock audit, pip-audit, Composer audit, dotnet package list with transitive

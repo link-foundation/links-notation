@@ -24,7 +24,32 @@
   reproduce the descriptor collision in [toolkit #2601][collision].
   Keep archive validation independent of the reader dependency.
 
+- [ktlint #3625][ktlint] records a minimal Java plugin project resolving
+  the 2.0.0 runtime dependencies through Maven Central. It reproduces
+  the Guava, OpenTelemetry and LZ4 versions without the Gradle plugin.
+  Use constraints and a substitution for the relocated library until
+  the published metadata includes the updated libraries.
+
+## Kotlin reports blocked by the tracker
+
+JetBrains hosts Kotlin issues in YouTrack and disables GitHub issues.
+Both submissions returned HTTP 403 Forbidden. No issue number was assigned.
+
+- [Node-only Wasm tooling](wasm-tooling.md) includes a reproducer and
+  proposal. The public tooling directory option avoids installing a
+  browser dependency graph for a runner with no npm tool dependencies.
+- [Root package generation][inputs] still misses changes to resolutions
+  with KGP 2.5.0 and Gradle 9.9.4. Run
+  `python3 experiments/issue-405/root-package-inputs.py`. Changing only
+  ^11.0.7 to ^11.0.8 left the old generated range. Explicitly rerunning
+  rootPackageJson picked up the new range. The upstream task should
+  declare the normalized resolution map as a Gradle input.
+
 ## Existing reports checked
+
+- [ktlint-gradle #944][unsafe] reports the IntelliJ use of Unsafe also
+  seen on JDK 25 with ktlint 2.0.0. The warning also occurred with the
+  previous compiler. No JVM flags were added to suppress it.
 
 - [glob-parent #92][parent] documents the exact minimatch 10.2.6 pin and
   GHSA-g3hv-75wg-m249. The maintainer closed it. Limit the override to
@@ -38,6 +63,9 @@
   generation. The Kotlin plugin uses Yarn Classic's lock format. Keep
   the warning visible pending migration to the WHATWG URL API.
 
+[ktlint]: https://github.com/ktlint/ktlint/issues/3625
+[inputs]: ../../../408/pulls/409/upstream/kotlin-root-package-inputs.md
+[unsafe]: https://github.com/JLLeitschuh/ktlint-gradle/issues/944#issuecomment-7956345748
 [reporter]: https://github.com/Kotlin/kotlin-web-helpers/issues/19#issuecomment-8101431294
 [mocha]: https://github.com/mochajs/mocha/issues/6532#issuecomment-8101430021
 [meta]: https://github.com/link-foundation/meta-language/issues/230#issuecomment-8101495128

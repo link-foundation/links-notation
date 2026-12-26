@@ -8,6 +8,14 @@
   CLI to io.github.ktlint.core. Update the freshness check to query the
   new group. Remove the old compiler and formatter dependency substitution
   list. Mixing compiler versions into the old formatter broke initialization.
+- The new Analysis API pulls the retired org.lz4 artifact. Use the
+  [maintained LZ4 coordinates][lz4] on formatter configurations. Use
+  Gradle constraints for Guava, OpenTelemetry and other formatter
+  libraries. [Caffeine 3][caffeine] requires Java 11 and changes the
+  refresh API. [Vavr 1][vavr] drops experimental Task. No project source
+  calls those interfaces. Run ktlint over all sources and build scripts
+  with the resolved versions. There are no formatter dependencies in the
+  published library.
 - [Surefire 3.7][surefire] and Maven Source Plugin 3.5.0 both declare
   Maven 3.9.0 in META-INF/maven/plugin.xml. Keep a real minimum-version
   job alongside current Maven. The Enforcer range, archive digest and
@@ -62,6 +70,9 @@
   consume it. The PHP library has no direct construction site. Composer
   resolution, lint and tests exercise the downstream tools.
 
+[lz4]: https://github.com/yawkat/lz4-java#installation
+[caffeine]: https://github.com/ben-manes/caffeine/releases/tag/v3.0.0
+[vavr]: https://github.com/vavr-io/vavr/releases/tag/v1.0.0
 [plugin]: https://github.com/JLLeitschuh/ktlint-gradle/releases/tag/v15.0.0
 [lint]: https://ktlint.github.io/ktlint/latest/api/migrate-to-ktlint-2.x/
 [surefire]: https://maven.apache.org/surefire/maven-surefire-plugin/plugin-info.html

@@ -80,6 +80,7 @@ exclude prereleases. GitHub action SHAs preserve immutable pinning.
 | Python | [PyPI, uv and requirements locks](pypi.csv) |
 | PHP | [Composer](composer.csv) |
 | Java and Kotlin | [Maven](maven.csv), [Gradle](gradle.csv), [plugins](gradle-plugin.csv) |
+| JVM and formatter trees | [Gradle and Maven runtime dependencies](jvm.csv) |
 | C# | [NuGet](nuget.csv) |
 | Swift | [SwiftPM toolchains](toolchains.csv), only local targets |
 | Go | [Modules and checksums](go.csv) |
@@ -109,6 +110,12 @@ Delete cached answers in ci-logs for an independent refresh. Run
 The second snapshot reuses the same registry answers. Run
 `python3 experiments/issue-522/tools.py` for vendor feeds and verify
 the remaining inline pins at the URLs in the toolchain table.
+For the JVM comparison run
+`bash experiments/issue-522/jvm-graphs.sh` followed by
+`python3 experiments/issue-522/jvm-report.py`. The experiment restores
+the original build files under ci-logs and uses the same resolver for both
+revisions. Run `python3 experiments/issue-348/osv-maven.py ci-logs/jvm/audit.txt`
+to audit the current Java, benchmark, JVM test and formatter trees.
 A newer registry snapshot can give different results.
 
 [guide]: https://github.com/link-assistant/hive-mind/blob/main/docs/DEPENDENCY-UPDATE-BEST-PRACTICES.md
