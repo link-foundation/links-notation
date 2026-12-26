@@ -1662,6 +1662,169 @@ references:
   isSpec: "True"
   fullName: Link.Foundation.Links.Notation.CstNode.Value
   nameWithType: CstNode.Value
+- uid: Link.Foundation.Links.Notation.DocumentChecker
+  name: DocumentChecker
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.html
+  commentId: T:Link.Foundation.Links.Notation.DocumentChecker
+  fullName: Link.Foundation.Links.Notation.DocumentChecker
+  nameWithType: DocumentChecker
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Check(System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String})
+  name: Check(string, IReadOnlyDictionary<string, string>?)
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.html#Link_Foundation_Links_Notation_DocumentChecker_Check_System_String_System_Collections_Generic_IReadOnlyDictionary_System_String_System_String__
+  commentId: M:Link.Foundation.Links.Notation.DocumentChecker.Check(System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String})
+  name.vb: Check(String, IReadOnlyDictionary(Of String, String))
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Check(string, System.Collections.Generic.IReadOnlyDictionary<string, string>?)
+  fullName.vb: Link.Foundation.Links.Notation.DocumentChecker.Check(String, System.Collections.Generic.IReadOnlyDictionary(Of String, String))
+  nameWithType: DocumentChecker.Check(string, IReadOnlyDictionary<string, string>?)
+  nameWithType.vb: DocumentChecker.Check(String, IReadOnlyDictionary(Of String, String))
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Check*
+  name: Check
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.html#Link_Foundation_Links_Notation_DocumentChecker_Check_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Check
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Check
+  nameWithType: DocumentChecker.Check
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic
+  name: DocumentChecker.Diagnostic
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html
+  commentId: T:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic
+  nameWithType: DocumentChecker.Diagnostic
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.#ctor(System.String,System.String,System.String,Link.Foundation.Links.Notation.DocumentChecker.Position,Link.Foundation.Links.Notation.DocumentChecker.Position)
+  name: Diagnostic(string, string, string?, Position, Position?)
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic__ctor_System_String_System_String_System_String_Link_Foundation_Links_Notation_DocumentChecker_Position_Link_Foundation_Links_Notation_DocumentChecker_Position_
+  commentId: M:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.#ctor(System.String,System.String,System.String,Link.Foundation.Links.Notation.DocumentChecker.Position,Link.Foundation.Links.Notation.DocumentChecker.Position)
+  name.vb: New(String, String, String, Position, Position)
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Diagnostic(string, string, string?, Link.Foundation.Links.Notation.DocumentChecker.Position, Link.Foundation.Links.Notation.DocumentChecker.Position?)
+  fullName.vb: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.New(String, String, String, Link.Foundation.Links.Notation.DocumentChecker.Position, Link.Foundation.Links.Notation.DocumentChecker.Position)
+  nameWithType: DocumentChecker.Diagnostic.Diagnostic(string, string, string?, DocumentChecker.Position, DocumentChecker.Position?)
+  nameWithType.vb: DocumentChecker.Diagnostic.New(String, String, String, DocumentChecker.Position, DocumentChecker.Position)
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.#ctor*
+  name: Diagnostic
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic__ctor_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Diagnostic
+  fullName.vb: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.New
+  nameWithType: DocumentChecker.Diagnostic.Diagnostic
+  nameWithType.vb: DocumentChecker.Diagnostic.New
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.First
+  name: First
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_First
+  commentId: P:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.First
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.First
+  nameWithType: DocumentChecker.Diagnostic.First
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.First*
+  name: First
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_First_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.First
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.First
+  nameWithType: DocumentChecker.Diagnostic.First
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Id
+  name: Id
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Id
+  commentId: P:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Id
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Id
+  nameWithType: DocumentChecker.Diagnostic.Id
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Id*
+  name: Id
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Id_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Id
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Id
+  nameWithType: DocumentChecker.Diagnostic.Id
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Rule
+  name: Rule
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Rule
+  commentId: P:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Rule
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Rule
+  nameWithType: DocumentChecker.Diagnostic.Rule
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Rule*
+  name: Rule
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Rule_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Rule
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Rule
+  nameWithType: DocumentChecker.Diagnostic.Rule
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Severity
+  name: Severity
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Severity
+  commentId: P:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Severity
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Severity
+  nameWithType: DocumentChecker.Diagnostic.Severity
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Severity*
+  name: Severity
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Severity_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Severity
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Severity
+  nameWithType: DocumentChecker.Diagnostic.Severity
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Start
+  name: Start
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Start
+  commentId: P:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Start
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Start
+  nameWithType: DocumentChecker.Diagnostic.Start
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Start*
+  name: Start
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.html#Link_Foundation_Links_Notation_DocumentChecker_Diagnostic_Start_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Start
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Diagnostic.Start
+  nameWithType: DocumentChecker.Diagnostic.Start
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Position
+  name: DocumentChecker.Position
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Position.html
+  commentId: T:Link.Foundation.Links.Notation.DocumentChecker.Position
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Position
+  nameWithType: DocumentChecker.Position
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Position.#ctor(System.Int32,System.Int32)
+  name: Position(int, int)
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Position.html#Link_Foundation_Links_Notation_DocumentChecker_Position__ctor_System_Int32_System_Int32_
+  commentId: M:Link.Foundation.Links.Notation.DocumentChecker.Position.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Position.Position(int, int)
+  fullName.vb: Link.Foundation.Links.Notation.DocumentChecker.Position.New(Integer, Integer)
+  nameWithType: DocumentChecker.Position.Position(int, int)
+  nameWithType.vb: DocumentChecker.Position.New(Integer, Integer)
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Position.#ctor*
+  name: Position
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Position.html#Link_Foundation_Links_Notation_DocumentChecker_Position__ctor_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Position.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Position.Position
+  fullName.vb: Link.Foundation.Links.Notation.DocumentChecker.Position.New
+  nameWithType: DocumentChecker.Position.Position
+  nameWithType.vb: DocumentChecker.Position.New
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Position.Column
+  name: Column
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Position.html#Link_Foundation_Links_Notation_DocumentChecker_Position_Column
+  commentId: P:Link.Foundation.Links.Notation.DocumentChecker.Position.Column
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Position.Column
+  nameWithType: DocumentChecker.Position.Column
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Position.Column*
+  name: Column
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Position.html#Link_Foundation_Links_Notation_DocumentChecker_Position_Column_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Position.Column
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Position.Column
+  nameWithType: DocumentChecker.Position.Column
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Position.Line
+  name: Line
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Position.html#Link_Foundation_Links_Notation_DocumentChecker_Position_Line
+  commentId: P:Link.Foundation.Links.Notation.DocumentChecker.Position.Line
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Position.Line
+  nameWithType: DocumentChecker.Position.Line
+- uid: Link.Foundation.Links.Notation.DocumentChecker.Position.Line*
+  name: Line
+  href: api/Link.Foundation.Links.Notation.DocumentChecker.Position.html#Link_Foundation_Links_Notation_DocumentChecker_Position_Line_
+  commentId: Overload:Link.Foundation.Links.Notation.DocumentChecker.Position.Line
+  isSpec: "True"
+  fullName: Link.Foundation.Links.Notation.DocumentChecker.Position.Line
+  nameWithType: DocumentChecker.Position.Line
 - uid: Link.Foundation.Links.Notation.FormatConfig
   name: FormatConfig
   href: api/Link.Foundation.Links.Notation.FormatConfig.html
