@@ -243,7 +243,9 @@ kotlin {
     if (withAndroid) {
         extensions.configure<com.android.build.api.dsl.KotlinMultiplatformAndroidLibraryTarget>("android") {
             namespace = "io.github.linkfoundation.linksnotation"
-            compileSdk = 36
+            compileSdk {
+                version = release(37) { minorApiLevel = 2 }
+            }
             minSdk = 21
             withHostTest {}
         }
