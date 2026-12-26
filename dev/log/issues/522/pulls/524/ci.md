@@ -25,8 +25,8 @@
   160676386196 have annotations reporting macOS arm64 capacity limits.
   There is no job log for a test that never ran. The existing recovery
   workflow checks these annotations before retrying. Keep the Apple jobs.
-- [Main after #486][main] targets 4f0c4bf. Its CI run was pending during
-  the investigation. [The initial PR run][original] targets 6e90d11 and
+- [Main after #486][main] targets 4f0c4bf. Its first attempt lost the iOS
+  runner before test execution. [The initial PR run][original] targets 6e90d11 and
   predates all changes. Neither provides validation of the new commits.
   The first attempt of the [Swift gate][swiftgate] reported an abandoned
   job at lines 35 and 37. The runner annotation for job 160764510260
@@ -35,6 +35,26 @@
   that #516 exhausted three attempts. Its input at line 170 was 51964555719.
   The #517 dependency pins merged into main matched the local updates.
   Consult the PR checks for the current head and remaining platform jobs.
+
+## Main after #486
+
+The [Kotlin gate][iosgate] shows an abandoned job on line 35 and an
+exit code of 1 on line 37. Job 160801705368 has the runner acquisition
+annotation and no test log. Publishing was skipped. The [audit job][central]
+reported missing Java and Kotlin 0.35.0 at lines 186 and 190. Its
+[archived response](registry-audit-51980960430-attempt1.json) records
+eight confirmed registry and release pairs. Independent requests for
+both Maven POMs and the java_0.35.0 and kotlin_0.35.0 GitHub releases
+returned 404. The latest published versions observed for both were 0.32.0.
+This is a snapshot of attempt 1. Automatic retries can change the result.
+
+The audit checks exact versions and retains failures on main. On a PR,
+an absent version is expected, but an unavailable registry fails the
+check. A retry must pass the iOS stage before publishing can proceed.
+No PR run establishes that the prepared version has been released.
+
+[iosgate]: https://github.com/link-foundation/links-notation/actions/runs/51980960430/job/160851500151
+[central]: https://github.com/link-foundation/links-notation/actions/runs/51980960430/job/160852219138
 
 ## Local checks
 

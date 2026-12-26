@@ -1,0 +1,188 @@
+{
+  "failures": 2,
+  "findings": [
+    {
+      "language": "js",
+      "registry": "npm",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://registry.npmjs.org/links-notation/0.35.0",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/js_0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true
+    },
+    {
+      "language": "python",
+      "registry": "PyPI",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://pypi.org/pypi/links-notation/0.35.0/json",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/python_0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true
+    },
+    {
+      "language": "rust",
+      "registry": "crates.io",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://crates.io/api/v1/crates/links-notation/0.35.0",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/rust_0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true
+    },
+    {
+      "language": "csharp",
+      "registry": "NuGet",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://api.nuget.org/v3-flatcontainer/links-notation/index.json",
+          "status": 200
+        },
+        {
+          "url": "https://api.nuget.org/v3-flatcontainer/links-notation/0.35.0/links-notation.0.35.0.nupkg",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/csharp_0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true
+    },
+    {
+      "language": "go",
+      "registry": "Go proxy",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://proxy.golang.org/github.com/link-foundation/links-notation/go/@v/v0.35.0.info",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/go%2Fv0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true
+    },
+    {
+      "language": "java",
+      "registry": "Maven Central",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://repo1.maven.org/maven2/io/github/link-foundation/links-notation/0.35.0/links-notation-0.35.0.pom",
+          "status": 404
+        }
+      ],
+      "published": false,
+      "release": false,
+      "maven": {
+        "present": false,
+        "coordinates": 0,
+        "files": 0,
+        "signatures": 0
+      }
+    },
+    {
+      "language": "php",
+      "registry": "Packagist",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://repo.packagist.org/p2/link-foundation/links-notation.json",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/git/ref/tags/0.35.0",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/php_0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true,
+      "source": "5b2c2af23ee8bb63426a4620b9eee3fb57de2de7"
+    },
+    {
+      "language": "cpp",
+      "registry": "GitHub Releases",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://github.com/link-foundation/links-notation/releases/download/cpp_0.35.0/links-notation-cpp-0.35.0.tar.gz",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/cpp_0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true
+    },
+    {
+      "language": "swift",
+      "registry": "GitHub tags (SwiftPM)",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://raw.githubusercontent.com/link-foundation/links-notation/0.35.0/Package.swift",
+          "status": 200
+        },
+        {
+          "url": "https://api.github.com/repos/link-foundation/links-notation/releases/tags/0.35.0",
+          "status": 200
+        }
+      ],
+      "published": true,
+      "release": true
+    },
+    {
+      "language": "kotlin",
+      "registry": "Maven Central",
+      "version": "0.35.0",
+      "requests": [
+        {
+          "url": "https://repo1.maven.org/maven2/io/github/link-foundation/kotlin/links-notation/0.35.0/links-notation-0.35.0.pom",
+          "status": 404
+        }
+      ],
+      "published": false,
+      "release": false,
+      "maven": {
+        "present": false,
+        "coordinates": 0,
+        "files": 0,
+        "signatures": 0
+      }
+    }
+  ]
+}

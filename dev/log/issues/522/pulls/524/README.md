@@ -2,8 +2,9 @@
 
 [Issue 522](https://github.com/link-foundation/links-notation/issues/522)
 and [pull request 524](https://github.com/link-foundation/links-notation/pull/524)
-cover the repository at 4f0c4bf on 2026-12-26. The issue discussion records
-an outstanding main run after #486. The sub-issue list was empty. No inline
+cover the repository at 4f0c4bf on 2026-12-26. The [issue snapshot](issue.json)
+includes the comment about the main run after #486 and the empty list of
+sub-issues. No inline
 review, review summary or conversation comment added scope at intake.
 
 ## Requirements and decisions
