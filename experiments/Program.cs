@@ -1,5 +1,5 @@
 using System;
-using Platform.Protocols.Lino;
+using Link.Foundation.Links.Notation;
 
 var version1 = @"empInfo
   employees:
@@ -15,10 +15,7 @@ var version1 = @"empInfo
 var parser = new Parser();
 var result1 = parser.Parse(version1);
 
-Console.WriteLine("=== BEFORE TRANSFORM ===");
+Console.WriteLine("=== INPUT ===");
+Console.WriteLine(version1);
+Console.WriteLine("\n=== PARSED AND FORMATTED ===");
 Console.WriteLine(result1.Format());
-
-var transformed = result1.TransformIndentedIdSyntax();
-
-Console.WriteLine("\n=== AFTER TRANSFORM ===");
-Console.WriteLine(transformed.Format());
