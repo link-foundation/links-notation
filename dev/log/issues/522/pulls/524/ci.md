@@ -8,6 +8,11 @@
   failure. Run `node --test experiments/issue-339/release-audit.test.mjs`.
   Each attempt now has its own deadline. Persistent timeouts still fail
   after the bounded retry budget. This also covers HTTP 429 backoff.
+- [The initial audit on #524][swift503] failed at line 201 of its job log.
+  The Swift manifest host returned HTTP 503. The release audit tests
+  reproduce a transient 503 and a persistent outage. Retry HTTP 502, 503
+  and 504 up to three total attempts and respect bounded Retry-After.
+  A persistent outage still fails on a PR. HTTP 403 fails immediately.
 - [Freshness on #513][fresh] failed at line 269 of the run log. Vite
   ^8.4.5 lagged 8.4.6. Refresh ranges and locks together and run
   `python3 scripts/ci/check-dependencies.py`. The registry check returned
@@ -23,6 +28,12 @@
 - [Main after #486][main] targets 4f0c4bf. Its CI run was pending during
   the investigation. [The initial PR run][original] targets 6e90d11 and
   predates all changes. Neither provides validation of the new commits.
+  The first attempt of the [Swift gate][swiftgate] reported an abandoned
+  job at lines 35 and 37. The runner annotation for job 160764510260
+  confirms that no hosted runner acquired it. The automatic retry started.
+  The separate [recovery job][recovery] at 6e8c643 reported at line 173
+  that #516 exhausted three attempts. Its input at line 170 was 51964555719.
+  The #517 dependency pins merged into main matched the local updates.
   Consult the PR checks for the current head and remaining platform jobs.
 
 ## Local checks
@@ -71,6 +82,9 @@ packages, and OSV queries for Maven, Cargo, NuGet and Go. These local
 reports returned no known advisories in their queried sets. They do not
 establish the status of hosted scans, container scans or release delivery.
 
+[swift503]: https://github.com/link-foundation/links-notation/actions/runs/51993014366/job/160848366099
+[swiftgate]: https://github.com/link-foundation/links-notation/actions/runs/51993014366/job/160848364587
+[recovery]: https://github.com/link-foundation/links-notation/actions/runs/52019495940
 [audit]: https://github.com/link-foundation/links-notation/actions/runs/50921200224/job/157280261159
 [fresh]: https://github.com/link-foundation/links-notation/actions/runs/51964162517/job/160663971902
 [floor]: https://github.com/link-foundation/links-notation/actions/runs/51964358532/job/160671869872

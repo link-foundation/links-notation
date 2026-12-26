@@ -62,7 +62,13 @@ function mockFetch(change = () => null) {
   };
 }
 const run = (fetcher, expectPublished = true) =>
-  audit({ versions, fetcher, expectPublished, log: () => {} });
+  audit({
+    versions,
+    fetcher,
+    expectPublished,
+    log: () => {},
+    pause: async () => {},
+  });
 test("a transient NuGet connection reset is retried before verification", async () => {
   let attempts = 0;
   const fetcher = mockFetch();
@@ -450,5 +456,58 @@ test("rate limits followed by socket timeouts still exhaust the retry budget", a
     }),
   });
   assert.equal(attempts, 4);
+  assert.equal(result.failures, 1);
+});
+
+test("Swift manifest verification recovers from an HTTP 503", async () => {
+  let attempts = 0;
+  const waits = [];
+  const result = await audit({
+    versions,
+    log: () => {},
+    pause: async (milliseconds) => waits.push(milliseconds),
+    fetcher: mockFetch((url) => {
+      if (url.endsWith("/Package.swift") && ++attempts === 1)
+        return new Response("", {
+          status: 503,
+          headers: { "retry-after": "2" },
+        });
+    }),
+  });
+  assert.equal(result.failures, 0);
+  assert.equal(attempts, 2);
+  assert.deepEqual(waits, [2000]);
+});
+
+test("a persistent manifest outage fails after three attempts even on a PR", async () => {
+  const waits = [];
+  let attempts = 0;
+  const result = await audit({
+    versions,
+    expectPublished: false,
+    log: () => {},
+    pause: async (milliseconds) => waits.push(milliseconds),
+    fetcher: mockFetch((url) => {
+      if (!url.endsWith("/Package.swift")) return;
+      attempts++;
+      return new Response("", { status: 503 });
+    }),
+  });
+  assert.equal(result.failures, 1);
+  assert.equal(attempts, 3);
+  assert.deepEqual(waits, [1000, 2000]);
+});
+
+test("registry permission errors fail immediately", async () => {
+  let attempts = 0;
+  const result = await run(
+    mockFetch((url) => {
+      if (!url.endsWith("/Package.swift")) return;
+      attempts++;
+      return new Response("", { status: 403 });
+    }),
+    false,
+  );
+  assert.equal(attempts, 1);
   assert.equal(result.failures, 1);
 });

@@ -144,9 +144,9 @@ export async function audit({
   pause = (milliseconds) =>
     new Promise((resolve) => setTimeout(resolve, milliseconds)),
 }) {
-  // Registry connection resets and rate limits (HTTP 429, which Maven
-  // Central returns under load: issue #437) are transient. Other HTTP failures
-  // and invalid metadata still fail immediately; an exhausted retry also fails.
+  // Maven Central throttles under load (#437). The Swift manifest host
+  // can also return a temporary 503 (#522). Retry only transient GET errors
+  // and pass the final response through for normal verification.
   const transport = fetcher;
   fetcher = async (url, options) => {
     for (let attempt = 1; ; attempt++) {
@@ -157,15 +157,22 @@ export async function audit({
           ...options,
           signal: AbortSignal.timeout(30000),
         });
-        if (attempt < 5 && response?.status === 429) {
+        const throttled = response?.status === 429;
+        const maxAttempts = throttled ? 5 : 3;
+        if (
+          attempt < maxAttempts &&
+          (throttled || [502, 503, 504].includes(response?.status))
+        ) {
           await response.body?.cancel();
           const after = Number(response.headers?.get?.("retry-after"));
           const wait =
             Number.isFinite(after) && after > 0
               ? Math.min(after, 60) * 1000
-              : attempt * 5000;
+              : attempt * (throttled ? 5000 : 1000);
           if (verbose)
-            log(`GET ${url}: HTTP ${response.status}; retry ${attempt}/4`);
+            log(
+              `GET ${url}: HTTP ${response.status}; retry ${attempt}/${maxAttempts - 1}`,
+            );
           await pause(wait);
           continue;
         }
