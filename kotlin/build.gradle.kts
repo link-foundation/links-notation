@@ -232,9 +232,8 @@ kotlin {
     }
     @OptIn(org.jetbrains.kotlin.gradle.ExperimentalWasmDsl::class)
     wasmJs {
-        nodejs {
-            testTask { useMocha { timeout = "10s" } }
-        }
+        // KotlinWasmNode runs these tests. Mocha options only apply to JS.
+        nodejs()
     }
     iosArm64()
     iosSimulatorArm64()
