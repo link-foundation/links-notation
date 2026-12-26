@@ -12,7 +12,7 @@ Add the dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.link-foundation</groupId>
     <artifactId>links-notation</artifactId>
-    <version>0.35.0</version>
+    <version>0.35.1</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ Add the dependency to your `pom.xml`:
 Add the dependency to your `build.gradle`:
 
 ```groovy
-implementation 'io.github.link-foundation:links-notation:0.35.0'
+implementation 'io.github.link-foundation:links-notation:0.35.1'
 ```
 
 ### Local Development Setup
@@ -461,7 +461,7 @@ Check formatting:
 ## Requirements
 
 - Java 21 or higher
-- Maven 3.6.3 or newer, the oldest the build plugins accept (`pom.xml` enforces it and CI
+- Maven 3.9.0 or newer, the oldest the build plugins accept (`pom.xml` enforces it and CI
   builds with it). `./mvnw` downloads the
   Maven this repository builds with (3.10.0, pinned in `.mvn/wrapper/maven-wrapper.properties`)
 
