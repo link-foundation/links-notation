@@ -36,6 +36,35 @@ number of references to other links.
 
 ## Quick Start
 
+### Reuse a relation across records
+
+In the [reference graph](docs/reference-graphs.md), an ID has one meaning
+throughout a document. This parses, but defines `implementations` twice.
+
+```lino
+inventory:
+  first:
+    implementations: js
+  second:
+    implementations: rust
+```
+
+For a shared relation, drop the colon at both uses. Each anonymous link
+now starts with a reference to the same `implementations` ID.
+
+```lino
+inventory:
+  first:
+    implementations js
+  second:
+    implementations rust
+```
+
+For a named link, define it once and use its ID elsewhere. The optional
+[document checker](docs/checking-documents.md) points to both sites
+(line 5 and line 3, column 5) and leaves the decision to you. Try
+`npx lino-check examples/inventory.lino` after installing the npm package.
+
 ### C&#35;
 
 ```csharp
@@ -361,16 +390,16 @@ All ten language implementations (C#, JavaScript, Rust, Python, Go, Java, PHP, C
 <!-- test-counts:start -->
 | Language | Tests | Test categories |
 | --- | --- | --- |
-| Python | 304 | 31 |
-| JavaScript | 382 | 38 |
-| Rust | 452 | 36 |
-| C# | 349 | 33 |
-| Go | 185 | 23 |
-| Java | 236 | 22 |
-| PHP | 289 | 29 |
-| C++ | 402 | 35 |
-| Swift | 371 | 38 |
-| Kotlin | 380 | 36 |
+| Python | 305 | 32 |
+| JavaScript | 386 | 39 |
+| Rust | 453 | 36 |
+| C# | 350 | 33 |
+| Go | 186 | 24 |
+| Java | 237 | 22 |
+| PHP | 290 | 29 |
+| C++ | 403 | 35 |
+| Swift | 372 | 38 |
+| Kotlin | 381 | 36 |
 <!-- test-counts:end -->
 
 The table is written by `scripts/create-test-case-comparison.mjs`, which reads the test files

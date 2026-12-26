@@ -146,3 +146,26 @@ TEST(SharedTextParityTests, AnonymousThresholdRoundTrip) {
     for (const auto& config : {refs, length}) EXPECT_EQ(parse(format_links(links, config)), links) << input;
   }
 }
+
+TEST(SharedTextParityTests, SharedDiagnostics) {
+  auto at = [](DocumentPosition p) { return std::to_string(p.line) + ":" + std::to_string(p.column); };
+  for (const auto& row : lines(read_repository_file("parity/diagnostics.tsv"))) {
+    if (row.empty()) continue;
+    auto fields = split(row, '\t');
+    ASSERT_EQ(fields.size(), 3u);
+    std::string source;
+    for (std::size_t i = 0; i < fields[1].size(); ++i) {
+      if (fields[1][i] == '\\')
+        source += fields[1].at(++i) == 'n' ? '\n' : '\r';
+      else
+        source += fields[1][i];
+    }
+    std::string actual;
+    for (const auto& d : check_document(source)) {
+      if (!actual.empty()) actual += ',';
+      actual += d.rule + "@" + at(d.start);
+      if (d.first) actual += "/" + at(*d.first);
+    }
+    EXPECT_EQ(actual.empty() ? "-" : actual, fields[2]) << fields[0];
+  }
+}

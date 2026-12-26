@@ -2833,12 +2833,110 @@
           "documentation": "parity/README.md"
         }
       }
+    },
+    {
+      "id": "document-checker",
+      "description": "Opt-in document rules with source locations, shared diagnostic vectors and anonymous relation reuse.",
+      "contract": "shared-text",
+      "implementations": {
+        "js": {
+          "status": "implemented",
+          "implementation": [
+            "js/src/CheckDocument.js"
+          ],
+          "evidence": [
+            "js/tests/CheckDocument.test.js"
+          ]
+        },
+        "rust": {
+          "status": "implemented",
+          "implementation": [
+            "rust/links-notation/src/diagnostics.rs"
+          ],
+          "evidence": [
+            "rust/links-notation/tests/shared_text_parity_tests.rs"
+          ]
+        },
+        "python": {
+          "status": "implemented",
+          "implementation": [
+            "python/links_notation/check.py"
+          ],
+          "evidence": [
+            "python/tests/test_check_document.py"
+          ]
+        },
+        "java": {
+          "status": "implemented",
+          "implementation": [
+            "java/src/main/java/io/github/linkfoundation/linksnotation/DocumentChecker.java"
+          ],
+          "evidence": [
+            "java/src/test/java/io/github/linkfoundation/linksnotation/SharedTextParityTest.java"
+          ]
+        },
+        "go": {
+          "status": "implemented",
+          "implementation": [
+            "go/check.go"
+          ],
+          "evidence": [
+            "go/check_test.go"
+          ]
+        },
+        "csharp": {
+          "status": "implemented",
+          "implementation": [
+            "csharp/Link.Foundation.Links.Notation/DocumentChecker.cs"
+          ],
+          "evidence": [
+            "csharp/Link.Foundation.Links.Notation.Tests/SharedTextParityTests.cs"
+          ]
+        },
+        "php": {
+          "status": "implemented",
+          "implementation": [
+            "php/src/DocumentChecker.php"
+          ],
+          "evidence": [
+            "php/tests/SharedTextParityTest.php"
+          ]
+        },
+        "cpp": {
+          "status": "implemented",
+          "implementation": [
+            "cpp/src/check_document.cpp"
+          ],
+          "evidence": [
+            "cpp/tests/shared_text_parity_tests.cpp"
+          ]
+        },
+        "swift": {
+          "status": "implemented",
+          "implementation": [
+            "swift/Sources/LinksNotation/CheckDocument.swift"
+          ],
+          "evidence": [
+            "swift/Tests/LinksNotationTests/SharedTextParityTests.swift"
+          ]
+        },
+        "kotlin": {
+          "status": "implemented",
+          "implementation": [
+            "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/CheckDocument.kt"
+          ],
+          "evidence": [
+            "kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/SharedTextParityTest.kt"
+          ]
+        }
+      }
     }
   ],
   "sources": {
     "js": {
       "files": [
         "js/src/Binary.js",
+        "js/src/CheckDocument.js",
         "js/src/Cst.js",
         "js/src/Emitter.js",
         "js/src/FormatConfig.js",
@@ -2859,7 +2957,7 @@
         "js/src/references.js",
         "js/src/resolveReferences.js"
       ],
-      "sha256": "67a2e63fc939dc582ca5a4cfaea7eaa6ee70b2b77f3f547f5ad8a8081f331a2b"
+      "sha256": "9a10ad78ce71fbff8e59a225121e58969ae975e4d1849dda082c350931b1d4e1"
     },
     "rust": {
       "files": [
@@ -2872,6 +2970,7 @@
         "rust/links-notation/src/binary/packet.rs",
         "rust/links-notation/src/comments.rs",
         "rust/links-notation/src/cst.rs",
+        "rust/links-notation/src/diagnostics.rs",
         "rust/links-notation/src/format_config.rs",
         "rust/links-notation/src/lib.rs",
         "rust/links-notation/src/nested_format.rs",
@@ -2883,12 +2982,13 @@
         "rust/links-notation/src/stream_parser.rs",
         "rust/links-notation/src/syntax.rs"
       ],
-      "sha256": "1fe8819876a10324620b6128dba4e86d0e18399ac3f77a75ee53f6ff11ac1949"
+      "sha256": "effe4d71f58c08b48635a00a1840455ae4c7d79da1e8f3e6f382e3902cac9edd"
     },
     "python": {
       "files": [
         "python/links_notation/__init__.py",
         "python/links_notation/binary.py",
+        "python/links_notation/check.py",
         "python/links_notation/comments.py",
         "python/links_notation/cst.py",
         "python/links_notation/format_config.py",
@@ -2900,7 +3000,7 @@
         "python/links_notation/reference_literal.py",
         "python/links_notation/stream_parser.py"
       ],
-      "sha256": "b362c7bff3b77452bad42dae5e3a376f663a387b4d253dc6a8da614be00f8442"
+      "sha256": "041f2d8b11d53706a836dfbd026b08f8882bc889d0da7cdf7bb0ca38111e1071"
     },
     "java": {
       "files": [
@@ -2909,6 +3009,7 @@
         "java/src/main/java/io/github/linkfoundation/linksnotation/CstBuilder.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/CstKind.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/CstNode.java",
+        "java/src/main/java/io/github/linkfoundation/linksnotation/DocumentChecker.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/FormatOptions.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/Link.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/LinksGroup.java",
@@ -2921,11 +3022,12 @@
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParseRuntimeException.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParser.java"
       ],
-      "sha256": "ef684e81ee22fba018ab6b82f422b095c5403039f300e7219ce01aa94305f949"
+      "sha256": "ca344e68754e1a9b47f6efad581aaf9619926d448b3fc0f486238098de5a054d"
     },
     "go": {
       "files": [
         "go/binary.go",
+        "go/check.go",
         "go/comments.go",
         "go/cst.go",
         "go/format_config.go",
@@ -2935,7 +3037,7 @@
         "go/reference_literal.go",
         "go/stream_parser.go"
       ],
-      "sha256": "03b33511b395318de40decc9f7b15172a43b184d4810a3d1fc8bcdb07953206e"
+      "sha256": "b09817541dcde0ea5cb348ab04fb513882d76eeab5b0b888b665f08ead4fff9d"
     },
     "csharp": {
       "files": [
@@ -2951,6 +3053,7 @@
         "csharp/Link.Foundation.Links.Notation/CstBuilder.cs",
         "csharp/Link.Foundation.Links.Notation/CstKind.cs",
         "csharp/Link.Foundation.Links.Notation/CstNode.cs",
+        "csharp/Link.Foundation.Links.Notation/DocumentChecker.cs",
         "csharp/Link.Foundation.Links.Notation/FormatConfig.cs",
         "csharp/Link.Foundation.Links.Notation/FormatOptions.cs",
         "csharp/Link.Foundation.Links.Notation/FurthestFailureTracer.cs",
@@ -2970,7 +3073,7 @@
         "csharp/Link.Foundation.Links.Notation/_.cs",
         "csharp/Link.Foundation.Links.Notation/id.cs"
       ],
-      "sha256": "a003aa2e7ff337389f1cbd17e308f3cea428fd62af6d07fd4b5ca4d1e4ef54bf"
+      "sha256": "564b95d20dcd03bafc64f3a7b342af8bd5e1b211cc2ac8675bb032aae08cb569"
     },
     "php": {
       "files": [
@@ -2989,6 +3092,7 @@
         "php/src/CstBuilder.php",
         "php/src/CstKind.php",
         "php/src/CstNode.php",
+        "php/src/DocumentChecker.php",
         "php/src/FormatConfig.php",
         "php/src/Formatter.php",
         "php/src/Link.php",
@@ -2998,12 +3102,13 @@
         "php/src/StreamParseException.php",
         "php/src/StreamParser.php"
       ],
-      "sha256": "82c8e0d10d5ac2d35a50b7fbc627bceb635e3b8fd6bdab6029a28ae49748c34f"
+      "sha256": "9b2e0e0df502e18c9625829c1e1366ff3726acc7c23b43658b3811af4d329261"
     },
     "cpp": {
       "files": [
         "cpp/include/links_notation.hpp",
         "cpp/include/links_notation/binary.hpp",
+        "cpp/include/links_notation/check_document.hpp",
         "cpp/include/links_notation/comments.hpp",
         "cpp/include/links_notation/cst.hpp",
         "cpp/include/links_notation/format_config.hpp",
@@ -3016,6 +3121,7 @@
         "cpp/include/links_notation/stream_parser.hpp",
         "cpp/include/links_notation/version.hpp.in",
         "cpp/src/binary.cpp",
+        "cpp/src/check_document.cpp",
         "cpp/src/comments.cpp",
         "cpp/src/cst.cpp",
         "cpp/src/indented_document.cpp",
@@ -3032,12 +3138,13 @@
         "cpp/src/unicode.cpp",
         "cpp/src/unicode.hpp"
       ],
-      "sha256": "0509a67df76817aa54a6c4f8a69e98fca052cda8cd9f50bfd27df4a6d55107d7"
+      "sha256": "17f39f3e8264f026d061845be095ea8b822d1a3bbc048324cd281bef0ae3d55a"
     },
     "swift": {
       "files": [
         "swift/Sources/BinaryLinoExample/main.swift",
         "swift/Sources/LinksNotation/Binary.swift",
+        "swift/Sources/LinksNotation/CheckDocument.swift",
         "swift/Sources/LinksNotation/Cst.swift",
         "swift/Sources/LinksNotation/FormatOptions.swift",
         "swift/Sources/LinksNotation/Formatter.swift",
@@ -3051,11 +3158,12 @@
         "swift/Sources/LinksNotation/Quotes.swift",
         "swift/Sources/LinksNotation/StreamParser.swift"
       ],
-      "sha256": "b7c063daeeb776d02b40cd844280a9d401b38064b18eb9316b90e3b77b70ad02"
+      "sha256": "cf4b461fdc07f9116aba0f1946375b6e35b5d1e364f1921d54eb8fb755742f2e"
     },
     "kotlin": {
       "files": [
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/Binary.kt",
+        "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/CheckDocument.kt",
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/Comments.kt",
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/Cst.kt",
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/FormatOptions.kt",
@@ -3074,7 +3182,7 @@
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/References.kt",
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/StreamParser.kt"
       ],
-      "sha256": "1900cbf9574a5256f3537a4e71460d2b748230f0ee5fb43ceb09cf3d2ef93380"
+      "sha256": "4b8d9a5ba4a4c30d558b9584d8da61608293737aa3ac6854f075f631f8d56a87"
     }
   }
 }

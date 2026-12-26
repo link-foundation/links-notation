@@ -1,5 +1,9 @@
 # Resolve a forest into a graph
 
+Run the optional [document checker](checking-documents.md) on the source
+to locate repeated definitions before resolving. Parsing alone allows
+them, and other interpreters can choose their own policy.
+
 The parser returns a forest whose IDs and references are decoded strings.
 For example, the values in `(type: type type)` are two leaves with the text
 `type`. A separate resolver interns these strings and adds ordered graph

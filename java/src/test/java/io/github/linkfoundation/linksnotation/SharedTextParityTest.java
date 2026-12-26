@@ -87,4 +87,22 @@ class SharedTextParityTest {
     }
     assertTrue(count > 0);
   }
+
+  private String at(DocumentChecker.Position p) {
+    return p.line() + ":" + p.column();
+  }
+
+  @Test
+  void sharedDiagnostics() throws Exception {
+    for (String line : Files.readAllLines(Path.of("../parity/diagnostics.tsv"))) {
+      var fields = line.split("\t");
+      var reports = DocumentChecker.check(fields[1].replace("\\n", "\n").replace("\\r", "\r"));
+      var actual =
+          reports.stream()
+              .map(d ->
+                  d.rule() + "@" + at(d.start()) + (d.first() == null ? "" : "/" + at(d.first())))
+              .collect(Collectors.joining(","));
+      assertEquals(fields[2], actual.isEmpty() ? "-" : actual, fields[0]);
+    }
+  }
 }

@@ -93,3 +93,20 @@ final class SharedTextParityTests: XCTestCase {
         }
     }
 }
+
+extension SharedTextParityTests {
+    func testSharedDiagnostics() throws {
+        func at(_ p: DocumentPosition) -> String { "\(p.line):\(p.column)" }
+        let data = try String(
+            contentsOf: repositoryRoot.appendingPathComponent("parity/diagnostics.tsv"), encoding: .utf8)
+        for row in data.split(separator: "\n") {
+            let fields = row.components(separatedBy: "\t")
+            let source = fields[1].replacingOccurrences(of: "\\n", with: "\n").replacingOccurrences(
+                of: "\\r", with: "\r")
+            let reports = try checkDocument(source)
+            let actual = reports.map { d in d.rule + "@" + at(d.start) + (d.first.map { "/" + at($0) } ?? "") }.joined(
+                separator: ",")
+            XCTAssertEqual(actual.isEmpty ? "-" : actual, fields[2], fields[0])
+        }
+    }
+}

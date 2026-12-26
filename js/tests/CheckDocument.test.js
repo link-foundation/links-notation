@@ -1,0 +1,111 @@
+import { expect, test } from 'bun:test';
+import * as lino from '../src/index.js';
+
+const inventory = `inventory:
+  first:
+    implementations: js
+  second:
+    implementations: rust`;
+
+test('reports both global definition sites without changing parsing or resolution', () => {
+  const links = new lino.Parser().parse(inventory);
+  expect(() => lino.resolveReferences(links)).toThrow(
+    'Multiple definitions of "implementations"'
+  );
+  const reports = lino.checkDocument(inventory);
+  expect(reports).toHaveLength(1);
+  expect(reports[0]).toMatchObject({
+    rule: 'duplicate-definition',
+    severity: 'warning',
+    id: 'implementations',
+    start: { line: 5, column: 5 },
+    first: { line: 3, column: 5 },
+  });
+  expect(reports[0].message).toContain('drop the colon');
+  const fixed = inventory.replaceAll('implementations:', 'implementations');
+  expect(lino.checkDocument(fixed)).toEqual([]);
+  const graph = lino.resolveReferences(new lino.Parser().parse(fixed));
+  for (const name of ['first', 'second']) {
+    const [link] = graph.nodes[graph.byId.get(name)].values;
+    expect(graph.nodes[link].values[0]).toBe(graph.byId.get('implementations'));
+  }
+});
+
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process';
+const fixture = fileURLToPath(
+  import.meta.resolve('../../parity/diagnostics.tsv')
+);
+const at = (p) => p.line + ':' + p.column;
+test('shared document diagnostics and resolver agree', () => {
+  for (const row of readFileSync(fixture, 'utf8').trimEnd().split('\n')) {
+    const [name, raw, expected] = row.split('\t');
+    const source = raw.replaceAll('\\n', '\n').replaceAll('\\r', '\r');
+    const reports = lino.checkDocument(source);
+    expect(
+      reports
+        .map(
+          (d) => d.rule + '@' + at(d.start) + (d.first ? '/' + at(d.first) : '')
+        )
+        .join(',') || '-',
+      name
+    ).toBe(expected);
+    const resolve = () =>
+      lino.resolveReferences(new lino.Parser().parse(source));
+    if (expected.includes('duplicate-definition'))
+      expect(resolve).toThrow('Multiple definitions');
+    else expect(resolve).not.toThrow();
+    for (const d of reports) {
+      expect(d.severity).toBe('warning');
+      const rules = { [d.rule]: 'ignored' };
+      expect(
+        lino
+          .checkDocument(source, { rules })
+          .some((other) => other.rule === d.rule)
+      ).toBe(false);
+    }
+  }
+});
+test('distinguishes leaf groups from indented definitions and retains token spans', () => {
+  expect(lino.checkDocument('(x:)\n  a\nx: b')).toEqual([]);
+  const [d] = lino.checkDocument("root:\n  ('x':)\n    a\nx: b", {
+    rules: { 'duplicate-definition': 'info' },
+  });
+  expect(d).toMatchObject({
+    severity: 'info',
+    id: 'x',
+    first: { offset: 9, length: 3 },
+    length: 1,
+  });
+  expect(() => lino.checkDocument('(')).toThrow();
+  expect(() => lino.checkDocument('', { rules: { typo: 'error' } })).toThrow();
+});
+
+const cli = fileURLToPath(import.meta.resolve('../bin/lino-check.js'));
+const run = (args, input = inventory) =>
+  spawnSync('node', [cli, ...args], { input, encoding: 'utf8' });
+test('lino-check supports stdin, JSON, files, repository rules and CI failure modes', () => {
+  const text = run([]);
+  expect(text.status).toBe(0);
+  expect(text.stdout).toContain(
+    '-:5:5 warning duplicate-definition "implementations" (first at 3:5)'
+  );
+  const config = fileURLToPath(import.meta.resolve('./fixtures/check.json'));
+  const strict = run(['--json', '--config', config, '-']);
+  expect(strict.status).toBe(1);
+  expect(JSON.parse(strict.stdout)[0].diagnostics[0].severity).toBe('error');
+  expect(
+    run(['--config', config, '--rule', 'duplicate-definition=ignored']).stdout
+  ).toBe('');
+  expect(run(['--rule', 'duplicate-definition=maybe']).status).toBe(2);
+  expect(run(['missing.lino']).status).toBe(2);
+  const example = fileURLToPath(
+    import.meta.resolve('../../examples/inventory.lino')
+  );
+  const result = run(['--json', example, example, '-'], '(');
+  expect(result.status).toBe(1);
+  expect(
+    JSON.parse(result.stdout).map((r) => r.diagnostics.map((d) => d.rule))
+  ).toEqual([[], [], ['syntax']]);
+});

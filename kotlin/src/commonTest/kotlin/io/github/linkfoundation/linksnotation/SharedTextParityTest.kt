@@ -40,7 +40,7 @@ class SharedTextParityTest {
 
     @Test
     fun sharedTextParity() {
-        assertEquals(48, PARITY_CASES.size)
+        assertEquals(49, PARITY_CASES.size)
         for (case in PARITY_CASES) {
             assertCase(case)
         }
@@ -98,6 +98,17 @@ class SharedTextParityTest {
             )) {
                 assertEquals(links, Parser().parse(formatLinks(links, options)), input)
             }
+        }
+    }
+
+    @Test
+    fun sharedDiagnostics() {
+        fun at(p: DocumentPosition) = p.line.toString() + ":" + p.column
+        for (row in DIAGNOSTIC_LINES.filter { it.isNotEmpty() }) {
+            val (name, raw, expected) = row.split('\t')
+            val reports = checkDocument(raw.replace("\\n", "\n").replace("\\r", "\r"))
+            val actual = reports.joinToString(",") { d -> d.rule + "@" + at(d.start) + (d.first?.let { "/" + at(it) } ?: "") }
+            assertEquals(expected, actual.ifEmpty { "-" }, name)
         }
     }
 }

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace LinkFoundation\LinksNotation\Tests;
 
+use LinkFoundation\LinksNotation\DocumentChecker;
 use LinkFoundation\LinksNotation\FormatConfig;
 use LinkFoundation\LinksNotation\Formatter;
 use LinkFoundation\LinksNotation\Link;
@@ -103,6 +104,21 @@ class SharedTextParityTest extends TestCase
                     $this->tree((new Parser())->parse(Formatter::formatLinks($links, $config)))
                 );
             }
+        }
+    }
+
+    public function testSharedDiagnostics(): void
+    {
+        $rows = file(dirname(__DIR__, 2) . '/parity/diagnostics.tsv', FILE_IGNORE_NEW_LINES);
+        foreach ($rows as $row) {
+            [$case, $raw, $expected] = explode("\t", $row);
+            $reports = DocumentChecker::check(strtr($raw, ['\n' => "\n", '\r' => "\r"]));
+            $actual = [];
+            foreach ($reports as $d) {
+                $first = $d['first'] ? '/' . implode(':', $d['first']) : '';
+                $actual[] = $d['rule'] . '@' . implode(':', $d['start']) . $first;
+            }
+            self::assertSame($expected, implode(',', $actual) ?: '-', $case);
         }
     }
 }

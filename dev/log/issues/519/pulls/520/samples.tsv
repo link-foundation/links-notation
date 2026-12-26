@@ -1,0 +1,127 @@
+link-foundation/link-cli	examples/migrations/bootstrap.lino	aba4c297adce0ac8590bb35ce561ab6b7b7cc95e	3	prefer-indentation@1	prefer-indentation@2	prefer-indentation@3
+link-foundation/start	examples/shadow.lino	7636c95d09aadedef08279397fe3dbbe9f24506e	0
+link-foundation/start	js/src/lib/substitutions.lino	82ef49b0db4888d93cc45732da9ca910bfdbb4fd	47	duplicate-definition@16/11	duplicate-definition@21/11	duplicate-definition@26/11	duplicate-definition@31/11	duplicate-definition@36/11
+link-foundation/start	js/test/fixtures/executions-lino-objects-codec-0.4.0.lino	25a70bfb985639e40b56bd916ea2087d06b562af	16	prefer-indentation@1	base64-encoding@1	base64-encoding@1	base64-encoding@1	base64-encoding@1
+link-foundation/start	js/test/fixtures/executions-lino-objects-codec-0.9.3.lino	d6a516508444614e4d55d7caf9d8df0d5c9b6b66	0
+link-foundation/relative-meta-logic	examples/automatic-sequences.lino	524c3a79c1ca3be80df364b5770d4e9e4992c262	1	syntax@3
+link-foundation/relative-meta-logic	examples/bayesian-inference.lino	70a52cce2e447218f3e9f738d714ed91e2633602	3	prefer-indentation@23	prefer-indentation@26	prefer-indentation@29
+link-foundation/relative-meta-logic	examples/bayesian-network.lino	8f06a14635cbee76c53cfcb722f7890b43f6f24f	13	prefer-indentation@19	prefer-indentation@20	prefer-indentation@21	prefer-indentation@22	prefer-indentation@25
+link-foundation/relative-meta-logic	examples/belnap-four-valued.lino	e5408ffb624f12b63205a6acf004ca9ef19b84a2	17	prefer-indentation@22	prefer-indentation@23	prefer-indentation@26	prefer-indentation@27	prefer-indentation@28
+link-foundation/relative-meta-logic	examples/classical-logic.lino	0b1f13a2e3159e607d07c3cd97f3e97ddbedbb26	14	prefer-indentation@20	prefer-indentation@21	prefer-indentation@22	prefer-indentation@25	prefer-indentation@26
+link-foundation/relative-meta-logic	examples/demo.lino	996a1da74050f24106207f2206d6d8ac9f8c1742	6	prefer-indentation@2	prefer-indentation@5	prefer-indentation@6	prefer-indentation@7	prefer-indentation@14
+link-foundation/relative-meta-logic	examples/dependent-types.lino	32414f91f924ea9f98b6afef52ea88dfb02d0d17	19	prefer-indentation@12	prefer-indentation@16	prefer-indentation@17	prefer-indentation@21	prefer-indentation@22
+link-foundation/relative-meta-logic	examples/expected.lino	edb8b5fcb25e3396622773f5adedf8b30d56d478	26	prefer-indentation@18	prefer-indentation@20	prefer-indentation@22	prefer-indentation@24	prefer-indentation@26
+link-foundation/links-client	js/src/types.lino	f4c358e4ac8cabf0cae3802930fbf827ec5d979c	0
+link-foundation/browser-commander	js/tests/fixtures/traces/conformance/expected/trace.lino	cfe9abdb1ee2186df76f3b72648c24dcc9ff23b5	354	prefer-indentation@1	prefer-indentation@1	prefer-indentation@2	prefer-indentation@2	duplicate-definition@2/1
+link-foundation/transformer	examples/list-reverse.lino	013bdd1f9e4b5818518a752eaeae5b745fc829db	9	prefer-indentation@1	duplicate-definition@6/2	duplicate-definition@7/3	duplicate-definition@8/4	duplicate-definition@9/5
+link-foundation/transformer	examples/peano-add.lino	269888b6a95bd0db888714c096b7bdcabec50bc9	5	prefer-indentation@1	duplicate-definition@6/2	duplicate-definition@7/3	duplicate-definition@8/4	duplicate-definition@9/5
+link-foundation/transformer	examples/peano-mul.lino	6539907819754649aec0e71343c37fa90a5652de	13	prefer-indentation@1	duplicate-definition@6/2	duplicate-definition@7/3	duplicate-definition@8/4	duplicate-definition@9/5
+link-foundation/transformer	examples/swap.lino	e9d86f7239cb893e56b16e493c0eeb785ca10891	1	prefer-indentation@1
+link-foundation/transformer	examples/turing-bb2.lino	a87a3d6f534c5bec991a34ac8df294cc47161939	29	prefer-indentation@1	duplicate-definition@6/2	duplicate-definition@7/3	duplicate-definition@8/4	duplicate-definition@9/5
+link-foundation/transformer	examples/turing-runaway.lino	874be215516afb82848b986813e210922dba9c38	5	prefer-indentation@1	duplicate-definition@6/2	duplicate-definition@7/3	duplicate-definition@8/4	duplicate-definition@9/5
+link-foundation/box	data/aggregated.lino	b535a9a926ea7b373614b59a28523d606dbdffa6	4	duplicate-definition@28/9	duplicate-definition@40/13	duplicate-definition@52/17	duplicate-definition@64/21
+link-foundation/lino-schema	examples/verdict.lino	fe51009b27fbdaf433556a16e553f8cb39fc0697	0
+link-foundation/meta-ontology	data/allowlist-english.lino	3df00f9590986df45c7351dee31909dbaec3863c	0
+link-foundation/meta-ontology	data/allowlist.lino	8a08b49318b6711cc5a7526f9969b4418d4b764e	0
+link-foundation/meta-ontology	data/catalog.lino	099dcc6370f177b93a5ac3e60fa680ff1f6f21e6	0
+link-foundation/meta-ontology	data/concepts/core.lino	da77c935fcd7e40e1b95ef0b8c3a070ebc55fa42	0
+link-foundation/meta-ontology	data/concepts/redaction.lino	ccc912695d2af5a469092b896be0ee45674aae12	0
+link-foundation/meta-ontology	data/primes/exponents/en.lino	065874d3923ed1239b0344d4eedf582aa03c2c64	0
+link-foundation/meta-ontology	data/primes/exponents/es.lino	905702e71c727f511299d6153c926239f5eaeba4	0
+link-foundation/meta-ontology	data/primes/exponents/provisional.lino	deb44dd3028ee4102f137f3a3e2ee14a9b1d6cc7	0
+link-foundation/meta-sovereign	examples/desktop-automation-config.lino	cd0214c80ffa84697f4ff88449fa271b892e8cf2	0
+link-foundation/lino-i18n	js/examples/browser-usage/en.lino	a72f95a7b8e0b987ad9e2efd775fd517c20b6da6	0
+link-foundation/lino-i18n	js/examples/browser-usage/ru.lino	652c8543fe83bfa2cfe3c515eb33435886b17a85	0
+link-foundation/lino-i18n	js/examples/react-usage/en.lino	55734b736b5868bd2586f4c2454db486c58b4747	0
+link-foundation/lino-i18n	js/examples/react-usage/fr.lino	3cbab0eff35ad5798b765b62fe75704db4ea5806	0
+link-foundation/lino-i18n	js/examples/rrweb-usage/fr.lino	74b00024c9a1c036b8d67e607d4768850f580b47	0
+link-foundation/lino-i18n	js/locales/en.lino	b4bc3eed90ed9ef21be668ad538dc454b4f95c11	0
+link-foundation/lino-i18n	js/locales/ru.lino	657b65021c8e7ec372dae6cc941eee9576d43bbb	0
+link-foundation/meta-language	experiments/binary-metadata-buffer/generation-gap.lino	771f64e6b84c2b87ef0420f20844153aed37f36a	912	prefer-indentation@1	numeric-id@1	prefer-indentation@1	percent-encoding@1	percent-encoding@1
+link-foundation/meta-language	experiments/binary-metadata-buffer/native-generation.lino	d3a0ef8ca0542f874f69685539fe900a3d67718c	3371	prefer-indentation@1	numeric-id@1	prefer-indentation@1	percent-encoding@1	percent-encoding@1
+link-foundation/meta-language	experiments/binary-metadata-buffer/native-policy.lino	007beb6835b221a081deadf51daf078ff85944cc	239	prefer-indentation@1	numeric-id@1	prefer-indentation@1	percent-encoding@1	percent-encoding@1
+link-foundation/meta-language	experiments/complete-binary-formatter-probe.lino	a83dd82d476ff930f294dc65b989b6e04b7dcf0d	1789	prefer-indentation@1	numeric-id@1	prefer-indentation@1	percent-encoding@1	percent-encoding@1
+link-foundation/meta-language	experiments/fresh-number-array-collectors/data/fixtures.lino	63f715d8625b19e3d5c4f0973072359def9692f1	1459	prefer-indentation@1	numeric-id@1	prefer-indentation@1	percent-encoding@1	percent-encoding@1
+link-foundation/meta-language	experiments/fresh-number-array-collectors/data/lowering.lino	3d789e62f5c7dbd0570c9705245c0bed85200f93	5	prefer-indentation@1	percent-encoding@1	percent-encoding@1	percent-encoding@1	percent-encoding@1
+link-foundation/meta-language	experiments/fresh-number-array-collectors/data/policy.lino	2057265433095fe1c8944e7c600386b651471e85	2664	prefer-indentation@1	numeric-id@1	prefer-indentation@1	percent-encoding@1	percent-encoding@1
+link-foundation/meta-language	experiments/generated-javascript-unit/data/policy.lino	8a1ef2517e0fefd6c06895a85ef812522c127f7c	3555	prefer-indentation@1	numeric-id@1	prefer-indentation@1	percent-encoding@1	percent-encoding@1
+link-foundation/sensitive-data-sanitizer	bin/cli-messages.lino	f48ff17601d92416eacdf9ec6063b88c163e88fb	0
+link-foundation/watermarks-remover	.watermarks-remover.lino	32e920c8338630b10ae38fa3bf57669171c93e66	0
+link-foundation/universal-translator	data/definitions/wikidata-english.lino	63e57c3ec3aa0bb9c5d31d26ad801fe2b933a655	0
+link-foundation/universal-translator	data/grammar-links.lino	32f2e1e73aadadc426eaa4703318c6ea07ae298d	3	percent-encoding@12	percent-encoding@13	percent-encoding@17
+link-foundation/universal-translator	data/grammar-substitutions.lino	be59563a58cbe1331263d615b71e15b83b46dfdd	0
+link-foundation/universal-translator	data/grammars/bash/comments.lino	38ca0372e2320937d15d92c762e8572a83c567e0	2	percent-encoding@9	percent-encoding@12
+link-foundation/universal-translator	data/grammars/bash/scanner.lino	14b929aa75bf1d8f9d61a475e81d0deb70fd2ca0	126	percent-encoding@8	percent-encoding@9	percent-encoding@10	percent-encoding@11	percent-encoding@30
+link-foundation/universal-translator	data/grammars/bash/substitutions.lino	e2621163b9759a0e3b467818f56c20b39d469e5a	0
+link-foundation/universal-translator	data/grammars/cil/scanner.lino	ad3456f3617abc09fb52cf2ba9f4ed91442a70f2	36	percent-encoding@11	percent-encoding@11	percent-encoding@11	percent-encoding@11	percent-encoding@11
+link-foundation/universal-translator	data/grammars/cil/substitutions.lino	0d91c01b5aae33d88e5e933c0a499a9d1b52843c	0
+link-foundation/ui	assets/assets.lino	e2a0d0c68dee38f57832854fa5d796a61babd8fe	0
+link-foundation/ui	docs/guidelines/catalogue.lino	3c3c15f476b3b7d607826245b7e7c8406ebcea82	0
+link-foundation/ui	docs/guidelines/tokens-taxonomy.lino	b7be02d972036cb5abf555570954aa27e3f2a41c	0
+link-foundation/ui	docs/migration/examples/mui-button-row.lino	983ec296fea7de8ed66ad5c184ca00c4bde1f921	0
+link-foundation/ui	docs/migration/examples/mui-dialog.lino	1d935650c7acf4144446a8d7ee531b545068efc3	0
+link-foundation/ui	docs/migration/examples/mui-form.lino	90a8d36281360736fc69e15127d67e01961707ef	0
+link-foundation/ui	docs/spec/fixtures/behaviour/handler-is-not-code.lino	c81abffc3ee781adb3bb4711a5744af13c29d831	0
+link-foundation/ui	docs/spec/fixtures/behaviour/navigate.lino	2e63096f5e3aa739b485bc9869c8582b28fb7ae5	0
+link-foundation/code-quality	examples/code-quality/taint/quality.lino	152aaa4156e564ce3e4f2354964e8b2c61ea2b2e	0
+link-foundation/code-quality	examples/demo-site/src/locales/en.lino	32d476dd5c1e1c94747db45d4e6cad3b2ca986a9	0
+link-foundation/code-quality	examples/demo-site/src/locales/ru.lino	131b1baea9264664f9e95cddbbc83f87a6e51cb9	0
+link-foundation/code-evolution	examples/universal-app/evolution/actions.lino	d2e0db7cb95a6920337dac006ec2c904da4a2160	0
+link-foundation/code-evolution	examples/universal-app/evolution/en.lino	b211ee9a37c8b6c4120d55f6d84b90356f2c397b	0
+link-assistant/human-language	rust/data/language-detection.lino	81c93fe929532e27aa863c7fab929df086db1352	10	hex-encoding@7	hex-encoding@8	hex-encoding@16	hex-encoding@17	hex-encoding@25
+link-assistant/human-language	rust/data/languages.lino	ba99a1f600d80ec39a0e2297e1d664e292a9eea0	0
+link-assistant/hive-mind	locales/en.lino	709076488b0af5ef34c8b02442f351200634638e	0
+link-assistant/hive-mind	locales/hi.lino	d860ab299bc54ee31bc911f6874c397bad135289	0
+link-assistant/hive-mind	locales/prompts/additional.en.lino	8b5cdbdbf8ed55ff9d4db27bd189e78a3aa2176c	1	syntax@70
+link-assistant/hive-mind	locales/prompts/en.lino	9731f6ba84625ec449e207b6ed76e605f70d18a3	0
+link-assistant/hive-mind	locales/prompts/hi.lino	3fdbe3360a11053245645ed5bdfa0b5f11d82603	0
+link-assistant/hive-mind	locales/prompts/live.en.lino	12d6d2a3d609830c4f2b72f2bfdc5a44d3a17631	0
+link-assistant/hive-mind	locales/prompts/recovery.en.lino	ca2266b1543292d158a5f265d4007affc0a9506a	0
+link-assistant/hive-mind	locales/prompts/ru.lino	26a158be5b843c75b677d2315d70f18bc79cc9c6	0
+link-assistant/models	experiments/test-output.lino	f50020607a9d51dd4078162d7bbcdabce0d94083	0
+link-assistant/models	providers/302ai/models/MiniMax-M1.lino	852e6eeb35c5af902375e0e6cb4c06a6242be436	0
+link-assistant/models	providers/302ai/models/MiniMax-M2.1.lino	5ee16d232e106af806ff3ed55ffc73ba3da1870a	0
+link-assistant/models	providers/302ai/models/MiniMax-M2.7-highspeed.lino	d3ccd5b8bc0783c439a3a3a08f9b13469dc2f29b	0
+link-assistant/models	providers/302ai/models/MiniMax-M2.7.lino	ee5c4d31cce92d65491d3dcde945f803134e5d92	0
+link-assistant/models	providers/302ai/models/MiniMax-M2.lino	aff5b1314f277ab88ca538496dfb436faba77de4	0
+link-assistant/models	providers/302ai/models/chatgpt-4o-latest.lino	b7f24884de5f85bd430027de26f5a9210208105e	0
+link-assistant/models	providers/302ai/models/claude-3-5-haiku-20241022.lino	bf56ad0c35cd3494e0d53a73ff5bb11127811ded	0
+link-assistant/agent	js/src/config/shared-options.lino	2405cd21551e9d964e5416df024f16cc839b290b	0
+link-assistant/calculator	data/currency/chf-rub.lino	b637dbd3d3df8aaee173af11c28a0ff4df7b0ed7	0
+link-assistant/calculator	data/currency/cny-rub.lino	b7ea77e42cef8f429fb2a24a737e41b357d701ea	0
+link-assistant/calculator	data/currency/eur-chf.lino	9968b5febe3597f278940f5b5f207102144a965e	0
+link-assistant/calculator	data/currency/eur-cny.lino	ff297d628236e2afc188a6610991d48a906f1c4f	0
+link-assistant/calculator	data/currency/eur-gbp.lino	74ca037afa06e476e73302abdb29152bf8355cab	0
+link-assistant/calculator	data/currency/eur-jpy.lino	c890b5fae54c6bd34248bb4b1416fe71176ed9ef	0
+link-assistant/calculator	data/currency/eur-rub.lino	bd3cb93fb35d30243222739cb5e38f92b09d5907	0
+link-assistant/calculator	data/currency/eur-usd.lino	d6e43d104effcc8653ac17a7d55c81fa7320d547	0
+link-assistant/router	parity/fixtures/core/tokens.lino	b280d4c8c5956046c618d863b776955a6c5d5db5	0
+link-assistant/router	rust/tests/fixtures/token_stores/v0.125.3-one-record.lino	cc2dcc0e655dd51c4d67ad822930c27a2e0076ea	0
+link-assistant/router	rust/tests/fixtures/upgrade/v1.15.1/data/tokens.lino	ad5a1982b979c77229abac8e3ec8e7598c099533	0
+link-assistant/router	tools/translation/js-to-rust/generated/native-portable/scoped/accounts.lino	c26bbd4efd2413a1d62a378c1a4a7826e12df9c8	1	prefer-indentation@2
+link-assistant/router	tools/translation/js-to-rust/generated/native-portable/scoped/activitypub.lino	e80aae8424598b635cde2ac1e5770f8974fc7b8a	0
+link-assistant/router	tools/translation/js-to-rust/generated/native-portable/scoped/auth-service.lino	38902864d17a0a3bf6f3ec2bf4bd2936f0531337	1	prefer-indentation@2
+link-assistant/router	tools/translation/js-to-rust/generated/native-portable/scoped/client-catalog.lino	0554e0b75a15e6b5b2d1fffb4c26e3c005fed83f	4	prefer-indentation@2	prefer-indentation@3	prefer-indentation@4	prefer-indentation@5
+link-assistant/router	tools/translation/js-to-rust/generated/native-portable/scoped/client-status.lino	1fdc98abc046b2b902586acd56747317b5944200	3	prefer-indentation@2	percent-encoding@2	prefer-indentation@3
+link-assistant/meta-expression	docs/formalize/overrides.lino	70f89c855cc285ed516d7589f40c17004ef7344d	0
+link-assistant/meta-expression	js/tests/fixtures/wikimedia-snapshots/manifest.lino	ceff4fc4d63c14f3a271d2876a8bef8c8fbcc8dc	31	duplicate-definition@2/1	duplicate-definition@3/1	duplicate-definition@4/1	duplicate-definition@5/1	percent-encoding@5
+link-assistant/formal-ai	.formal-ai/general-change-plan.lino	e027a54fbfa606f7568971a033c645f188231b31	1	syntax@5
+link-assistant/formal-ai	data/agentic-coding/fisherman-lexicon.lino	1069b36f431478fd05f4e038bb1810e2791677b8	0
+link-assistant/formal-ai	data/benchmarks/capability-routing-suite.lino	155e446dd71ed98e9d0da4b16ac29f47118d3925	0
+link-assistant/formal-ai	data/benchmarks/capability-routing/en.lino	7da34475b4f2a911bfaeb93278d540aad7ec2db4	0
+link-assistant/formal-ai	data/benchmarks/capability-routing/es.lino	f2fda92454450d11432a8fddf80c1d80cae0fa0d	0
+link-assistant/formal-ai	data/benchmarks/capability-routing/hi.lino	51153f0580af228bfed33cedc3ee3e9600a4065e	0
+link-assistant/formal-ai	data/benchmarks/capability-routing/ru.lino	39d71b1c83d75b1114a51152aa3aeb34ab510b8a	0
+link-assistant/formal-ai	data/benchmarks/capability-routing/zh.lino	d6d6c0858af2f3ddca1cece08d7138c827152ea6	0
+link-assistant/law	data/catalog.lino	842c749befc0ef67c04be95e37e5db77b3ca2e37	0
+link-assistant/law	data/profiles.lino	5a01ed9b2382e134741d5ac63de380315ad5c12c	67	duplicate-definition@12/6	duplicate-definition@19/6	duplicate-definition@26/3	duplicate-definition@27/4	duplicate-definition@33/6
+link-assistant/law	data/registry.lino	f22855671b0f9160efaf8ad83eb4e17917837e5d	8	duplicate-definition@20/8	duplicate-definition@34/8	duplicate-definition@46/8	duplicate-definition@57/8	duplicate-definition@69/8
+link-assistant/law	data/vocabulary.lino	8aee8d942c5c32de48a91cbb70dd31873fa5b043	0
+link-assistant/hive-runners	examples/hive-runners/fleet.lino	999d293c410b9c88111ade148a776613630eaf48	0
+link-assistant/hive-runners	examples/hive-runners/gitlab-classes.lino	8884b97465ccfcd57f505b29f4589cd0b4804bc0	1	syntax@9
+link-assistant/hive-runners	examples/hive-runners/gitlab-persistent.lino	2c2e4c353b5017ba431ac3727f958bc85fd46247	1	syntax@10
+link-assistant/hive-runners	examples/hive-runners/inventory.example.lino	03bf52a8535e7fec06feafad29977f334c2c27d6	0
+link-assistant/hive-runners	examples/hive-runners/k3s-classes.lino	8e6c157819d4cc0faf9d652caaaea50f68e6f1b4	0
+link-assistant/hive-runners	examples/hive-runners/marketplace.lino	5dddd09e1111d21ae3894d88bbee8bf311a783b7	0
+link-assistant/hive-runners	examples/hive-runners/mixed-gpu.lino	d48d0905198d58d435616da36b00bf1c4eda38eb	0
+link-assistant/hive-runners	examples/hive-runners/mixed-inventory.example.lino	e384156975f4683ff6d71238552e2553b331a6b2	0

@@ -772,3 +772,36 @@ export interface ResolvedGraph {
 
 /** Resolve textual references without mutating the input links. */
 export function resolveReferences(links: Link[]): ResolvedGraph;
+
+export type DocumentRule =
+  | 'duplicate-definition'
+  | 'prefer-indentation'
+  | 'numeric-id'
+  | 'percent-encoding'
+  | 'base64-encoding'
+  | 'hex-encoding'
+  | 'encoded-text';
+export type Severity = 'warning' | 'info' | 'error' | 'ignored';
+
+/** One-based line and UTF-16 column, zero-based UTF-16 offset. */
+export interface DocumentPosition {
+  line: number;
+  column: number;
+  offset: number;
+}
+
+export interface DocumentDiagnostic {
+  rule: DocumentRule;
+  severity: Exclude<Severity, 'ignored'>;
+  message: string;
+  id: string | null;
+  start: DocumentPosition;
+  length: number;
+  first?: DocumentPosition & { length: number };
+}
+
+/** Check one document without editing it. Invalid syntax throws as in parseCst. */
+export function checkDocument(
+  source: string,
+  options?: { rules?: Partial<Record<DocumentRule, Severity>> }
+): DocumentDiagnostic[];

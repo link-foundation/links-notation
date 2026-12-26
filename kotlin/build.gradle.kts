@@ -11,7 +11,7 @@ plugins {
 }
 
 group = "io.github.link-foundation.kotlin"
-version = "0.34.0"
+version = "0.35.0"
 
 // Android needs an SDK. CI runners have one; elsewhere the Android target is
 // left out rather than failing the build of every other target.
@@ -57,6 +57,10 @@ abstract class GenerateParityCases : DefaultTask() {
 
     @get:InputFile
     @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val diagnosticVectors: RegularFileProperty
+
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.RELATIVE)
     abstract val binaryVectors: RegularFileProperty
 
     @get:InputFile
@@ -82,6 +86,7 @@ abstract class GenerateParityCases : DefaultTask() {
         appendSyntaxCases(out, syntaxCorpus.get().asFile)
         out.append(")\n\n")
         appendLines(out, "NESTED_VECTOR_LINES", nestedVectors.get().asFile)
+        appendLines(out, "DIAGNOSTIC_LINES", diagnosticVectors.get().asFile)
         appendLines(out, "BINARY_VECTOR_LINES", binaryVectors.get().asFile)
         appendLines(out, "REFERENCE_LITERAL_LINES", referenceLiterals.get().asFile)
         appendLines(out, "INVALID_REFERENCE_LITERAL_LINES", invalidReferenceLiterals.get().asFile)
@@ -192,6 +197,7 @@ val generateParityCases =
         parityCorpus.set(root.file("parity/text-fixtures.json"))
         syntaxCorpus.set(root.file("parity/syntax-fixtures.json"))
         nestedVectors.set(root.file("parity/nested-vectors.tsv"))
+        diagnosticVectors.set(root.file("parity/diagnostics.tsv"))
         binaryVectors.set(root.file("docs/protocol/binary-links-notation-vectors.txt"))
         referenceLiterals.set(root.file("docs/protocol/reference-literals.txt"))
         invalidReferenceLiterals.set(root.file("docs/protocol/invalid-reference-literals.txt"))

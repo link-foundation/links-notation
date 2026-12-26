@@ -250,3 +250,34 @@ In Rust set `opts.force = true` on default `QuoteOptions`.
 Java takes force, delimiter, doubled and canonical in that order. The
 `serializer-quotes` corpus row pairs canonical, forced and legacy tokens with
 one expected tree. Each native suite also exercises its public helper.
+
+## Document diagnostics
+
+[Checker rules](../docs/checking-documents.md) use the lossless CST.
+`diagnostics.tsv` contains a case ID, source with literal `\n` and `\r`
+escapes and ordered `rule@line:column/firstLine:firstColumn` findings
+separated by commas. Omit the slash and first position for style advice.
+A dash means no findings. Sites are one-based with UTF-16 columns.
+All ten hand-written implementations run this corpus, one document at
+a time. The shared relation also has text and nested formatting goldens.
+
+Each entry point takes source text. Pass a rule-to-level map as a second
+argument where supported. Omitted maps default to warnings.
+
+- JS uses `checkDocument(source, { rules })` and validates configuration.
+- Python uses `check_document` and returns positions as tuples.
+- Rust uses `lint_document` or `lint_document_with_rules` with a borrowed
+  hash map of rule names to `Severity`. Positions are tuples.
+- Go uses `CheckDocument(source, nil)` or passes a map in place of nil.
+- C++ uses `links_notation::check_document`.
+- C# uses `DocumentChecker.Check`.
+- Java uses `DocumentChecker.check`.
+- PHP uses `DocumentChecker::check` and returns associative arrays.
+- Kotlin uses `checkDocument`.
+- Swift uses `checkDocument(_:rules:)`.
+
+The portable fields are rule, severity, decoded ID where applicable,
+start and optional first position. Each binding uses its native parser
+error convention. Supply trusted maps of documented names and levels
+to native libraries. Only the JS frontend provides config validation,
+English repair messages, offsets, span lengths and the npm CLI.

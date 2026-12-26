@@ -1,0 +1,12 @@
+bun test v1.5.0 (9749a871a)
+
+js/tests/CheckDocument.test.js:
+(pass) reports both global definition sites without changing parsing or resolution [4.96ms]
+(pass) shared document diagnostics and resolver agree [6.67ms]
+(pass) distinguishes leaf groups from indented definitions and retains token spans [1.14ms]
+(pass) lino-check supports stdin, JSON, files, repository rules and CI failure modes [169.32ms]
+
+ 4 pass
+ 0 fail
+ 86 expect() calls
+Ran 4 tests across 1 file. [201.00ms]

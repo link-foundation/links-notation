@@ -1,6 +1,6 @@
 (grammar:
   links-notation
-  (version: 0.34.0)
+  (version: 0.35.0)
   (status: normative)
   (conformance: "JS is the executable reference. Shared fixtures verify the hand-written ports.")
   (identifier_model: "An ID is one decoded string. A link cannot be used as an ID.")

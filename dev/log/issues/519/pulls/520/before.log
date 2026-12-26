@@ -1,0 +1,18 @@
+bun test v1.5.0 (9749a871a)
+
+js/tests/CheckDocument.test.js:
+ 8 |     implementations: rust`;
+ 9 |
+10 | test('reports both global definition sites without changing parsing or resolution', () => {
+11 |   const links = new lino.Parser().parse(inventory);
+12 |   expect(() => lino.resolveReferences(links)).toThrow('Multiple definitions of "implementations"');
+13 |   const reports = lino.checkDocument(inventory);
+                            ^
+TypeError: lino.checkDocument is not a function. (In 'lino.checkDocument(inventory)', 'lino.checkDocument' is undefined)
+      at <anonymous> (js/tests/CheckDocument.test.js:13:24)
+(fail) reports both global definition sites without changing parsing or resolution [6.31ms]
+
+ 0 pass
+ 1 fail
+ 1 expect() calls
+Ran 1 test across 1 file. [34.00ms]

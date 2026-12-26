@@ -4,6 +4,7 @@
 #define LINKS_NOTATION_HPP
 
 #include "links_notation/binary.hpp"
+#include "links_notation/check_document.hpp"
 #include "links_notation/comments.hpp"
 #include "links_notation/cst.hpp"
 #include "links_notation/format_config.hpp"
