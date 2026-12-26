@@ -33,7 +33,7 @@
     <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.1" PrivateAssets="all" />
     <PackageReference Include="Microsoft.Identity.Client" Version="4.94.0" PrivateAssets="all" />
     <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.94.0" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.25.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.26.0" PrivateAssets="all" />
     <PackageReference Include="OpenTelemetry" Version="1.22.0" PrivateAssets="all" />
     <PackageReference Include="OpenTelemetry.Api" Version="1.22.0" PrivateAssets="all" />
     <PackageReference Include="OpenTelemetry.Api.ProviderBuilderExtensions" Version="1.22.0" PrivateAssets="all" />
