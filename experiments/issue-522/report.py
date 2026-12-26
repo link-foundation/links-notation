@@ -3,6 +3,7 @@
 import csv
 import json
 import re
+import subprocess
 import tomllib
 from collections import defaultdict
 from pathlib import Path
@@ -76,6 +77,16 @@ def decision(name, path, pins, latest):
 
 before = rows("before")
 after = rows("after")
+# The original checker missed both constraint declarations and the old
+# resolutionStrategy map. Recover the original pins for the new constraints.
+gradle = "kotlin/build.gradle.kts"
+baseline = subprocess.check_output(
+    ["git", "show", f"4f0c4bf957a27cdb2704c16e1d7beeccc50308dd:{gradle}"], text=True
+)
+for name, version in re.findall(r'"([\w.-]+:[\w.-]+)(?:" to "|:)([\d.]+)"', baseline):
+    key = ("maven", name, gradle)
+    if key in after:
+        before[key] = [version]
 registry = {}
 if (cache / "registry.json").exists():
     registry = {

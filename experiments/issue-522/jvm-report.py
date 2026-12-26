@@ -13,9 +13,9 @@ snapshot = runpy.run_path("experiments/issue-522/snapshot.py")
 
 
 def latest(key):
-    # Guava JRE and its empty compatibility artifact have suffixed releases.
+    # The empty compatibility artifact has a nonnumeric release suffix.
     ecosystem, name = key
-    if name in {"com.google.guava:guava", "com.google.guava:listenablefuture"}:
+    if name == "com.google.guava:listenablefuture":
         url = f"https://repo.maven.apache.org/maven2/com/google/guava/{name.split(':')[1]}/maven-metadata.xml"
         metadata = ET.fromstring(snapshot["check"].get(url))
         return ecosystem, name, metadata.findtext("./versioning/release"), None

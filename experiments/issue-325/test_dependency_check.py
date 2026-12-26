@@ -403,6 +403,39 @@ class DependencyCheckTests(unittest.TestCase):
             )
             self.assertIn("./gradlew wrapper --gradle-version 9.9.0", output.getvalue())
 
+    def test_formatter_constraints_and_relocated_modules_are_checked(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            build = root / "kotlin/build.gradle.kts"
+            build.parent.mkdir()
+            build.write_text(
+                'ktlint { version.set("2.0.0") }\n'
+                'add("ktlint", "com.google.guava:guava:33.3.1-jre")\n'
+                'add("jvmTestImplementation", "org.example:other:2.0.0")\n'
+                'substitute(module("org.lz4:lz4-java")).using(module("at.yawk.lz4:lz4-java:1.8.1"))\n'
+            )
+            records = {d.name: d for d in CHECK.manifests(root)}
+            self.assertNotIn("org.lz4:lz4-java", records)
+            CHECK.update(records["com.google.guava:guava"], "33.8.0-jre")
+            CHECK.update(records["at.yawk.lz4:lz4-java"], "1.17.0")
+            CHECK.update(records["org.example:other"], "2.1.0")
+            text = build.read_text()
+            self.assertIn('guava:33.8.0-jre"', text)
+            self.assertIn('at.yawk.lz4:lz4-java:1.17.0"', text)
+            self.assertIn('org.example:other:2.1.0"', text)
+            self.assertIn('ktlint { version.set("2.0.0") }', text)
+
+    def test_guava_jre_does_not_switch_to_android_or_an_unsuffixed_release(self):
+        metadata = (
+            b"<metadata><versioning><versions><version>23.0</version>"
+            b"<version>33.8.0-jre</version><version>34.0-android</version>"
+            b"<version>34.0-rc1-jre</version></versions></versioning></metadata>"
+        )
+        with patch.object(CHECK, "get", return_value=metadata):
+            version = CHECK.latest("maven", "com.google.guava:guava")
+        self.assertEqual(version, "33.8.0-jre")
+        self.assertEqual(CHECK.version_key(version), (33, 8, 0))
+
     def test_gradle_plugin_is_looked_up_in_every_plugin_repository(self):
         def fake(url, accept="application/json"):
             if url.startswith("https://dl.google.com/"):

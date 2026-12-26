@@ -69,7 +69,8 @@ GRADLE_PLUGIN_REPOSITORIES = (
     "https://dl.google.com/dl/android/maven2/",
     "https://plugins.gradle.org/m2/",
 )
-STABLE = re.compile(r"^v?(\d+(?:\.\d+)*)(?:\.RELEASE)?$")
+STABLE = re.compile(r"^v?(\d+(?:\.\d+)*)(?:\.RELEASE|-jre)?$")
+KTLINT_CLI = "io.github.ktlint.core:ktlint-cli"
 
 
 def version_key(value):
@@ -124,7 +125,10 @@ def latest(ecosystem, name):
         data = ET.fromstring(
             get("https://repo.maven.apache.org/maven2/" + path + "/maven-metadata.xml")
         )
-        return newest(v.text for v in data.findall("./versioning/versions/version"))
+        versions = (v.text for v in data.findall("./versioning/versions/version"))
+        if name == "com.google.guava:guava":
+            return newest(v for v in versions if v.endswith("-jre"))
+        return newest(versions)
     if ecosystem == "gradle-plugin":
         versions, errors = [], []
         path = name.replace(".", "/") + "/" + name + ".gradle.plugin"
@@ -362,7 +366,14 @@ def manifests(root=ROOT):
                     r'\bktlint\s*\{[^}]*?\bversion\.set\("([^"]+)"\)', text
                 )
                 if match:
-                    add(path, "maven", "io.github.ktlint.core:ktlint-cli", match[1])
+                    add(path, "maven", KTLINT_CLI, match[1])
+                # Kotlin DSL dependency constraints and substitution targets.
+                for match in re.finditer(
+                    r'\b(?:add\("[\w.-]+",\s*|using\(module\()'
+                    r'"([\w.-]+:[\w.-]+):([\w.-]+)"\)',
+                    text,
+                ):
+                    add(path, "maven", match[1], match[2])
             elif path.name == "gradle-wrapper.properties":
                 # ./gradlew downloads this Gradle, so it is the build's toolchain.
                 match = re.search(
@@ -673,6 +684,10 @@ def update(dependency, release):
             r"(" + call + r'\s+version\s+")' + re.escape(original) + '"',
             lambda m: m[1] + replacement + '"',
             source,
+        )
+    elif path.name.endswith(".gradle.kts") and dependency.name != KTLINT_CLI:
+        source = source.replace(
+            f'"{dependency.name}:{original}"', f'"{dependency.name}:{release}"'
         )
     elif path.name.endswith(".gradle.kts"):
         source = re.sub(
