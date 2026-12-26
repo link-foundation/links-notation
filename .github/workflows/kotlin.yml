@@ -80,7 +80,7 @@ jobs:
       - name: Verify Mocha reporter compatibility and failure reporting
         run: build/js/node_modules/.bin/mocha --version && node --test ../experiments/issue-405/mocha-reporter.test.mjs
       - name: Test the public Maven consumer on the current JDK
-        run: bash ../scripts/ci/maven-consumer.sh kotlin 0.31.6
+        run: bash ../scripts/ci/maven-consumer.sh kotlin 0.32.0
       - name: Show the test summary
         if: ${{ always() }}
         run: bash test-summary.sh
