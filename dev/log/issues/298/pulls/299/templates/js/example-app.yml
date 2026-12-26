@@ -229,7 +229,7 @@ jobs:
     runs-on: ubuntu-latest
     container:
       # Keep this tag in sync with the playwright package version below.
-      image: mcr.microsoft.com/playwright:v1.65.1-noble
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
     timeout-minutes: 20
     concurrency:
       group: main-writer-${{ github.repository }}-main
