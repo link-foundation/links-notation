@@ -21,6 +21,9 @@
     },
     "archiver-utils": {
       "glob": "15.0.15"
+    },
+    "@actions/artifact": {
+      "unzip-stream": "0.4.0"
     }
   }
 }
