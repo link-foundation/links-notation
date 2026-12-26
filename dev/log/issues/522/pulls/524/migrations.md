@@ -31,22 +31,27 @@
   CLI and the absence of duplicate rule installs.
 - [command-stream 4][command] adopts cross-spawn 8. The templates use
   supported spawning methods and no longer need the cross-spawn override.
-  The [cross-spawn migration][spawn] requires Node 22.13. Newer hookified
-  releases require 22.18. No consumer stores hashery experiment assignments
-  or persistent FNV keys. Consumers still requiring older hashery releases
-  remain separate in the locks.
+  The [cross-spawn migration][spawn] requires Node 22.13. [Hookified
+  3][hook] and hashery 3 raise the minimum to 22.18. No consumer stores
+  hashery experiment assignments or persistent FNV keys. Consumers still
+  requiring older hashery releases remain separate in the locks.
 - [glob 15][glob] and [path-scurry 4][scurry] change iteration and drop
   old runtime support. Test the public glob interface and file discovery
   on Node 26. Keep narrowly scoped resolutions for Mocha and the archived
   artifact actions. The probe in experiments/issue-522 exercises wildcard
   discovery through the Kotlin TeamCity reporter.
-- Peggy 5.1.1 uses from-mem 4 and verkit. Replace the templates' transitive
-  semver override by selecting the same Peggy patch used by the JS parser
-  under meta-language. The two templates still use semver directly in
-  setup-npm. Both clean installs and audits passed.
+- Peggy 5.1.1 uses [from-mem 4][mem] and verkit on Node 22+. Replace the
+  templates' transitive semver override by selecting the same Peggy patch
+  used by the JS parser under meta-language. The two templates still use
+  semver directly in setup-npm. Both clean installs and audits passed.
 
 ## Other libraries
 
+- Microsoft.Identity.Client 4.94.0 requests Microsoft.Bcl.Cryptography
+  10.0.16. Select [11.0.1][bcl] privately in the test project with the
+  other .NET 11 test dependencies. The package provides compatibility
+  types for older targets and has an empty net11.0 dependency group.
+  No application call sites need to change. The library stays on net10.0.
 - [cryptography 51][crypto] changes wheel support, CFFI minimums and
   validation of X.509 names. Python 3.15 requires CFFI 2.1.1 or newer.
   Regenerate the tool lock including platform hashes. The project uses
@@ -65,9 +70,12 @@
 [walk]: https://github.com/BurntSushi/walkdir/blob/master/CHANGELOG.md
 [secret14]: https://github.com/secretlint/secretlint/blob/HEAD/docs/migrations/v13-to-v14.md
 [secret15]: https://github.com/secretlint/secretlint/blob/HEAD/docs/migrations/v14-to-v15.md
-[command]: https://www.npmjs.com/package/command-stream/v/4.0.0
+[command]: https://registry.npmjs.org/command-stream/4.0.0
 [spawn]: https://github.com/moxystudio/node-cross-spawn/releases/tag/v8.0.0
 [glob]: https://github.com/isaacs/node-glob/releases/tag/v15.0.0
 [scurry]: https://github.com/isaacs/path-scurry/releases/tag/v4.0.0
 [crypto]: https://cryptography.io/en/latest/changelog/#v51-0-0
 [detector]: https://github.com/ergebnis/agent-detector/releases/tag/3.0.0
+[mem]: https://github.com/peggyjs/from-mem/releases/tag/v4.0.0
+[hook]: https://github.com/jaredwray/hookified/releases/tag/v3.0.0
+[bcl]: https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/11.0.1

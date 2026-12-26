@@ -30,6 +30,8 @@
 | Component | Evidence |
 | --- | --- |
 | JavaScript | Build, lint, format, 413 tests and release audit tests |
+| Docs | Website lint and build, comparison formats and SVG checks |
+| Benchmarks | 12 dataset files and 81 generated documents verified |
 | Templates | Both JS suites, artifact discovery and ZIP roundtrip |
 | Rust | fmt, Clippy, default and no-default tests, benchmark fixtures |
 | Python | sdist, wheel, Black, isort, flake8, mypy and 865 tests |
