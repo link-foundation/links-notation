@@ -415,3 +415,40 @@ test("a pull request ignores the release result", async () =>
     ).failures,
     0,
   ));
+
+test("Maven audit retries a timed out GET with a fresh deadline", async () => {
+  const signals = [];
+  const fetcher = mockFetch();
+  const result = await audit({
+    versions,
+    log: () => {},
+    pause: async () => {},
+    fetcher: async (url, options) => {
+      if (url.includes("repo1.maven.org") && signals.length < 2) {
+        signals.push(options.signal);
+        if (signals.length === 1) throw new DOMException("timeout", "TimeoutError");
+      }
+      return fetcher(url, options);
+    },
+  });
+  assert.equal(result.failures, 0);
+  assert.ok(signals[0] && signals[1]);
+  assert.notEqual(signals[0], signals[1]);
+});
+
+test("rate limits followed by socket timeouts still exhaust the retry budget", async () => {
+  let attempts = 0;
+  const result = await audit({
+    versions,
+    log: () => {},
+    pause: async () => {},
+    fetcher: mockFetch((url) => {
+      if (!url.includes("repo1.maven.org/maven2/io/github/link-foundation/links-notation/")) return;
+      if (++attempts <= 3) return new Response("", { status: 429 });
+      if (attempts > 5) throw new Error("unbounded retries");
+      throw new TypeError("fetch failed", { cause: { code: "ETIMEDOUT" } });
+    }),
+  });
+  assert.equal(attempts, 4);
+  assert.equal(result.failures, 1);
+});

@@ -151,8 +151,14 @@ export async function audit({
   fetcher = async (url, options) => {
     for (let attempt = 1; ; attempt++) {
       try {
-        const response = await transport(url, options);
+        // A timeout signal stays aborted forever. Give each GET a new deadline
+        // so an earlier timeout or Retry-After cannot abort the next attempt.
+        const response = await transport(url, {
+          ...options,
+          signal: AbortSignal.timeout(30000),
+        });
         if (attempt < 5 && response?.status === 429) {
+          await response.body?.cancel();
           const after = Number(response.headers?.get?.("retry-after"));
           const wait =
             Number.isFinite(after) && after > 0
@@ -165,10 +171,11 @@ export async function audit({
         }
         return response;
       } catch (error) {
-        const code = error.cause?.code;
+        const code = error.name === "TimeoutError" ? error.name : error.cause?.code;
         if (
-          attempt === 3 ||
+          attempt >= 3 ||
           ![
+            "TimeoutError",
             "ECONNRESET",
             "ETIMEDOUT",
             "EAI_AGAIN",
@@ -221,7 +228,6 @@ export async function audit({
       ).entries()) {
         const response = await fetcher(url, {
           headers,
-          signal: AbortSignal.timeout(30000),
         });
         record.requests.push({ url, status: response.status });
         if (verbose) log(`GET ${url} -> ${response.status}`);
@@ -273,7 +279,6 @@ export async function audit({
               ...headers,
               ...(token ? { authorization: `Bearer ${token}` } : {}),
             },
-            signal: AbortSignal.timeout(30000),
           });
           record.requests.push({ url: tagUrl, status: response.status });
           if (!response.ok) {
@@ -303,7 +308,6 @@ export async function audit({
           accept: "application/vnd.github+json",
           ...(token ? { authorization: `Bearer ${token}` } : {}),
         },
-        signal: AbortSignal.timeout(30000),
       });
       record.requests.push({ url, status: response.status });
       if (verbose) log(`GET ${url} -> ${response.status}`);
