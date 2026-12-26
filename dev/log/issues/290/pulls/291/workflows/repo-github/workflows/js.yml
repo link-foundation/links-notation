@@ -59,7 +59,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
       - name: Check formatting with Prettier
         run: npx prettier --check .
 
@@ -75,7 +75,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
       - name: Install Dependencies
         run: bun install
       - name: Lint
@@ -93,7 +93,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
       - name: Install Dependencies
         run: bun install
       - name: Build
@@ -113,7 +113,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
       - name: Install Dependencies
         run: bun install
       - name: Build
@@ -124,7 +124,7 @@ jobs:
           PACKAGE_VERSION=$(node -p "require('./package.json').version")
           PACKAGE_NAME=$(node -p "require('./package.json').name")
           echo "Package: $PACKAGE_NAME@$PACKAGE_VERSION"
-          
+
           # Check if version exists on NPM
           if npm view $PACKAGE_NAME@$PACKAGE_VERSION version 2>/dev/null; then
             echo "Version $PACKAGE_VERSION already exists on NPM"
@@ -153,7 +153,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
       - name: Check if GitHub release already exists
         id: release-check
         run: |
@@ -183,4 +183,3 @@ jobs:
             --notes "https://www.npmjs.com/package/$PACKAGE_NAME"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-

@@ -46,9 +46,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: npm
           cache-dependency-path: examples/universal-app/package-lock.json
 
@@ -74,7 +74,7 @@ jobs:
 
       - name: Upload GitHub Pages artifact
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: examples/universal-app/dist
 
@@ -118,9 +118,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: npm
           cache-dependency-path: examples/universal-app/package-lock.json
 
@@ -166,9 +166,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: npm
           cache-dependency-path: examples/universal-app/package-lock.json
 
@@ -214,9 +214,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: npm
           cache-dependency-path: examples/universal-app/package-lock.json
 
@@ -367,9 +367,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
 
       - name: Fail the run when a required job was cancelled or failed
         env:

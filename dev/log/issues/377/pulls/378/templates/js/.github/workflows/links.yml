@@ -187,9 +187,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
 
       - name: Fail the run when a required job was cancelled or failed
         env:

@@ -76,7 +76,7 @@ jobs:
   # credential persistence, template injection or unpinned actions. zizmor
   # covers exactly those, so both linters run on every change under .github/.
   # Reproduce locally with:
-  #   pipx run zizmor==1.32.0 --min-confidence medium --persona regular \
+  #   pipx run zizmor==1.33.1 --min-confidence medium --persona regular \
   #     --config .github/zizmor.yml .github/workflows
   zizmor:
     name: Audit Workflows
@@ -103,13 +103,13 @@ jobs:
       # a side effect of bumping the action, and documents exactly which
       # analyser reproduces a finding.
       - name: Audit workflow files
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           advanced-security: false
           annotations: true
           config: .github/zizmor.yml
           min-confidence: medium
-          version: 1.32.0
+          version: 1.33.1
 
       # The step above runs `--persona regular`, which is the right default:
       # pedantic surfaces dozens of stylistic findings. But the audits that
@@ -124,7 +124,7 @@ jobs:
       - name: Audit for pedantic-only high-severity findings
         timeout-minutes: 5
         run: |
-          pipx run zizmor==1.32.0 --config .github/zizmor.yml \
+          pipx run zizmor==1.33.1 --config .github/zizmor.yml \
             --persona pedantic --min-severity high --min-confidence high \
             .github/workflows
 

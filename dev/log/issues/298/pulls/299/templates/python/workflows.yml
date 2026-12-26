@@ -37,6 +37,6 @@ jobs:
       # PATH silently skips the shell checks and still exits 0 -- worth knowing
       # before trying to reproduce a finding locally.
       - name: Lint workflow files
-        uses: docker://rhysd/actionlint:1.7.7
+        uses: docker://rhysd/actionlint:1.7.12
         with:
           args: -color

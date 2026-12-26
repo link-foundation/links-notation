@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: taiki-e/install-action@v2.90.6
+      - uses: taiki-e/install-action@v2.91.10
         with:
           tool: cargo-audit@0.23.0
 
@@ -46,13 +46,13 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: github/codeql-action/init@v4.39.3
+      - uses: github/codeql-action/init@v4.39.7
         with:
           languages: ${{ matrix.language }}
 
-      - uses: github/codeql-action/autobuild@v4.39.3
+      - uses: github/codeql-action/autobuild@v4.39.7
 
-      - uses: github/codeql-action/analyze@v4.39.3
+      - uses: github/codeql-action/analyze@v4.39.7
 
   dependency-review:
     name: Dependency Review

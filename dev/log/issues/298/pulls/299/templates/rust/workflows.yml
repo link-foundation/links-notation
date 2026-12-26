@@ -28,6 +28,6 @@ jobs:
       # every `run:` block. A *native* actionlint binary without shellcheck on
       # PATH silently skips the shell checks and exits 0, which is how the
       # SC2016 defect in release.yml (issue #141) went unnoticed.
-      - uses: docker://rhysd/actionlint:1.7.7
+      - uses: docker://rhysd/actionlint:1.7.12
         with:
           args: -color

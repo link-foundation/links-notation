@@ -26,7 +26,7 @@ env:
   GIT_CONFIG_COUNT: '1'
   GIT_CONFIG_KEY_0: init.defaultBranch
   GIT_CONFIG_VALUE_0: main
-  ZIZMOR_VERSION: '1.32.0'
+  ZIZMOR_VERSION: '1.33.1'
 
 jobs:
   actionlint:
@@ -93,7 +93,7 @@ jobs:
       #
       # The action and CLI share one pin supported by this action's digest table.
       - name: Audit workflow files
-        uses: zizmorcore/zizmor-action@v0.8.1
+        uses: zizmorcore/zizmor-action@v0.9.2
         with:
           advanced-security: false
           annotations: true
@@ -134,7 +134,7 @@ jobs:
           persist-credentials: false
 
       - name: Shellcheck every tracked shell script
-        run: git ls-files -z '*.sh' | xargs -0 pipx run --spec shellcheck-py==0.11.0.1 shellcheck
+        run: git ls-files -z '*.sh' | xargs -0 pipx run --spec shellcheck-py==0.12.0.1 shellcheck
 
   artifact-roundtrip:
     name: Artifact Transport Regression
@@ -148,9 +148,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
 
       - name: Install pinned artifact dependencies
         working-directory: .github/actions/artifact

@@ -42,8 +42,8 @@ jobs:
       # every `run:` block. A native actionlint binary without shellcheck on
       # PATH silently skips the shell checks and exits 0 - worth knowing when
       # reproducing a failure locally:
-      #   docker run --rm -v "$PWD:/repo" -w /repo rhysd/actionlint:1.7.7 -color
-      - uses: docker://rhysd/actionlint:1.7.7
+      #   docker run --rm -v "$PWD:/repo" -w /repo rhysd/actionlint:1.7.12 -color
+      - uses: docker://rhysd/actionlint:1.7.12
         with:
           args: -color
 
@@ -61,7 +61,7 @@ jobs:
 
       # Annotations instead of SARIF: forks of this template do not necessarily
       # have code scanning enabled, and the job should fail loudly either way.
-      - uses: zizmorcore/zizmor-action@v0.8.1
+      - uses: zizmorcore/zizmor-action@v0.9.2
         with:
           advanced-security: false
           annotations: true

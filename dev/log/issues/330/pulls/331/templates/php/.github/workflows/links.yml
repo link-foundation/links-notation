@@ -38,9 +38,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
-          php-version: '8.5.12'
+          php-version: '8.6.1'
           coverage: none
 
       - name: Check links with lychee

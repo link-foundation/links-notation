@@ -33,9 +33,9 @@ jobs:
           persist-credentials: false
           submodules: true
       - name: Set up PHP 8.5
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
-          php-version: "8.6.0"
+          php-version: "8.6.1"
           extensions: mbstring
           tools: composer:v2
       - name: Validate composer.json
@@ -58,14 +58,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php-version: ["8.4", "8.6.0"]
+        php-version: ["8.4", "8.6.1"]
     steps:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
           submodules: true
       - name: Set up PHP ${{ matrix.php-version }}
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ matrix.php-version }}
           extensions: mbstring
