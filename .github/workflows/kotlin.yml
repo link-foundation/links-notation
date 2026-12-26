@@ -74,7 +74,7 @@ jobs:
             -Dorg.gradle.internal.repository.max.tentatives=4 \
             -Dorg.gradle.internal.repository.initial.backoff=15000 \
             jvmTest jsNodeTest wasmJsNodeTest
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "26.13.1"
       - name: Verify Mocha reporter compatibility and failure reporting
@@ -101,7 +101,7 @@ jobs:
         with:
           persist-credentials: false
           submodules: true
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "26.13.1"
       - name: Set up JDK 27

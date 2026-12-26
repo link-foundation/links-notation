@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-dotnet@v6.1.0
         with:
           global-json-file: csharp/global.json
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26.13.1'
       - uses: actions/setup-python@v7.1.0
@@ -50,7 +50,7 @@ jobs:
           check-latest: true
           # The Kotlin example builds with kotlin/gradlew on this JDK.
           cache: gradle
-      - uses: shivammathur/setup-php@2.40.0
+      - uses: shivammathur/setup-php@2.41.0
         with:
           php-version: '8.6.0'
           extensions: mbstring
