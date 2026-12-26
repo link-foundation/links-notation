@@ -47,7 +47,7 @@
         <maven-jar.version>3.5.1</maven-jar.version>
         <maven-source.version>3.5.0</maven-source.version>
         <maven-javadoc.version>3.12.0</maven-javadoc.version>
-        <maven-enforcer.version>3.7.0</maven-enforcer.version>
+        <maven-enforcer.version>3.8.0</maven-enforcer.version>
     </properties>
 
     <!-- Refresh compatible transitive annotations selected by upstream POMs. -->
@@ -79,6 +79,12 @@
 
     <build>
         <plugins>
+            <!-- Maven 3.9.0 and the wrapper have different lifecycle defaults. -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.5.0</version>
+            </plugin>
             <!-- Compiler plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
