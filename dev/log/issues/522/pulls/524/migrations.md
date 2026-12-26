@@ -1,0 +1,73 @@
+# Migration review
+
+## Build tools
+
+- [ktlint-gradle 15][plugin] needs a modern Gradle, Kotlin and JDK.
+  The existing Gradle 9.9.4 and Kotlin 2.5.0 exceed its minimums.
+  [ktlint 2][lint] switched to the Kotlin Analysis API and moved the
+  CLI to io.github.ktlint.core. Update the freshness check to query the
+  new group. Remove the old compiler and formatter dependency substitution
+  list. Mixing compiler versions into the old formatter broke initialization.
+- [Surefire 3.7][surefire] and Maven Source Plugin 3.5.0 both declare
+  Maven 3.9.0 in META-INF/maven/plugin.xml. Keep a real minimum-version
+  job alongside current Maven. The Enforcer range, archive digest and
+  documentation now agree. The wrapper comes from the upstream 3.4.0
+  distribution. Consumer bytecode levels are independent of the builder.
+- The Android plugin's [published DSL][agp] provides compileSdk with
+  release and minorApiLevel. The [SDK index][sdk] lists 37.2 as a base
+  platform. Its 38 entries are previews. Use the new DSL to select 37.2.
+- [walkdir 3][walk] uses descriptor-relative traversal. The templates
+  use the high-level iterator, so they need no cursor implementation.
+  Both Rust templates also use lino-arguments 0.6.0. Cargo resolves
+  windows-sys and windows-link separately for disjoint 0.x requirements.
+  The #316 timing experiment intentionally retains the older released
+  parser it compares against the local implementation.
+
+## JavaScript
+
+- [Secretlint 14][secret14] bundles the preset. Remove the separate preset
+  install and keep the recommended rule ID. [Version 15][secret15] expands
+  that preset. The templates run on Node 26.15.1 and test for the exact
+  CLI and the absence of duplicate rule installs.
+- [command-stream 4][command] adopts cross-spawn 8. The templates use
+  supported spawning methods and no longer need the cross-spawn override.
+  The [cross-spawn migration][spawn] requires Node 22.13. Newer hookified
+  releases require 22.18. No consumer stores hashery experiment assignments
+  or persistent FNV keys. Consumers still requiring older hashery releases
+  remain separate in the locks.
+- [glob 15][glob] and [path-scurry 4][scurry] change iteration and drop
+  old runtime support. Test the public glob interface and file discovery
+  on Node 26. Keep narrowly scoped resolutions for Mocha and the archived
+  artifact actions. The probe in experiments/issue-522 exercises wildcard
+  discovery through the Kotlin TeamCity reporter.
+- Peggy 5.1.1 uses from-mem 4 and verkit. Replace the templates' transitive
+  semver override by selecting the same Peggy patch used by the JS parser
+  under meta-language. The two templates still use semver directly in
+  setup-npm. Both clean installs and audits passed.
+
+## Other libraries
+
+- [cryptography 51][crypto] changes wheel support, CFFI minimums and
+  validation of X.509 names. Python 3.15 requires CFFI 2.1.1 or newer.
+  Regenerate the tool lock including platform hashes. The project uses
+  this via packaging tools and calls no changed cryptography APIs.
+  Sigstore pins sigstore-models exactly to 0.0.6.
+- [agent-detector 3][detector] replaces the concrete Detector by an
+  interface and EnvironmentDetector. Only Composer development tools
+  consume it. The PHP library has no direct construction site. Composer
+  resolution, lint and tests exercise the downstream tools.
+
+[plugin]: https://github.com/JLLeitschuh/ktlint-gradle/releases/tag/v15.0.0
+[lint]: https://ktlint.github.io/ktlint/latest/api/migrate-to-ktlint-2.x/
+[surefire]: https://maven.apache.org/surefire/maven-surefire-plugin/plugin-info.html
+[agp]: https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle-common-api/9.5.3/gradle-common-api-9.5.3-sources.jar
+[sdk]: https://dl.google.com/android/repository/repository2-3.xml
+[walk]: https://github.com/BurntSushi/walkdir/blob/master/CHANGELOG.md
+[secret14]: https://github.com/secretlint/secretlint/blob/HEAD/docs/migrations/v13-to-v14.md
+[secret15]: https://github.com/secretlint/secretlint/blob/HEAD/docs/migrations/v14-to-v15.md
+[command]: https://www.npmjs.com/package/command-stream/v/4.0.0
+[spawn]: https://github.com/moxystudio/node-cross-spawn/releases/tag/v8.0.0
+[glob]: https://github.com/isaacs/node-glob/releases/tag/v15.0.0
+[scurry]: https://github.com/isaacs/path-scurry/releases/tag/v4.0.0
+[crypto]: https://cryptography.io/en/latest/changelog/#v51-0-0
+[detector]: https://github.com/ergebnis/agent-detector/releases/tag/3.0.0

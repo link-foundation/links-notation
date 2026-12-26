@@ -1,0 +1,7 @@
+Package,Manifest or lock,Before,After,Registry,Resolution
+com.android.kotlin.multiplatform.library,kotlin/build.gradle.kts,9.5.3,9.5.3,9.5.3,Current
+com.vanniktech.maven.publish,kotlin/build.gradle.kts,0.37.0,0.37.0,0.37.0,Current
+org.jetbrains.kotlin.jvm,examples/maven/kotlin/build.gradle.kts,2.5.0,2.5.0,2.5.0,Current
+org.jetbrains.kotlin.multiplatform,experiments/issue-377/kgp-named-enum/build.gradle.kts,2.4.21,2.5.0,2.5.0,Current
+org.jetbrains.kotlin.multiplatform,kotlin/build.gradle.kts,2.5.0,2.5.0,2.5.0,Current
+org.jlleitschuh.gradle.ktlint,kotlin/build.gradle.kts,14.2.0,15.0.1,15.0.1,Current

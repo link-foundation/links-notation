@@ -1,0 +1,1396 @@
+Package,Manifest or lock,Before,After,Registry,Resolution
+@actions/artifact,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.3.1,6.3.1,6.3.1,Current
+@actions/artifact,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,6.3.1,6.3.1,6.3.1,Current
+@actions/artifact,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.3.1,6.3.1,6.3.1,Current
+@actions/artifact,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package.json,6.3.1,6.3.1,6.3.1,Current
+@actions/core,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.1,3.0.1,3.0.1,Current
+@actions/core,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,3.0.1,3.0.1,3.0.1,Current
+@actions/core,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.1,3.0.1,3.0.1,Current
+@actions/core,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package.json,3.0.1,3.0.1,3.0.1,Current
+@actions/exec,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.0,3.0.0,3.0.0,Current
+@actions/exec,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.0,3.0.0,3.0.0,Current
+@actions/github,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,9.1.1,9.1.1,9.1.1,Current
+@actions/github,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,9.1.1,9.1.1,9.1.1,Current
+@actions/http-client,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.2 / 4.0.1,3.0.2 / 4.0.1,4.0.1,"Resolver constraints from @actions/artifact ^4.0.1, @actions/core ^4.0.0, @actions/github ^3.0.2"
+@actions/http-client,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.2 / 4.0.1,3.0.2 / 4.0.1,4.0.1,"Resolver constraints from @actions/artifact ^4.0.1, @actions/core ^4.0.0, @actions/github ^3.0.2"
+@actions/io,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.2,3.0.2,3.0.2,Current
+@actions/io,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.2,3.0.2,3.0.2,Current
+@azure/abort-controller,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.2.0,2.2.0,2.2.0,Current
+@azure/abort-controller,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.2.0,2.2.0,2.2.0,Current
+@azure/core-auth,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.11.0,1.11.0,1.11.0,Current
+@azure/core-auth,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.11.0,1.11.0,1.11.0,Current
+@azure/core-client,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.11.2,1.11.2,1.11.2,Current
+@azure/core-client,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.11.2,1.11.2,1.11.2,Current
+@azure/core-http-compat,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.5.0,2.5.0,2.5.0,Current
+@azure/core-http-compat,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.5.0,2.5.0,2.5.0,Current
+@azure/core-lro,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.7.2,2.7.2,3.4.2,Resolver constraints from @azure/storage-blob ^2.2.0
+@azure/core-lro,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.7.2,2.7.2,3.4.2,Resolver constraints from @azure/storage-blob ^2.2.0
+@azure/core-paging,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+@azure/core-paging,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+@azure/core-rest-pipeline,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.25.1,1.25.1,1.25.1,Current
+@azure/core-rest-pipeline,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.25.1,1.25.1,1.25.1,Current
+@azure/core-tracing,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+@azure/core-tracing,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+@azure/core-util,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.14.0,1.14.0,1.14.0,Current
+@azure/core-util,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.14.0,1.14.0,1.14.0,Current
+@azure/core-xml,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.6.1,1.6.1,1.6.1,Current
+@azure/core-xml,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.6.1,1.6.1,1.6.1,Current
+@azure/logger,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+@azure/logger,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+@azure/storage-blob,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,12.34.0,12.34.0,12.34.0,Current
+@azure/storage-blob,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,12.34.0,12.34.0,12.34.0,Current
+@azure/storage-common,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,12.5.0,12.5.0,12.5.0,Current
+@azure/storage-common,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,12.5.0,12.5.0,12.5.0,Current
+@cacheable/memory,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.2.0,2.2.2,2.2.2,Current
+@cacheable/memory,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.2.0,2.2.2,2.2.2,Current
+@cacheable/memory,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.2.0,2.2.2,2.2.2,Current
+@cacheable/memory,docs/website/package-lock.json,2.2.0,2.2.2,2.2.2,Current
+@cacheable/memory,js/bun.lock,2.2.0,2.2.2,2.2.2,Current
+@cacheable/memory,js/package-lock.json,2.2.0,2.2.2,2.2.2,Current
+@cacheable/utils,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.5.0,2.5.2,2.5.2,Current
+@cacheable/utils,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.5.0,2.5.2,2.5.2,Current
+@cacheable/utils,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.5.0,2.5.2,2.5.2,Current
+@cacheable/utils,docs/website/package-lock.json,2.5.0,2.5.2,2.5.2,Current
+@cacheable/utils,js/bun.lock,2.5.0,2.5.2,2.5.2,Current
+@cacheable/utils,js/package-lock.json,2.5.0,2.5.2,2.5.2,Current
+@changesets/apply-release-plan,dev/log/issues/330/pulls/331/templates/js/package-lock.json,8.1.1,8.2.0,8.2.0,Current
+@changesets/apply-release-plan,dev/log/issues/377/pulls/378/templates/js/package-lock.json,8.1.1,8.2.0,8.2.0,Current
+@changesets/assemble-release-plan,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.0.0,7.1.0,7.1.0,Current
+@changesets/assemble-release-plan,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.0.0,7.1.0,7.1.0,Current
+@changesets/changelog-git,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.0,1.0.1,1.0.1,Current
+@changesets/changelog-git,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.0,1.0.1,1.0.1,Current
+@changesets/cli,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.0.3,3.2.0,3.2.0,Current
+@changesets/cli,dev/log/issues/330/pulls/331/templates/js/package.json,^3.0.3,^3.2.0,3.2.0,Current
+@changesets/cli,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.0.3,3.2.0,3.2.0,Current
+@changesets/cli,dev/log/issues/377/pulls/378/templates/js/package.json,^3.0.3,^3.2.0,3.2.0,Current
+@changesets/config,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.1,4.1.0,4.1.0,Current
+@changesets/config,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.1,4.1.0,4.1.0,Current
+@changesets/errors,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.0,1.0.0,1.0.0,Current
+@changesets/errors,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.0,1.0.0,1.0.0,Current
+@changesets/format,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.1.3,0.1.3,0.1.3,Current
+@changesets/format,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.1.3,0.1.3,0.1.3,Current
+@changesets/get-dependents-graph,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.0.0,3.0.1,3.0.1,Current
+@changesets/get-dependents-graph,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.0.0,3.0.1,3.0.1,Current
+@changesets/git,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.1,4.0.2,4.0.2,Current
+@changesets/git,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.1,4.0.2,4.0.2,Current
+@changesets/parse,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.0,1.1.0,1.1.0,Current
+@changesets/parse,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.0,1.1.0,1.1.0,Current
+@changesets/pre,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.0.0,3.0.1,3.0.1,Current
+@changesets/pre,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.0.0,3.0.1,3.0.1,Current
+@changesets/read,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.1,1.1.0,1.1.0,Current
+@changesets/read,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.1,1.1.0,1.1.0,Current
+@changesets/should-skip-package,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.0,1.0.1,1.0.1,Current
+@changesets/should-skip-package,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.0,1.0.1,1.0.1,Current
+@changesets/types,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.0.0,7.1.0,7.1.0,Current
+@changesets/types,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.0.0,7.1.0,7.1.0,Current
+@changesets/write,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.1,1.1.1,1.1.1,Current
+@changesets/write,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.1,1.1.1,1.1.1,Current
+@clack/core,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.6.0,1.6.0,1.6.0,Current
+@clack/core,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.6.0,1.6.0,1.6.0,Current
+@clack/prompts,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.9.0,1.9.0,1.9.0,Current
+@clack/prompts,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.9.0,1.9.0,1.9.0,Current
+@dual-bundle/import-meta-resolve,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.2.1,,4.2.1,Removed from graph
+@dual-bundle/import-meta-resolve,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.2.1,,4.2.1,Removed from graph
+@emnapi/core,docs/website/package-lock.json,2.0.0-beta.2,,1.11.3,Removed from graph
+@emnapi/runtime,docs/website/package-lock.json,2.0.0-beta.2,,1.11.3,Removed from graph
+@emnapi/wasi-threads,docs/website/package-lock.json,2.2.0,,2.3.0,Removed from graph
+@eslint-community/eslint-utils,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.10.1,4.10.1,4.10.1,Current
+@eslint-community/eslint-utils,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.10.1,4.10.1,4.10.1,Current
+@eslint-community/eslint-utils,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.10.1,4.10.1,4.10.1,Current
+@eslint-community/eslint-utils,docs/website/package-lock.json,4.10.1,4.10.1,4.10.1,Current
+@eslint-community/eslint-utils,js/bun.lock,4.10.1,4.10.1,4.10.1,Current
+@eslint-community/eslint-utils,js/package-lock.json,4.10.1,4.10.1,4.10.1,Current
+@eslint-community/regexpp,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.12.3,4.12.4,4.12.4,Current
+@eslint-community/regexpp,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.12.3,4.12.4,4.12.4,Current
+@eslint-community/regexpp,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.12.3,4.12.4,4.12.4,Current
+@eslint-community/regexpp,docs/website/package-lock.json,4.12.3,4.12.4,4.12.4,Current
+@eslint-community/regexpp,js/bun.lock,4.12.3,4.12.4,4.12.4,Current
+@eslint-community/regexpp,js/package-lock.json,4.12.3,4.12.4,4.12.4,Current
+@eslint/config-array,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.23.6,0.23.7,0.23.7,Current
+@eslint/config-array,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.23.6,0.23.7,0.23.7,Current
+@eslint/config-array,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.23.6,0.23.7,0.23.7,Current
+@eslint/config-array,docs/website/package-lock.json,0.23.6,0.23.7,0.23.7,Current
+@eslint/config-array,js/bun.lock,0.23.7,0.23.7,0.23.7,Current
+@eslint/config-array,js/package-lock.json,0.23.6,0.23.7,0.23.7,Current
+@eslint/config-helpers,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.7.0,0.7.0,0.7.0,Current
+@eslint/config-helpers,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.7.0,0.7.0,0.7.0,Current
+@eslint/config-helpers,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.7.0,0.7.0,0.7.0,Current
+@eslint/config-helpers,docs/website/package-lock.json,0.7.0,0.7.0,0.7.0,Current
+@eslint/config-helpers,js/bun.lock,0.7.0,0.7.0,0.7.0,Current
+@eslint/config-helpers,js/package-lock.json,0.7.0,0.7.0,0.7.0,Current
+@eslint/core,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+@eslint/core,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+@eslint/core,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+@eslint/core,docs/website/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+@eslint/core,js/bun.lock,1.2.1,1.2.1,1.2.1,Current
+@eslint/core,js/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+@eslint/js,dev/log/issues/330/pulls/331/templates/js/package-lock.json,10.0.1,10.0.1,10.0.1,Current
+@eslint/js,dev/log/issues/330/pulls/331/templates/js/package.json,^10.0.1,^10.0.1,10.0.1,Current
+@eslint/js,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,10.0.1,10.0.1,10.0.1,Current
+@eslint/js,dev/log/issues/377/pulls/378/templates/csharp/package.json,10.0.1,10.0.1,10.0.1,Current
+@eslint/js,dev/log/issues/377/pulls/378/templates/js/package-lock.json,10.0.1,10.0.1,10.0.1,Current
+@eslint/js,dev/log/issues/377/pulls/378/templates/js/package.json,^10.0.1,^10.0.1,10.0.1,Current
+@eslint/object-schema,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.0.5,3.0.5,3.0.5,Current
+@eslint/object-schema,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.0.5,3.0.5,3.0.5,Current
+@eslint/object-schema,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.0.5,3.0.5,3.0.5,Current
+@eslint/object-schema,docs/website/package-lock.json,3.0.5,3.0.5,3.0.5,Current
+@eslint/object-schema,js/bun.lock,3.0.5,3.0.5,3.0.5,Current
+@eslint/object-schema,js/package-lock.json,3.0.5,3.0.5,3.0.5,Current
+@eslint/plugin-kit,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.7.3,0.7.3,0.7.3,Current
+@eslint/plugin-kit,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.7.3,0.7.3,0.7.3,Current
+@eslint/plugin-kit,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.7.3,0.7.3,0.7.3,Current
+@eslint/plugin-kit,docs/website/package-lock.json,0.7.3,0.7.3,0.7.3,Current
+@eslint/plugin-kit,js/bun.lock,0.7.3,0.7.3,0.7.3,Current
+@eslint/plugin-kit,js/package-lock.json,0.7.3,0.7.3,0.7.3,Current
+@humanfs/core,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.19.2,0.19.2,0.20.0,Resolver constraints from @humanfs/node ^0.19.2
+@humanfs/core,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.19.2,0.19.2,0.20.0,Resolver constraints from @humanfs/node ^0.19.2
+@humanfs/core,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.19.2,0.19.2,0.20.0,Resolver constraints from @humanfs/node ^0.19.2
+@humanfs/core,docs/website/package-lock.json,0.19.2,0.19.2,0.20.0,Resolver constraints from @humanfs/node ^0.19.2
+@humanfs/core,js/bun.lock,0.19.2,0.19.2,0.20.0,Resolver constraints from @humanfs/node ^0.19.2
+@humanfs/core,js/package-lock.json,0.19.2,0.19.2,0.20.0,Resolver constraints from @humanfs/node ^0.19.2
+@humanfs/node,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.16.8,0.16.8,0.17.0,Resolver constraints from eslint ^0.16.8
+@humanfs/node,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.16.8,0.16.8,0.17.0,Resolver constraints from eslint ^0.16.8
+@humanfs/node,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.16.8,0.16.8,0.17.0,Resolver constraints from eslint ^0.16.8
+@humanfs/node,docs/website/package-lock.json,0.16.8,0.16.8,0.17.0,Resolver constraints from eslint ^0.16.8
+@humanfs/node,js/bun.lock,0.16.8,0.16.8,0.17.0,Resolver constraints from eslint ^0.16.8
+@humanfs/node,js/package-lock.json,0.16.8,0.16.8,0.17.0,Resolver constraints from eslint ^0.16.8
+@humanfs/types,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.15.0,0.15.0,0.16.0,"Resolver constraints from @humanfs/core ^0.15.0, @humanfs/node ^0.15.0"
+@humanfs/types,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.15.0,0.15.0,0.16.0,"Resolver constraints from @humanfs/core ^0.15.0, @humanfs/node ^0.15.0"
+@humanfs/types,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.15.0,0.15.0,0.16.0,"Resolver constraints from @humanfs/core ^0.15.0, @humanfs/node ^0.15.0"
+@humanfs/types,docs/website/package-lock.json,0.15.0,0.15.0,0.16.0,"Resolver constraints from @humanfs/core ^0.15.0, @humanfs/node ^0.15.0"
+@humanfs/types,js/bun.lock,0.15.0,0.15.0,0.16.0,"Resolver constraints from @humanfs/core ^0.15.0, @humanfs/node ^0.15.0"
+@humanfs/types,js/package-lock.json,0.15.0,0.15.0,0.16.0,"Resolver constraints from @humanfs/core ^0.15.0, @humanfs/node ^0.15.0"
+@humanwhocodes/module-importer,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+@humanwhocodes/module-importer,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+@humanwhocodes/module-importer,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+@humanwhocodes/module-importer,docs/website/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+@humanwhocodes/module-importer,js/bun.lock,1.0.1,1.0.1,1.0.1,Current
+@humanwhocodes/module-importer,js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+@humanwhocodes/retry,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.4.3,0.4.3,0.4.3,Current
+@humanwhocodes/retry,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.4.3,0.4.3,0.4.3,Current
+@humanwhocodes/retry,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.4.3,0.4.3,0.4.3,Current
+@humanwhocodes/retry,docs/website/package-lock.json,0.4.3,0.4.3,0.4.3,Current
+@humanwhocodes/retry,js/bun.lock,0.4.3,0.4.3,0.4.3,Current
+@humanwhocodes/retry,js/package-lock.json,0.4.3,0.4.3,0.4.3,Current
+@isaacs/nonrecursive-glob-match,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,docs/website/package-lock.json,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,js/bun.lock,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,js/package-lock.json,1.1.0,1.1.13,1.1.13,Current
+@isaacs/nonrecursive-glob-match,kotlin/kotlin-js-store/yarn.lock,1.1.0,1.1.13,1.1.13,Current
+@keyv/bigmap,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.3.1,1.3.1,6.2.0,Resolver constraints from @cacheable/memory ^1.3.1
+@keyv/bigmap,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.3.1,1.3.1,6.2.0,Resolver constraints from @cacheable/memory ^1.3.1
+@keyv/bigmap,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.3.1,1.3.1,6.2.0,Resolver constraints from @cacheable/memory ^1.3.1
+@keyv/bigmap,docs/website/package-lock.json,1.3.1,1.3.1,6.2.0,Resolver constraints from @cacheable/memory ^1.3.1
+@keyv/bigmap,js/bun.lock,1.3.1,1.3.1,6.2.0,Resolver constraints from @cacheable/memory ^1.3.1
+@keyv/bigmap,js/package-lock.json,1.3.1,1.3.1,6.2.0,Resolver constraints from @cacheable/memory ^1.3.1
+@keyv/serialize,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+@keyv/serialize,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+@keyv/serialize,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+@keyv/serialize,docs/website/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+@keyv/serialize,js/bun.lock,1.1.1,1.1.1,1.1.1,Current
+@keyv/serialize,js/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+@manypkg/find-root,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.1.0,3.1.0,3.1.0,Current
+@manypkg/find-root,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.1.0,3.1.0,3.1.0,Current
+@manypkg/get-packages,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.1.0,3.1.0,3.1.0,Current
+@manypkg/get-packages,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.1.0,3.1.0,3.1.0,Current
+@manypkg/tools,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.1.2,2.1.2,2.1.2,Current
+@manypkg/tools,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.1.2,2.1.2,2.1.2,Current
+@napi-rs/wasm-runtime,docs/website/package-lock.json,1.2.6,,1.3.1,Removed from graph
+@nodable/entities,benchmarks/tools/package-lock.json,3.1.0,3.1.0,3.1.0,Current
+@nodable/entities,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.1.0,3.1.0,3.1.0,Current
+@nodable/entities,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.1.0,3.1.0,3.1.0,Current
+@octokit/auth-token,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.0.0,6.0.0,6.0.0,Current
+@octokit/auth-token,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.0.0,6.0.0,6.0.0,Current
+@octokit/core,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.0.8,7.0.8,7.0.8,Current
+@octokit/core,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.0.8,7.0.8,7.0.8,Current
+@octokit/endpoint,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,11.0.6,11.0.6,11.0.6,Current
+@octokit/endpoint,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,11.0.6,11.0.6,11.0.6,Current
+@octokit/graphql,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,9.0.5,9.0.6,9.0.6,Current
+@octokit/graphql,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,9.0.5,9.0.6,9.0.6,Current
+@octokit/openapi-types,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,27.0.0 / 28.0.0 / 29.0.1,27.0.0 / 28.0.0 / 29.0.1,30.0.0,"Resolver constraints from @octokit/types ^27.0.0, @octokit/types ^28.0.0, @octokit/types ^29.0.1"
+@octokit/openapi-types,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,27.0.0 / 28.0.0 / 29.0.1,27.0.0 / 28.0.0 / 29.0.1,30.0.0,"Resolver constraints from @octokit/types ^27.0.0, @octokit/types ^28.0.0, @octokit/types ^29.0.1"
+@octokit/plugin-paginate-rest,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,14.0.0,14.0.0,16.0.0,Resolver constraints from @actions/github ^14.0.0
+@octokit/plugin-paginate-rest,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,14.0.0,14.0.0,16.0.0,Resolver constraints from @actions/github ^14.0.0
+@octokit/plugin-request-log,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.0.0,6.0.0,6.0.0,Current
+@octokit/plugin-request-log,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.0.0,6.0.0,6.0.0,Current
+@octokit/plugin-rest-endpoint-methods,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,17.0.0,17.0.0,18.0.0,Resolver constraints from @actions/github ^17.0.0
+@octokit/plugin-rest-endpoint-methods,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,17.0.0,17.0.0,18.0.0,Resolver constraints from @actions/github ^17.0.0
+@octokit/plugin-retry,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,8.1.1,8.1.1,8.1.1,Current
+@octokit/plugin-retry,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,8.1.1,8.1.1,8.1.1,Current
+@octokit/request,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,10.0.16,10.0.19,10.0.19,Current
+@octokit/request,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,10.0.16,10.0.19,10.0.19,Current
+@octokit/request-error,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.1.2,7.1.2,7.1.2,Current
+@octokit/request-error,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.1.2,7.1.2,7.1.2,Current
+@octokit/types,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,16.0.0 / 17.0.0 / 18.0.0,16.0.0 / 17.0.0 / 18.0.0,19.0.0,"Resolver constraints from @octokit/core ^18.0.0, @octokit/endpoint ^18.0.0, @octokit/graphql ^18.0.0, @octokit/plugin-paginate-rest ^16.0.0, @octokit/plugin-rest-endpoint-methods ^16.0.0, @octokit/plugin-retry ^17.0.0, @octokit/request ^18.0.0, @octokit/request-error ^18.0.0"
+@octokit/types,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,16.0.0 / 17.0.0 / 18.0.0,16.0.0 / 17.0.0 / 18.0.0,19.0.0,"Resolver constraints from @octokit/core ^18.0.0, @octokit/endpoint ^18.0.0, @octokit/graphql ^18.0.0, @octokit/plugin-paginate-rest ^16.0.0, @octokit/plugin-rest-endpoint-methods ^16.0.0, @octokit/plugin-retry ^17.0.0, @octokit/request ^18.0.0, @octokit/request-error ^18.0.0"
+@oxc-project/types,docs/website/package-lock.json,0.156.0,0.164.0,0.164.0,Current
+@peggyjs/from-mem,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.1.3,4.0.0,4.0.2,Resolver constraints from peggy 4.0.0
+@peggyjs/from-mem,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.1.3,4.0.0,4.0.2,Resolver constraints from peggy 4.0.0
+@peggyjs/from-mem,js/bun.lock,4.0.0,4.0.0,4.0.2,Resolver constraints from peggy 4.0.0
+@peggyjs/from-mem,js/package-lock.json,4.0.0,4.0.0,4.0.2,Resolver constraints from peggy 4.0.0
+@pkgr/core,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.3.6,0.3.6,0.3.6,Current
+@pkgr/core,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.3.6,0.3.6,0.3.6,Current
+@pnpm/deps.graph-sequencer,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1100.0.1,1100.0.1,1101.0.1,Resolver constraints from @changesets/cli ^1100.0.1
+@pnpm/deps.graph-sequencer,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1100.0.1,1100.0.1,1101.0.1,Resolver constraints from @changesets/cli ^1100.0.1
+@protobuf-ts/runtime,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.11.1,2.11.1,2.11.1,Current
+@protobuf-ts/runtime,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.11.1,2.11.1,2.11.1,Current
+@protobuf-ts/runtime-rpc,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.11.1,2.11.1,2.11.1,Current
+@protobuf-ts/runtime-rpc,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.11.1,2.11.1,2.11.1,Current
+@resvg/resvg-js,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-android-arm-eabi,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-android-arm-eabi,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-android-arm64,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-android-arm64,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-darwin-arm64,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-darwin-arm64,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-darwin-x64,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-darwin-x64,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-arm-gnueabihf,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-arm-gnueabihf,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-arm64-gnu,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-arm64-gnu,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-arm64-musl,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-arm64-musl,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-x64-gnu,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-x64-gnu,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-x64-musl,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-linux-x64-musl,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-win32-arm64-msvc,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-win32-arm64-msvc,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-win32-ia32-msvc,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-win32-ia32-msvc,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-win32-x64-msvc,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@resvg/resvg-js-win32-x64-msvc,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.2,,2.6.2,Removed from graph
+@rolldown/binding-android-arm-eabi,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-android-arm64,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-darwin-arm64,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-darwin-x64,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-freebsd-x64,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-linux-arm-gnueabihf,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-linux-arm64-gnu,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-linux-arm64-musl,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-linux-ppc64-gnu,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-linux-s390x-gnu,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-linux-x64-gnu,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-linux-x64-musl,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-openharmony-arm64,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-wasm32-wasi,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-win32-arm64-msvc,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/binding-win32-x64-msvc,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+@rolldown/pluginutils,docs/website/package-lock.json,1.1.1,1.1.2,1.1.2,Current
+@sec-ant/readable-stream,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.4.1,0.4.1,0.7.1,Resolver constraints from get-stream ^0.4.1
+@sec-ant/readable-stream,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.4.1,0.4.1,0.7.1,Resolver constraints from get-stream ^0.4.1
+@sindresorhus/merge-streams,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+@sindresorhus/merge-streams,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+@tybys/wasm-util,docs/website/package-lock.json,0.10.5,,0.11.3,Removed from graph
+@types/bun,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.4.5,1.5.0,1.5.0,Current
+@types/bun,dev/log/issues/377/pulls/378/templates/csharp/package.json,1.4.5,1.5.0,1.5.0,Current
+@types/esrecurse,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.3.1,,4.3.1,Removed from graph
+@types/esrecurse,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.3.1,,4.3.1,Removed from graph
+@types/esrecurse,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.3.1,,4.3.1,Removed from graph
+@types/esrecurse,docs/website/package-lock.json,4.3.1,,4.3.1,Removed from graph
+@types/esrecurse,js/package-lock.json,4.3.1,,4.3.1,Removed from graph
+@types/estree,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.10,1.0.11,1.0.11,Current
+@types/estree,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.0.10,1.0.11,1.0.11,Current
+@types/estree,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.10,1.0.11,1.0.11,Current
+@types/estree,docs/website/package-lock.json,1.0.10,1.0.11,1.0.11,Current
+@types/estree,js/bun.lock,1.0.10,1.0.11,1.0.11,Current
+@types/estree,js/package-lock.json,1.0.10,1.0.11,1.0.11,Current
+@types/json-schema,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.0.15,7.0.15,7.0.15,Current
+@types/json-schema,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.15,7.0.15,7.0.15,Current
+@types/json-schema,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.0.15,7.0.15,7.0.15,Current
+@types/json-schema,docs/website/package-lock.json,7.0.15,7.0.15,7.0.15,Current
+@types/json-schema,js/bun.lock,7.0.15,7.0.15,7.0.15,Current
+@types/json-schema,js/package-lock.json,7.0.15,7.0.15,7.0.15,Current
+@types/node,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,26.6.7,26.6.12,26.6.12,Current
+@types/node,dev/log/issues/377/pulls/378/templates/csharp/package.json,26.6.7,26.6.12,26.6.12,Current
+@types/node,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,25.9.10,25.9.13,26.6.12,Resolver constraints from apache-arrow ^25.2.0
+@types/node,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,25.9.10,25.9.13,26.6.12,Resolver constraints from apache-arrow ^25.2.0
+@types/node,js/bun.lock,26.6.7,26.6.12,26.6.12,Current
+@types/node,js/package-lock.json,26.6.7,26.6.12,26.6.12,Current
+@typescript/typescript-aix-ppc64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-aix-ppc64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-aix-ppc64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-android-arm64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,,7.1.2,7.1.2,Current
+@typescript/typescript-android-arm64,js/bun.lock,,7.1.2,7.1.2,Current
+@typescript/typescript-android-arm64,js/package-lock.json,,7.1.2,7.1.2,Current
+@typescript/typescript-darwin-arm64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-darwin-arm64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-darwin-arm64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-darwin-x64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-darwin-x64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-darwin-x64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-freebsd-arm64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-freebsd-arm64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-freebsd-arm64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-freebsd-x64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-freebsd-x64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-freebsd-x64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-arm,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-arm,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-arm,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-arm64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-arm64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-arm64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-loong64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-loong64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-loong64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-mips64el,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-mips64el,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-mips64el,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-ppc64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-ppc64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-ppc64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-riscv64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-riscv64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-riscv64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-s390x,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-s390x,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-s390x,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-x64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-x64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-linux-x64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-netbsd-arm64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-netbsd-arm64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-netbsd-arm64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-netbsd-x64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-netbsd-x64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-netbsd-x64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-openbsd-arm64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-openbsd-arm64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-openbsd-arm64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-openbsd-x64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-openbsd-x64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-openbsd-x64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-sunos-x64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-sunos-x64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-sunos-x64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-win32-arm64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-win32-arm64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-win32-arm64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-win32-x64,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-win32-x64,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+@typescript/typescript-win32-x64,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+@typespec/ts-http-runtime,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.3.11,0.3.11,0.3.11,Current
+@typespec/ts-http-runtime,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.3.11,0.3.11,0.3.11,Current
+@vercel/ncc,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.45.0,0.45.1,0.45.1,Current
+@vercel/ncc,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package.json,0.45.0,0.45.1,0.45.1,Current
+@xmldom/xmldom,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.9.12,0.9.12,0.9.12,Current
+@xmldom/xmldom,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.9.12,0.9.12,0.9.12,Current
+@xterm/headless,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.0.0,,6.0.0,Removed from graph
+@xterm/headless,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.0.0,,6.0.0,Removed from graph
+@zip.js/zip.js,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.25.0,2.29.0,2.29.0,Current
+@zip.js/zip.js,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,2.25.0,2.29.0,2.29.0,Current
+abort-controller,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.0,3.0.0,3.0.0,Current
+abort-controller,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.0,3.0.0,3.0.0,Current
+acorn,dev/log/issues/330/pulls/331/templates/js/package-lock.json,8.19.0,8.19.2,8.19.2,Current
+acorn,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,8.19.0,8.19.2,8.19.2,Current
+acorn,dev/log/issues/377/pulls/378/templates/js/package-lock.json,8.19.0,8.19.2,8.19.2,Current
+acorn,docs/website/package-lock.json,8.19.0,8.19.2,8.19.2,Current
+acorn,js/bun.lock,8.19.0,8.19.2,8.19.2,Current
+acorn,js/package-lock.json,8.19.0,8.19.2,8.19.2,Current
+acorn-jsx,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.3.2,5.3.2,5.3.2,Current
+acorn-jsx,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,5.3.2,5.3.2,5.3.2,Current
+acorn-jsx,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.3.2,5.3.2,5.3.2,Current
+acorn-jsx,docs/website/package-lock.json,5.3.2,5.3.2,5.3.2,Current
+acorn-jsx,js/bun.lock,5.3.2,5.3.2,5.3.2,Current
+acorn-jsx,js/package-lock.json,5.3.2,5.3.2,5.3.2,Current
+agent-base,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.1.4,7.1.4,9.0.1,"Resolver constraints from http-proxy-agent ^7.1.0, https-proxy-agent ^7.1.2"
+agent-base,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.1.4,7.1.4,9.0.1,"Resolver constraints from http-proxy-agent ^7.1.0, https-proxy-agent ^7.1.2"
+ajv,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.15.0,6.15.1,8.21.0,Resolver constraints from eslint ^6.14.0
+ajv,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,6.15.0,6.15.1,8.21.0,Resolver constraints from eslint ^6.14.0
+ajv,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.15.0,6.15.1,8.21.0,Resolver constraints from eslint ^6.14.0
+ajv,docs/website/package-lock.json,6.15.0,6.15.1,8.21.0,Resolver constraints from eslint ^6.14.0
+ajv,js/bun.lock,6.15.0,6.15.1,8.21.0,Resolver constraints from eslint ^6.14.0
+ajv,js/package-lock.json,6.15.0,6.15.1,8.21.0,Resolver constraints from eslint ^6.14.0
+ansi-regex,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.6.0,6.6.0,6.6.0,Current
+ansi-regex,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.6.0,6.6.0,6.6.0,Current
+ansi-styles,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.2.3,6.2.3,7.0.0,Resolver constraints from wrap-ansi ^6.2.1
+ansi-styles,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.2.3,6.2.3,7.0.0,Resolver constraints from wrap-ansi ^6.2.1
+anynum,benchmarks/tools/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+anynum,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+anynum,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+apache-arrow,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,21.2.0,21.2.0,21.2.0,Current
+apache-arrow,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,21.2.0,21.2.0,21.2.0,Current
+archiver,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.0.1,7.0.1,8.0.0,Resolver constraints from @actions/artifact ^7.0.1
+archiver,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.0.1,7.0.1,8.0.0,Resolver constraints from @actions/artifact ^7.0.1
+archiver-utils,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,5.0.2,5.0.2,5.0.2,Current
+archiver-utils,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,5.0.2,5.0.2,5.0.2,Current
+argparse,kotlin/kotlin-js-store/yarn.lock,3.0.4,3.0.5,3.0.5,Current
+array-buffer-byte-length,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+array-buffer-byte-length,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+arraybuffer.prototype.slice,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.4,,1.0.4,Removed from graph
+arraybuffer.prototype.slice,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.4,,1.0.4,Removed from graph
+async,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.2.6,3.2.6,3.2.6,Current
+async,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.2.6,3.2.6,3.2.6,Current
+async-function,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.0,,1.0.0,Removed from graph
+async-function,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.0,,1.0.0,Removed from graph
+available-typed-arrays,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.7,,1.0.7,Removed from graph
+available-typed-arrays,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.7,,1.0.7,Removed from graph
+b4a,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.9.0,1.9.1,1.9.1,Current
+b4a,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.9.0,1.9.1,1.9.1,Current
+balanced-match,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.4,4.0.4,5.0.2,Resolver constraints from brace-expansion ^4.0.2
+balanced-match,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.0.4,4.0.4,5.0.2,Resolver constraints from brace-expansion ^4.0.2
+balanced-match,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2 / 4.0.4,1.0.2 / 4.0.4,5.0.2,"Resolver constraints from brace-expansion ^1.0.0, brace-expansion ^4.0.2"
+balanced-match,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.4,4.0.4,5.0.2,Resolver constraints from brace-expansion ^4.0.2
+balanced-match,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2 / 4.0.4,1.0.2 / 4.0.4,5.0.2,"Resolver constraints from brace-expansion ^1.0.0, brace-expansion ^4.0.2"
+balanced-match,docs/website/package-lock.json,4.0.4,4.0.4,5.0.2,Resolver constraints from brace-expansion ^4.0.2
+balanced-match,js/bun.lock,4.0.4,4.0.4,5.0.2,Resolver constraints from brace-expansion ^4.0.2
+balanced-match,js/package-lock.json,4.0.4,4.0.4,5.0.2,Resolver constraints from brace-expansion ^4.0.2
+balanced-match,kotlin/kotlin-js-store/yarn.lock,4.0.4,4.0.4,5.0.2,Resolver constraints from balanced-match@^4.0.2
+bare-buffer,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.7.3,3.7.4,3.7.4,Current
+bare-buffer,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.7.3,3.7.4,3.7.4,Current
+bare-events,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.9.2,2.10.3,2.10.3,Current
+bare-events,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.9.2,2.10.3,2.10.3,Current
+bare-fs,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,4.8.7,4.10.0,4.10.0,Current
+bare-fs,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,4.8.7,4.10.0,4.10.0,Current
+bare-path,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.1.3,3.1.3,3.1.3,Current
+bare-path,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.1.3,3.1.3,3.1.3,Current
+bare-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.13.4,2.13.4,2.13.4,Current
+bare-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.13.4,2.13.4,2.13.4,Current
+bare-url,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.5.8,2.7.0,2.7.0,Current
+bare-url,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.5.8,2.7.0,2.7.0,Current
+base64-js,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.5.1,1.5.1,1.5.1,Current
+base64-js,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.5.1,1.5.1,1.5.1,Current
+before-after-hook,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+before-after-hook,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+better-sqlite3,dev/log/issues/330/pulls/331/templates/js/package-lock.json,13.2.0,13.2.0,13.2.0,Current
+better-sqlite3,dev/log/issues/377/pulls/378/templates/js/package-lock.json,13.2.0,13.2.0,13.2.0,Current
+binary,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.3.0,,0.3.0,Removed from graph
+binary,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.3.0,,0.3.0,Removed from graph
+bottleneck,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.19.5,2.19.5,2.19.5,Current
+bottleneck,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.19.5,2.19.5,2.19.5,Current
+bplist-parser,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.5.0,0.7.0,0.9.0,Resolver constraints from browser-commander ^0.7.0
+bplist-parser,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.5.0,0.7.0,0.9.0,Resolver constraints from browser-commander ^0.7.0
+brace-expansion,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.1.0,5.1.6,5.1.6,Current
+brace-expansion,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,5.1.0,5.1.6,5.1.6,Current
+brace-expansion,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.1.8 / 5.1.0,2.1.8 / 5.1.6,5.1.6,"Resolver constraints from minimatch ^2.0.1, minimatch ^5.1.6"
+brace-expansion,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.1.0,5.1.6,5.1.6,Current
+brace-expansion,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.1.8 / 5.1.0,2.1.8 / 5.1.6,5.1.6,"Resolver constraints from minimatch ^2.0.1, minimatch ^5.1.6"
+brace-expansion,docs/website/package-lock.json,5.1.0,5.1.6,5.1.6,Current
+brace-expansion,js/bun.lock,5.1.0,5.1.6,5.1.6,Current
+brace-expansion,js/package-lock.json,5.1.0,5.1.6,5.1.6,Current
+brace-expansion,kotlin/kotlin-js-store/yarn.lock,5.0.13,5.1.6,5.1.6,Current
+browser-commander,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.35.0,0.37.2,0.37.2,Current
+browser-commander,dev/log/issues/330/pulls/331/templates/js/package.json,0.35.0,0.37.2,0.37.2,Current
+browser-commander,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.35.0,0.37.2,0.37.2,Current
+browser-commander,dev/log/issues/377/pulls/378/templates/js/package.json,0.35.0,0.37.2,0.37.2,Current
+browser-stdout,kotlin/kotlin-js-store/yarn.lock,1.3.1,1.3.1,1.3.1,Current
+buffer,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.0.3,6.0.3,6.0.3,Current
+buffer,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.0.3,6.0.3,6.0.3,Current
+buffer-crc32,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.0,1.0.0,1.0.0,Current
+buffer-crc32,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.0,1.0.0,1.0.0,Current
+buffer-from,kotlin/kotlin-js-store/yarn.lock,1.1.2,1.1.2,1.1.2,Current
+buffers,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.1.1,,0.1.1,Removed from graph
+buffers,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.1.1,,0.1.1,Removed from graph
+bun-types,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.4.5,1.5.0,1.5.0,Current
+bun-types,js/bun.lock,1.4.5,1.5.0,1.5.0,Current
+bun-types,js/package-lock.json,1.4.5,1.5.0,1.5.0,Current
+bun-types,js/package.json,^1.4.5,^1.5.0,1.5.0,Current
+cac,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.1.1,7.1.1,7.1.1,Current
+cac,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.1.1,7.1.1,7.1.1,Current
+cacheable,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.5.0,2.6.0,2.6.0,Current
+cacheable,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.5.0,2.6.0,2.6.0,Current
+cacheable,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.5.0,2.6.0,2.6.0,Current
+cacheable,docs/website/package-lock.json,2.5.0,2.6.0,2.6.0,Current
+cacheable,js/bun.lock,2.5.0,2.6.0,2.6.0,Current
+cacheable,js/package-lock.json,2.5.0,2.6.0,2.6.0,Current
+call-bind,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.9,,1.0.9,Removed from graph
+call-bind,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.9,,1.0.9,Removed from graph
+call-bind-apply-helpers,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+call-bind-apply-helpers,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+call-bound,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.4,,1.0.4,Removed from graph
+call-bound,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.4,,1.0.4,Removed from graph
+chainsaw,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.1.0,,0.1.0,Removed from graph
+chainsaw,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.1.0,,0.1.0,Removed from graph
+chokidar,kotlin/kotlin-js-store/yarn.lock,5.0.0,5.0.0,6.0.1,Resolver constraints from chokidar@^5.0.0
+cliui,dev/log/issues/330/pulls/331/templates/js/package-lock.json,9.0.1,9.0.1,9.0.1,Current
+cliui,dev/log/issues/377/pulls/378/templates/js/package-lock.json,9.0.1,9.0.1,9.0.1,Current
+command-stream,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.6.0 / 3.0.0,3.4.0 / 4.0.2,4.0.2,Resolver constraints from browser-commander ^3.1.0
+command-stream,dev/log/issues/330/pulls/331/templates/js/package.json,^3.0.0,^4.0.2,4.0.2,Current
+command-stream,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.6.0 / 3.0.0,3.4.0 / 4.0.2,4.0.2,Resolver constraints from browser-commander ^3.1.0
+command-stream,dev/log/issues/377/pulls/378/templates/js/package.json,3.0.0,4.0.2,4.0.2,Current
+commander,dev/log/issues/330/pulls/331/templates/js/package-lock.json,14.0.3,14.0.3,15.1.0,Resolver constraints from peggy ^14.0.3
+commander,dev/log/issues/377/pulls/378/templates/js/package-lock.json,14.0.3,14.0.3,15.1.0,Resolver constraints from peggy ^14.0.3
+commander,js/bun.lock,14.0.3,14.0.3,15.1.0,Resolver constraints from peggy ^14.0.3
+commander,js/package-lock.json,14.0.3,14.0.3,15.1.0,Resolver constraints from peggy ^14.0.3
+compress-commons,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.0.2,6.0.2,7.0.1,Resolver constraints from zip-stream ^6.0.2
+compress-commons,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.0.2,6.0.2,7.0.1,Resolver constraints from zip-stream ^6.0.2
+content-type,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.1.1,3.1.1,3.1.1,Current
+content-type,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.1.1,3.1.1,3.1.1,Current
+core-util-is,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.3,1.0.3,1.0.3,Current
+core-util-is,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.3,1.0.3,1.0.3,Current
+crc-32,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.2,1.2.2,1.2.2,Current
+crc-32,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.2,1.2.2,1.2.2,Current
+crc32-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.0.0,6.0.0,7.0.1,Resolver constraints from compress-commons ^6.0.0
+crc32-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.0.0,6.0.0,7.0.1,Resolver constraints from compress-commons ^6.0.0
+cross-spawn,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.1.2,7.1.2 / 8.0.0,8.0.0,"Resolver constraints from command-stream ^7.1.2, command-stream ^8.0.0, eslint ^7.0.6"
+cross-spawn,dev/log/issues/330/pulls/331/templates/js/package.json,^7.1.2,,8.0.0,Removed from graph
+cross-spawn,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.1.2,7.1.2,8.0.0,Resolver constraints from eslint ^7.0.6
+cross-spawn,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.1.2,7.1.2 / 8.0.0,8.0.0,"Resolver constraints from command-stream ^7.1.2, command-stream ^8.0.0, eslint ^7.0.6"
+cross-spawn,dev/log/issues/377/pulls/378/templates/js/package.json,^7.1.2,,8.0.0,Removed from graph
+cross-spawn,docs/website/package-lock.json,7.1.2,7.1.2,8.0.0,Resolver constraints from eslint ^7.0.6
+cross-spawn,js/bun.lock,7.1.2,7.1.2,8.0.0,Resolver constraints from eslint ^7.0.6
+cross-spawn,js/package-lock.json,7.1.2,7.1.2,8.0.0,Resolver constraints from eslint ^7.0.6
+csv-parse,benchmarks/tools/package-lock.json,7.0.3,7.0.3,7.0.3,Current
+csv-parse,benchmarks/tools/package.json,^7.0.3,^7.0.3,7.0.3,Current
+csv-parse,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.0.3,7.0.3,7.0.3,Current
+csv-parse,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.0.3,7.0.3,7.0.3,Current
+data-view-buffer,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+data-view-buffer,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+data-view-byte-length,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+data-view-byte-length,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+data-view-byte-offset,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,,1.0.1,Removed from graph
+data-view-byte-offset,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,,1.0.1,Removed from graph
+debug,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.4.3,4.4.3,4.4.3,Current
+debug,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.4.3,4.4.3,4.4.3,Current
+debug,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,4.4.3,4.4.3,4.4.3,Current
+debug,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.4.3,4.4.3,4.4.3,Current
+debug,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,4.4.3,4.4.3,4.4.3,Current
+debug,docs/website/package-lock.json,4.4.3,4.4.3,4.4.3,Current
+debug,js/bun.lock,4.4.3,4.4.3,4.4.3,Current
+debug,js/package-lock.json,4.4.3,4.4.3,4.4.3,Current
+debug,kotlin/kotlin-js-store/yarn.lock,4.4.3,4.4.3,4.4.3,Current
+deep-is,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+deep-is,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+deep-is,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+deep-is,docs/website/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+deep-is,js/bun.lock,0.1.4,0.1.4,0.1.4,Current
+deep-is,js/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+define-data-property,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.4,,1.1.4,Removed from graph
+define-data-property,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.4,,1.1.4,Removed from graph
+define-properties,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.1,,1.2.1,Removed from graph
+define-properties,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.1,,1.2.1,Removed from graph
+detect-libc,docs/website/package-lock.json,2.1.2,2.1.2,2.1.2,Current
+diff,kotlin/kotlin-js-store/yarn.lock,9.0.0,9.0.0,10.0.1,Resolver constraints from diff@^9.0.0
+dunder-proto,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,,1.0.1,Removed from graph
+dunder-proto,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,,1.0.1,Removed from graph
+emoji-regex,dev/log/issues/330/pulls/331/templates/js/package-lock.json,10.6.0,10.6.0,11.0.0,Resolver constraints from string-width ^10.3.0
+emoji-regex,dev/log/issues/377/pulls/378/templates/js/package-lock.json,10.6.0,10.6.0,11.0.0,Resolver constraints from string-width ^10.3.0
+es-abstract,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.24.2,,1.24.2,Removed from graph
+es-abstract,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.24.2,,1.24.2,Removed from graph
+es-abstract-get,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.0,,1.0.0,Removed from graph
+es-abstract-get,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.0,,1.0.0,Removed from graph
+es-define-property,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,,1.0.1,Removed from graph
+es-define-property,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,,1.0.1,Removed from graph
+es-errors,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.3.0,,1.3.0,Removed from graph
+es-errors,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.3.0,,1.3.0,Removed from graph
+es-object-atoms,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.2,,1.1.2,Removed from graph
+es-object-atoms,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.2,,1.1.2,Removed from graph
+es-set-tostringtag,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.1.0,,2.1.0,Removed from graph
+es-set-tostringtag,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.1.0,,2.1.0,Removed from graph
+es-to-primitive,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.3.4,,1.3.4,Removed from graph
+es-to-primitive,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.3.4,,1.3.4,Removed from graph
+escalade,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.2.0,3.2.0,3.2.0,Current
+escalade,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.2.0,3.2.0,3.2.0,Current
+escape-string-regexp,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from eslint ^4.0.0
+escape-string-regexp,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from eslint ^4.0.0
+escape-string-regexp,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from eslint ^4.0.0
+escape-string-regexp,docs/website/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from eslint ^4.0.0
+escape-string-regexp,js/bun.lock,4.0.0,4.0.0,5.0.0,Resolver constraints from eslint ^4.0.0
+escape-string-regexp,js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from eslint ^4.0.0
+eslint,dev/log/issues/330/pulls/331/templates/js/package-lock.json,10.15.0,10.17.0,10.17.0,Current
+eslint,dev/log/issues/330/pulls/331/templates/js/package.json,^10.15.0,^10.17.0,10.17.0,Current
+eslint,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,10.15.0,10.17.0,10.17.0,Current
+eslint,dev/log/issues/377/pulls/378/templates/csharp/package.json,^10.15.0,^10.17.0,10.17.0,Current
+eslint,dev/log/issues/377/pulls/378/templates/js/package-lock.json,10.15.0,10.17.0,10.17.0,Current
+eslint,dev/log/issues/377/pulls/378/templates/js/package.json,^10.15.0,^10.17.0,10.17.0,Current
+eslint,docs/website/package-lock.json,10.15.0,10.17.0,10.17.0,Current
+eslint,docs/website/package.json,^10.15.0,^10.17.0,10.17.0,Current
+eslint,js/bun.lock,10.17.0,10.17.0,10.17.0,Current
+eslint,js/package-lock.json,10.15.0,10.17.0,10.17.0,Current
+eslint,js/package.json,^10.15.0,^10.17.0,10.17.0,Current
+eslint-config-prettier,dev/log/issues/330/pulls/331/templates/js/package-lock.json,10.1.8,10.2.0,10.2.0,Current
+eslint-config-prettier,dev/log/issues/330/pulls/331/templates/js/package.json,^10.1.8,^10.2.0,10.2.0,Current
+eslint-config-prettier,dev/log/issues/377/pulls/378/templates/js/package-lock.json,10.1.8,10.2.0,10.2.0,Current
+eslint-config-prettier,dev/log/issues/377/pulls/378/templates/js/package.json,^10.1.8,^10.2.0,10.2.0,Current
+eslint-plugin-prettier,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.5.7,5.5.7,5.5.7,Current
+eslint-plugin-prettier,dev/log/issues/330/pulls/331/templates/js/package.json,^5.5.7,^5.5.7,5.5.7,Current
+eslint-plugin-prettier,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.5.7,5.5.7,5.5.7,Current
+eslint-plugin-prettier,dev/log/issues/377/pulls/378/templates/js/package.json,^5.5.7,^5.5.7,5.5.7,Current
+eslint-scope,dev/log/issues/330/pulls/331/templates/js/package-lock.json,9.1.2,9.1.3,9.1.3,Current
+eslint-scope,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,9.1.2,9.1.3,9.1.3,Current
+eslint-scope,dev/log/issues/377/pulls/378/templates/js/package-lock.json,9.1.2,9.1.3,9.1.3,Current
+eslint-scope,docs/website/package-lock.json,9.1.2,9.1.3,9.1.3,Current
+eslint-scope,js/bun.lock,9.1.3,9.1.3,9.1.3,Current
+eslint-scope,js/package-lock.json,9.1.2,9.1.3,9.1.3,Current
+eslint-visitor-keys,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.4.3 / 5.0.1,3.4.3 / 5.0.1,5.0.1,"Resolver constraints from @eslint-community/eslint-utils ^3.4.3, eslint ^5.0.1, espree ^5.0.1"
+eslint-visitor-keys,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.4.3 / 5.0.1,3.4.3 / 5.0.1,5.0.1,"Resolver constraints from @eslint-community/eslint-utils ^3.4.3, eslint ^5.0.1, espree ^5.0.1"
+eslint-visitor-keys,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.4.3 / 5.0.1,3.4.3 / 5.0.1,5.0.1,"Resolver constraints from @eslint-community/eslint-utils ^3.4.3, eslint ^5.0.1, espree ^5.0.1"
+eslint-visitor-keys,docs/website/package-lock.json,3.4.3 / 5.0.1,3.4.3 / 5.0.1,5.0.1,"Resolver constraints from @eslint-community/eslint-utils ^3.4.3, eslint ^5.0.1, espree ^5.0.1"
+eslint-visitor-keys,js/bun.lock,3.4.3 / 5.0.1,3.4.3 / 5.0.1,5.0.1,"Resolver constraints from @eslint-community/eslint-utils ^3.4.3, eslint ^5.0.1, espree ^5.0.1"
+eslint-visitor-keys,js/package-lock.json,3.4.3 / 5.0.1,3.4.3 / 5.0.1,5.0.1,"Resolver constraints from @eslint-community/eslint-utils ^3.4.3, eslint ^5.0.1, espree ^5.0.1"
+espree,dev/log/issues/330/pulls/331/templates/js/package-lock.json,11.2.0,11.2.0,11.2.0,Current
+espree,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,11.2.0,11.2.0,11.2.0,Current
+espree,dev/log/issues/377/pulls/378/templates/js/package-lock.json,11.2.0,11.2.0,11.2.0,Current
+espree,docs/website/package-lock.json,11.2.0,11.2.0,11.2.0,Current
+espree,js/bun.lock,11.2.0,11.2.0,11.2.0,Current
+espree,js/package-lock.json,11.2.0,11.2.0,11.2.0,Current
+esquery,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+esquery,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+esquery,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+esquery,docs/website/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+esquery,js/bun.lock,1.7.0,1.7.0,1.7.0,Current
+esquery,js/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+esrecurse,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.3.0,,4.3.0,Removed from graph
+esrecurse,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.3.0,,4.3.0,Removed from graph
+esrecurse,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.3.0,,4.3.0,Removed from graph
+esrecurse,docs/website/package-lock.json,4.3.0,,4.3.0,Removed from graph
+esrecurse,js/package-lock.json,4.3.0,,4.3.0,Removed from graph
+estraverse,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.3.0,5.3.0,5.3.0,Current
+estraverse,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,5.3.0,5.3.0,5.3.0,Current
+estraverse,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.3.0,5.3.0,5.3.0,Current
+estraverse,docs/website/package-lock.json,5.3.0,5.3.0,5.3.0,Current
+estraverse,js/bun.lock,5.3.0,5.3.0,5.3.0,Current
+estraverse,js/package-lock.json,5.3.0,5.3.0,5.3.0,Current
+esutils,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.3,2.0.3,2.0.3,Current
+esutils,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.0.3,2.0.3,2.0.3,Current
+esutils,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.3,2.0.3,2.0.3,Current
+esutils,docs/website/package-lock.json,2.0.3,2.0.3,2.0.3,Current
+esutils,js/bun.lock,2.0.3,2.0.3,2.0.3,Current
+esutils,js/package-lock.json,2.0.3,2.0.3,2.0.3,Current
+event-target-shim,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,5.0.1,5.0.1,6.0.2,Resolver constraints from abort-controller ^5.0.0
+event-target-shim,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,5.0.1,5.0.1,6.0.2,Resolver constraints from abort-controller ^5.0.0
+events,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.3.0,3.3.0,3.3.0,Current
+events,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.3.0,3.3.0,3.3.0,Current
+events-universal,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+events-universal,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+execa,dev/log/issues/330/pulls/331/templates/js/package-lock.json,10.2.1,10.2.1,10.2.1,Current
+execa,dev/log/issues/377/pulls/378/templates/js/package-lock.json,10.2.1,10.2.1,10.2.1,Current
+fast-deep-equal,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.1.3,3.1.5,3.1.5,Current
+fast-deep-equal,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.1.3,3.1.5,3.1.5,Current
+fast-deep-equal,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.1.3,3.1.5,3.1.5,Current
+fast-deep-equal,docs/website/package-lock.json,3.1.3,3.1.5,3.1.5,Current
+fast-deep-equal,js/bun.lock,3.1.3,3.1.5,3.1.5,Current
+fast-deep-equal,js/package-lock.json,3.1.3,3.1.5,3.1.5,Current
+fast-diff,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.3.0,1.3.0,1.3.0,Current
+fast-diff,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.3.0,1.3.0,1.3.0,Current
+fast-fifo,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.3.2,1.3.2,1.3.2,Current
+fast-fifo,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.3.2,1.3.2,1.3.2,Current
+fast-json-stable-stringify,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+fast-json-stable-stringify,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+fast-json-stable-stringify,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+fast-json-stable-stringify,docs/website/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+fast-json-stable-stringify,js/bun.lock,2.1.0,2.1.0,2.1.0,Current
+fast-json-stable-stringify,js/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+fast-levenshtein,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.6,2.0.6,3.0.0,Resolver constraints from optionator ^2.0.6
+fast-levenshtein,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.0.6,2.0.6,3.0.0,Resolver constraints from optionator ^2.0.6
+fast-levenshtein,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.6,2.0.6,3.0.0,Resolver constraints from optionator ^2.0.6
+fast-levenshtein,docs/website/package-lock.json,2.0.6,2.0.6,3.0.0,Resolver constraints from optionator ^2.0.6
+fast-levenshtein,js/bun.lock,2.0.6,2.0.6,3.0.0,Resolver constraints from optionator ^2.0.6
+fast-levenshtein,js/package-lock.json,2.0.6,2.0.6,3.0.0,Resolver constraints from optionator ^2.0.6
+fast-string-truncated-width,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.0.3,3.0.3,3.0.3,Current
+fast-string-truncated-width,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.0.3,3.0.3,3.0.3,Current
+fast-string-width,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.0.2,3.0.2,3.0.2,Current
+fast-string-width,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.0.2,3.0.2,3.0.2,Current
+fast-wrap-ansi,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.2.2,0.2.4,0.2.4,Current
+fast-wrap-ansi,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.2.2,0.2.4,0.2.4,Current
+fast-xml-builder,benchmarks/tools/package-lock.json,1.3.2,1.3.4,1.3.4,Current
+fast-xml-builder,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.3.2,1.3.4,1.3.4,Current
+fast-xml-builder,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.3.2,1.3.4,1.3.4,Current
+fast-xml-parser,benchmarks/tools/package-lock.json,5.12.1,5.12.2,5.12.2,Current
+fast-xml-parser,benchmarks/tools/package.json,^5.12.1,^5.12.2,5.12.2,Current
+fast-xml-parser,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,5.12.1,5.12.2,5.12.2,Current
+fast-xml-parser,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,5.12.1,5.12.2,5.12.2,Current
+fdir,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.5.0,6.5.0,6.5.0,Current
+fdir,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.5.0,6.5.0,6.5.0,Current
+fdir,docs/website/package-lock.json,6.5.0,6.5.0,6.5.0,Current
+figures,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.1.0,6.1.0,6.1.0,Current
+figures,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.1.0,6.1.0,6.1.0,Current
+file-entry-cache,dev/log/issues/330/pulls/331/templates/js/package-lock.json,11.1.5,11.1.7,11.1.7,Current
+file-entry-cache,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,11.1.5,11.1.7,11.1.7,Current
+file-entry-cache,dev/log/issues/377/pulls/378/templates/js/package-lock.json,11.1.5,11.1.7,11.1.7,Current
+file-entry-cache,docs/website/package-lock.json,11.1.5,11.1.7,11.1.7,Current
+file-entry-cache,js/bun.lock,11.1.5,11.1.7,11.1.7,Current
+file-entry-cache,js/package-lock.json,11.1.5,11.1.7,11.1.7,Current
+find-up,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.0.0,5.0.0,8.0.0,Resolver constraints from eslint ^5.0.0
+find-up,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,5.0.0,5.0.0,8.0.0,Resolver constraints from eslint ^5.0.0
+find-up,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.0.0,5.0.0,8.0.0,Resolver constraints from eslint ^5.0.0
+find-up,docs/website/package-lock.json,5.0.0,5.0.0,8.0.0,Resolver constraints from eslint ^5.0.0
+find-up,js/bun.lock,5.0.0,5.0.0,8.0.0,Resolver constraints from eslint ^5.0.0
+find-up,js/package-lock.json,5.0.0,5.0.0,8.0.0,Resolver constraints from eslint ^5.0.0
+find-up-simple,kotlin/kotlin-js-store/yarn.lock,1.0.1,1.0.1,1.0.1,Current
+flat-cache,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.1.23,6.1.25,6.1.25,Current
+flat-cache,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,6.1.23,6.1.25,6.1.25,Current
+flat-cache,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.1.23,6.1.25,6.1.25,Current
+flat-cache,docs/website/package-lock.json,6.1.23,6.1.25,6.1.25,Current
+flat-cache,js/bun.lock,6.1.23,6.1.25,6.1.25,Current
+flat-cache,js/package-lock.json,6.1.23,6.1.25,6.1.25,Current
+flatbuffers,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,25.9.23,25.9.23,25.9.23,Current
+flatbuffers,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,25.9.23,25.9.23,25.9.23,Current
+flatted,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.4.4,3.6.1,3.6.1,Current
+flatted,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.4.4,3.6.1,3.6.1,Current
+flatted,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.4.4,3.6.1,3.6.1,Current
+flatted,docs/website/package-lock.json,3.4.4,3.6.1,3.6.1,Current
+flatted,js/bun.lock,3.4.4,3.6.1,3.6.1,Current
+flatted,js/package-lock.json,3.4.4,3.6.1,3.6.1,Current
+for-each,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.3.5,,0.3.5,Removed from graph
+for-each,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.3.5,,0.3.5,Removed from graph
+fsevents,docs/website/package-lock.json,2.3.3,2.3.3,2.3.3,Current
+function-bind,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.2,,1.1.2,Removed from graph
+function-bind,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.2,,1.1.2,Removed from graph
+function.prototype.name,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.0,,1.2.0,Removed from graph
+function.prototype.name,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.0,,1.2.0,Removed from graph
+functions-have-names,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.3,,1.2.3,Removed from graph
+functions-have-names,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.3,,1.2.3,Removed from graph
+generator-function,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.1,,2.0.1,Removed from graph
+generator-function,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.1,,2.0.1,Removed from graph
+get-caller-file,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.5,2.0.5,2.0.5,Current
+get-caller-file,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.5,2.0.5,2.0.5,Current
+get-east-asian-width,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+get-east-asian-width,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.7.0,1.7.0,1.7.0,Current
+get-intrinsic,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.3.0,,1.3.0,Removed from graph
+get-intrinsic,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.3.0,,1.3.0,Removed from graph
+get-proto,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,,1.0.1,Removed from graph
+get-proto,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,,1.0.1,Removed from graph
+get-stream,dev/log/issues/330/pulls/331/templates/js/package-lock.json,9.0.1,9.0.1,9.0.1,Current
+get-stream,dev/log/issues/377/pulls/378/templates/js/package-lock.json,9.0.1,9.0.1,9.0.1,Current
+get-symbol-description,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+get-symbol-description,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+getenv,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.0,2.0.0,2.0.0,Current
+getenv,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.0,2.0.0,2.0.0,Current
+gifenc,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.3,1.0.3,1.0.3,Current
+gifenc,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.3,1.0.3,1.0.3,Current
+glob,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,14.0.6,15.0.15,15.0.15,Current
+glob,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,14.0.6,15.0.15,15.0.15,Current
+glob,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,14.0.6,15.0.15,15.0.15,Current
+glob,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package.json,14.0.6,15.0.15,15.0.15,Current
+glob,kotlin/kotlin-js-store/yarn.lock,14.0.6,15.0.15,15.0.15,Current
+glob-parent,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.0.2,6.0.2,7.0.0,Resolver constraints from eslint ^6.0.2
+glob-parent,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,6.0.2,6.0.2,7.0.0,Resolver constraints from eslint ^6.0.2
+glob-parent,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.0.0,7.0.0,7.0.0,Current
+glob-parent,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,7.0.0,7.0.0,7.0.0,Current
+glob-parent,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.0.2,6.0.2,7.0.0,Resolver constraints from eslint ^6.0.2
+glob-parent,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.0.0,7.0.0,7.0.0,Current
+glob-parent,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package.json,7.0.0,7.0.0,7.0.0,Current
+glob-parent,docs/website/package-lock.json,6.0.2,6.0.2,7.0.0,Resolver constraints from eslint ^6.0.2
+glob-parent,js/bun.lock,6.0.2,6.0.2,7.0.0,Resolver constraints from eslint ^6.0.2
+glob-parent,js/package-lock.json,6.0.2,6.0.2,7.0.0,Resolver constraints from eslint ^6.0.2
+globals,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,17.14.0,17.15.1,17.15.1,Current
+globals,dev/log/issues/377/pulls/378/templates/csharp/package.json,17.14.0,17.15.1,17.15.1,Current
+globalthis,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.4,,1.0.4,Removed from graph
+globalthis,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.4,,1.0.4,Removed from graph
+gopd,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.0,,1.2.0,Removed from graph
+gopd,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.0,,1.2.0,Removed from graph
+gpt-tokenizer,benchmarks/js/package-lock.json,4.1.2,4.1.2,4.1.2,Current
+gpt-tokenizer,benchmarks/js/package.json,^4.1.2,^4.1.2,4.1.2,Current
+graceful-fs,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,4.2.12,4.2.12,4.2.12,Current
+graceful-fs,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,4.2.12,4.2.12,4.2.12,Current
+has-bigints,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+has-bigints,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+has-flag,kotlin/kotlin-js-store/yarn.lock,4.0.0,4.0.0,5.0.1,Resolver constraints from has-flag@^4.0.0
+has-property-descriptors,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+has-property-descriptors,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+has-proto,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.0,,1.2.0,Removed from graph
+has-proto,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.0,,1.2.0,Removed from graph
+has-symbols,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+has-symbols,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+has-tostringtag,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+has-tostringtag,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+hashery,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.5.1,1.5.1 / 3.0.6,4.0.0,"Resolver constraints from @cacheable/utils ^3.0.2, @keyv/bigmap ^1.4.0"
+hashery,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.5.1,1.5.1 / 3.0.6,4.0.0,"Resolver constraints from @cacheable/utils ^3.0.2, @keyv/bigmap ^1.4.0"
+hashery,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.5.1,1.5.1 / 3.0.6,4.0.0,"Resolver constraints from @cacheable/utils ^3.0.2, @keyv/bigmap ^1.4.0"
+hashery,docs/website/package-lock.json,1.5.1,1.5.1 / 3.0.6,4.0.0,"Resolver constraints from @cacheable/utils ^3.0.2, @keyv/bigmap ^1.4.0"
+hashery,js/bun.lock,1.5.1,1.5.1 / 3.0.6,4.0.0,"Resolver constraints from @cacheable/utils ^3.0.2, @keyv/bigmap ^1.4.0"
+hashery,js/package-lock.json,1.5.1,1.5.1 / 3.0.6,4.0.0,"Resolver constraints from @cacheable/utils ^3.0.2, @keyv/bigmap ^1.4.0"
+hasown,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.4,,2.0.4,Removed from graph
+hasown,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.4,,2.0.4,Removed from graph
+hookified,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.15.1 / 2.2.0,1.15.1 / 3.3.1,3.3.1,"Resolver constraints from @cacheable/memory ^3.0.4, @keyv/bigmap ^1.15.0, cacheable ^3.0.4, flat-cache ^3.0.4, hashery ^1.15.0, hashery ^3.1.0, qified ^3.3.0"
+hookified,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.15.1 / 2.2.0,1.15.1 / 3.3.1,3.3.1,"Resolver constraints from @cacheable/memory ^3.0.4, @keyv/bigmap ^1.15.0, cacheable ^3.0.4, flat-cache ^3.0.4, hashery ^1.15.0, hashery ^3.1.0, qified ^3.3.0"
+hookified,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.15.1 / 2.2.0,1.15.1 / 3.3.1,3.3.1,"Resolver constraints from @cacheable/memory ^3.0.4, @keyv/bigmap ^1.15.0, cacheable ^3.0.4, flat-cache ^3.0.4, hashery ^1.15.0, hashery ^3.1.0, qified ^3.3.0"
+hookified,docs/website/package-lock.json,1.15.1 / 2.2.0,1.15.1 / 3.3.1,3.3.1,"Resolver constraints from @cacheable/memory ^3.0.4, @keyv/bigmap ^1.15.0, cacheable ^3.0.4, flat-cache ^3.0.4, hashery ^1.15.0, hashery ^3.1.0, qified ^3.3.0"
+hookified,js/bun.lock,1.15.1 / 2.2.0,1.15.1 / 3.3.1,3.3.1,"Resolver constraints from @cacheable/memory ^3.0.4, @keyv/bigmap ^1.15.0, @keyv/bigmap/hashery ^1.15.0, cacheable ^3.0.4, flat-cache ^3.0.4, hashery ^3.1.0, qified ^3.3.0"
+hookified,js/package-lock.json,1.15.1 / 2.2.0,1.15.1 / 3.3.1,3.3.1,"Resolver constraints from @cacheable/memory ^3.0.4, @keyv/bigmap ^1.15.0, cacheable ^3.0.4, flat-cache ^3.0.4, hashery ^1.15.0, hashery ^3.1.0, qified ^3.3.0"
+http-proxy-agent,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.0.2,7.0.2,9.1.1,Resolver constraints from @typespec/ts-http-runtime ^7.0.0
+http-proxy-agent,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.0.2,7.0.2,9.1.1,Resolver constraints from @typespec/ts-http-runtime ^7.0.0
+https-proxy-agent,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.0.6,7.0.6,9.1.1,Resolver constraints from @typespec/ts-http-runtime ^7.0.0
+https-proxy-agent,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.0.6,7.0.6,9.1.1,Resolver constraints from @typespec/ts-http-runtime ^7.0.0
+human-id,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.2.2,4.2.2,4.2.2,Current
+human-id,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.2.2,4.2.2,4.2.2,Current
+human-signals,dev/log/issues/330/pulls/331/templates/js/package-lock.json,8.0.1,8.0.1,8.0.1,Current
+human-signals,dev/log/issues/377/pulls/378/templates/js/package-lock.json,8.0.1,8.0.1,8.0.1,Current
+husky,dev/log/issues/330/pulls/331/templates/js/package-lock.json,9.1.7,9.1.7,9.1.7,Current
+husky,dev/log/issues/330/pulls/331/templates/js/package.json,^9.1.7,^9.1.7,9.1.7,Current
+husky,dev/log/issues/377/pulls/378/templates/js/package-lock.json,9.1.7,9.1.7,9.1.7,Current
+husky,dev/log/issues/377/pulls/378/templates/js/package.json,^9.1.7,^9.1.7,9.1.7,Current
+ieee754,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+ieee754,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+ignore,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.3.2,5.3.2,7.0.18,Resolver constraints from eslint ^5.2.0
+ignore,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,5.3.2,5.3.2,7.0.18,Resolver constraints from eslint ^5.2.0
+ignore,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.3.2,5.3.2,7.0.18,Resolver constraints from eslint ^5.2.0
+ignore,docs/website/package-lock.json,5.3.2,5.3.2,7.0.18,Resolver constraints from eslint ^5.2.0
+ignore,js/bun.lock,5.3.2,5.3.2,7.0.18,Resolver constraints from eslint ^5.2.0
+ignore,js/package-lock.json,5.3.2,5.3.2,7.0.18,Resolver constraints from eslint ^5.2.0
+import-meta-resolve,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.2.0,4.2.0,4.2.0,Current
+import-meta-resolve,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.2.0,4.2.0,4.2.0,Current
+imurmurhash,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+imurmurhash,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+imurmurhash,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+imurmurhash,docs/website/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+imurmurhash,js/bun.lock,0.1.4,0.1.4,0.1.4,Current
+imurmurhash,js/package-lock.json,0.1.4,0.1.4,0.1.4,Current
+inherits,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.4,2.0.4,2.0.4,Current
+inherits,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.4,2.0.4,2.0.4,Current
+internal-slot,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+internal-slot,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+is-array-buffer,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.5,,3.0.5,Removed from graph
+is-array-buffer,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.5,,3.0.5,Removed from graph
+is-async-function,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.1.1,,2.1.1,Removed from graph
+is-async-function,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.1.1,,2.1.1,Removed from graph
+is-bigint,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+is-bigint,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+is-boolean-object,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.2,,1.2.2,Removed from graph
+is-boolean-object,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.2,,1.2.2,Removed from graph
+is-callable,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.7,,1.2.7,Removed from graph
+is-callable,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.7,,1.2.7,Removed from graph
+is-data-view,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.3,Removed from graph
+is-data-view,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.3,Removed from graph
+is-date-object,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+is-date-object,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+is-document.all,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.0,,1.0.0,Removed from graph
+is-document.all,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.0,,1.0.0,Removed from graph
+is-extglob,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.1.1,2.1.1,2.1.1,Current
+is-extglob,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.1.1,2.1.1,2.1.1,Current
+is-extglob,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.1.1,2.1.1,2.1.1,Current
+is-extglob,docs/website/package-lock.json,2.1.1,2.1.1,2.1.1,Current
+is-extglob,js/bun.lock,2.1.1,2.1.1,2.1.1,Current
+is-extglob,js/package-lock.json,2.1.1,2.1.1,2.1.1,Current
+is-finalizationregistry,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-finalizationregistry,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-generator-function,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.2,,1.1.2,Removed from graph
+is-generator-function,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.2,,1.1.2,Removed from graph
+is-glob,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.3,4.0.3,4.0.3,Current
+is-glob,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.0.3,4.0.3,4.0.3,Current
+is-glob,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.3,4.0.3,4.0.3,Current
+is-glob,docs/website/package-lock.json,4.0.3,4.0.3,4.0.3,Current
+is-glob,js/bun.lock,4.0.3,4.0.3,4.0.3,Current
+is-glob,js/package-lock.json,4.0.3,4.0.3,4.0.3,Current
+is-map,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.3,,2.0.3,Removed from graph
+is-map,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.3,,2.0.3,Removed from graph
+is-negative-zero,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.3,,2.0.3,Removed from graph
+is-negative-zero,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.3,,2.0.3,Removed from graph
+is-number-object,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-number-object,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-path-inside,kotlin/kotlin-js-store/yarn.lock,4.0.0,4.0.0,4.0.0,Current
+is-plain-obj,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.1.0,4.1.0,4.1.0,Current
+is-plain-obj,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.1.0,4.1.0,4.1.0,Current
+is-regex,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.1,,1.2.1,Removed from graph
+is-regex,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.1,,1.2.1,Removed from graph
+is-set,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.3,,2.0.3,Removed from graph
+is-set,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.3,,2.0.3,Removed from graph
+is-shared-array-buffer,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.4,,1.0.4,Removed from graph
+is-shared-array-buffer,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.4,,1.0.4,Removed from graph
+is-stream,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.1,4.0.1,4.0.1,Current
+is-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.1,2.0.1,4.0.1,"Resolver constraints from archiver-utils ^2.0.1, compress-commons ^2.0.1"
+is-stream,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.1,4.0.1,4.0.1,Current
+is-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.1,2.0.1,4.0.1,"Resolver constraints from archiver-utils ^2.0.1, compress-commons ^2.0.1"
+is-string,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-string,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-symbol,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-symbol,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-typed-array,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.15,,1.1.15,Removed from graph
+is-typed-array,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.15,,1.1.15,Removed from graph
+is-unicode-supported,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+is-unicode-supported,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+is-unicode-supported,kotlin/kotlin-js-store/yarn.lock,0.1.0,0.1.0,2.1.0,Resolver constraints from is-unicode-supported@^0.1.0
+is-unsafe,benchmarks/tools/package-lock.json,2.0.3,2.0.4,2.0.4,Current
+is-unsafe,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.3,2.0.4,2.0.4,Current
+is-unsafe,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.3,2.0.4,2.0.4,Current
+is-weakmap,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.2,,2.0.2,Removed from graph
+is-weakmap,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.2,,2.0.2,Removed from graph
+is-weakref,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-weakref,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+is-weakset,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.4,,2.0.4,Removed from graph
+is-weakset,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.4,,2.0.4,Removed from graph
+isarray,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.0 / 2.0.5,1.0.0,2.0.5,Resolver constraints from readable-stream ~1.0.0
+isarray,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.0 / 2.0.5,1.0.0,2.0.5,Resolver constraints from readable-stream ~1.0.0
+isexe,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.0,2.0.0,4.0.0,Resolver constraints from which ^2.0.0
+isexe,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.0.0,2.0.0,4.0.0,Resolver constraints from which ^2.0.0
+isexe,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.0,2.0.0,4.0.0,Resolver constraints from which ^2.0.0
+isexe,docs/website/package-lock.json,2.0.0,2.0.0,4.0.0,Resolver constraints from which ^2.0.0
+isexe,js/bun.lock,2.0.0,2.0.0,4.0.0,Resolver constraints from which ^2.0.0
+isexe,js/package-lock.json,2.0.0,2.0.0,4.0.0,Resolver constraints from which ^2.0.0
+jju,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+jju,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+js-yaml,kotlin/kotlin-js-store/yarn.lock,5.5.0,5.6.1,5.6.1,Current
+jscpd,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd,dev/log/issues/330/pulls/331/templates/js/package.json,^5.4.3,^5.4.4,5.4.4,Current
+jscpd,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd,dev/log/issues/377/pulls/378/templates/js/package.json,^5.4.3,^5.4.4,5.4.4,Current
+jscpd-darwin-arm64,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-darwin-arm64,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-darwin-x64,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-darwin-x64,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-arm64-gnu,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-arm64-gnu,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-arm64-musl,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-arm64-musl,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-x64-gnu,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-x64-gnu,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-x64-musl,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-linux-x64-musl,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-windows-arm64-msvc,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-windows-arm64-msvc,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-windows-x64-msvc,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+jscpd-windows-x64-msvc,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.4.3,5.4.4,5.4.4,Current
+json-schema-traverse,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.4.1,0.4.1,1.0.0,Resolver constraints from ajv ^0.4.1
+json-schema-traverse,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.4.1,0.4.1,1.0.0,Resolver constraints from ajv ^0.4.1
+json-schema-traverse,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.4.1,0.4.1,1.0.0,Resolver constraints from ajv ^0.4.1
+json-schema-traverse,docs/website/package-lock.json,0.4.1,0.4.1,1.0.0,Resolver constraints from ajv ^0.4.1
+json-schema-traverse,js/bun.lock,0.4.1,0.4.1,1.0.0,Resolver constraints from ajv ^0.4.1
+json-schema-traverse,js/package-lock.json,0.4.1,0.4.1,1.0.0,Resolver constraints from ajv ^0.4.1
+json-stable-stringify-without-jsonify,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+json-stable-stringify-without-jsonify,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+json-stable-stringify-without-jsonify,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+json-stable-stringify-without-jsonify,docs/website/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+json-stable-stringify-without-jsonify,js/bun.lock,1.0.1,1.0.1,1.0.1,Current
+json-stable-stringify-without-jsonify,js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+json-with-bigint,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.5.12,3.5.14,3.5.14,Current
+json-with-bigint,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.5.12,3.5.14,3.5.14,Current
+jsonc-parser,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.3.1,3.3.1,3.3.1,Current
+jsonc-parser,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.3.1,3.3.1,3.3.1,Current
+jwt-decode,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+jwt-decode,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+keyv,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.6.0,5.6.0,6.2.0,"Resolver constraints from @cacheable/memory ^5.6.0, @cacheable/utils ^5.6.0, @keyv/bigmap ^5.6.0, cacheable ^5.6.0"
+keyv,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,5.6.0,5.6.0,6.2.0,"Resolver constraints from @cacheable/memory ^5.6.0, @cacheable/utils ^5.6.0, @keyv/bigmap ^5.6.0, cacheable ^5.6.0"
+keyv,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.6.0,5.6.0,6.2.0,"Resolver constraints from @cacheable/memory ^5.6.0, @cacheable/utils ^5.6.0, @keyv/bigmap ^5.6.0, cacheable ^5.6.0"
+keyv,docs/website/package-lock.json,5.6.0,5.6.0,6.2.0,"Resolver constraints from @cacheable/memory ^5.6.0, @cacheable/utils ^5.6.0, @keyv/bigmap ^5.6.0, cacheable ^5.6.0"
+keyv,js/bun.lock,5.6.0,5.6.0,6.2.0,"Resolver constraints from @cacheable/memory ^5.6.0, @cacheable/utils ^5.6.0, @keyv/bigmap ^5.6.0, cacheable ^5.6.0"
+keyv,js/package-lock.json,5.6.0,5.6.0,6.2.0,"Resolver constraints from @cacheable/memory ^5.6.0, @cacheable/utils ^5.6.0, @keyv/bigmap ^5.6.0, cacheable ^5.6.0"
+kotlin-web-helpers,kotlin/kotlin-js-store/yarn.lock,3.5.4,3.5.4,3.5.4,Current
+launch-editor,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.14.2,2.14.2,3.0.0,Resolver constraints from @changesets/cli ^2.14.2
+launch-editor,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.14.2,2.14.2,3.0.0,Resolver constraints from @changesets/cli ^2.14.2
+lazystream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+lazystream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+levn,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.4.1,0.4.1,0.4.1,Current
+levn,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.4.1,0.4.1,0.4.1,Current
+levn,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.4.1,0.4.1,0.4.1,Current
+levn,docs/website/package-lock.json,0.4.1,0.4.1,0.4.1,Current
+levn,js/bun.lock,0.4.1,0.4.1,0.4.1,Current
+levn,js/package-lock.json,0.4.1,0.4.1,0.4.1,Current
+lightningcss,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-android-arm64,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-darwin-arm64,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-darwin-x64,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-freebsd-x64,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-linux-arm-gnueabihf,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-linux-arm64-gnu,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-linux-arm64-musl,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-linux-x64-gnu,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-linux-x64-musl,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-win32-arm64-msvc,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+lightningcss-win32-x64-msvc,docs/website/package-lock.json,1.33.0,1.33.0,1.33.0,Current
+links-notation,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.11.2 / 0.13.0 / 0.25.2 / 0.31.8,0.11.2 / 0.13.0 / 0.31.8 / 0.33.0,0.35.0,"Resolver constraints from browser-commander ^0.31.8 || ^0.32.0 || ^0.33.0, lino-arguments ^0.31.2, lino-env ^0.11.2, meta-language 0.13.0"
+links-notation,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.11.2 / 0.13.0 / 0.25.2 / 0.31.8,0.11.2 / 0.13.0 / 0.31.8 / 0.33.0,0.35.0,"Resolver constraints from browser-commander ^0.31.8 || ^0.32.0 || ^0.33.0, lino-arguments ^0.31.2, lino-env ^0.11.2, meta-language 0.13.0"
+lino-arguments,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.4.1,0.4.1,0.4.1,Current
+lino-arguments,dev/log/issues/330/pulls/331/templates/js/package.json,^0.4.1,^0.4.1,0.4.1,Current
+lino-arguments,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.4.1,0.4.1,0.4.1,Current
+lino-arguments,dev/log/issues/377/pulls/378/templates/js/package.json,0.4.1,0.4.1,0.4.1,Current
+lino-env,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.2.8,0.2.8,0.2.8,Current
+lino-env,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.2.8,0.2.8,0.2.8,Current
+lino-objects-codec,benchmarks/tools/package-lock.json,1.1.0,1.3.2,1.3.2,Current
+lino-objects-codec,benchmarks/tools/package.json,^1.1.0,^1.3.2,1.3.2,Current
+lino-objects-codec,docs/comparison/package-lock.json,1.1.0,1.3.2,1.3.2,Current
+lino-objects-codec,docs/comparison/package.json,^1.1.0,^1.3.2,1.3.2,Current
+lino-objects-codec,docs/website/package-lock.json,1.1.0,1.3.2,1.3.2,Current
+lino-objects-codec,docs/website/package.json,^1.1.0,^1.3.2,1.3.2,Current
+lint-staged,dev/log/issues/330/pulls/331/templates/js/package-lock.json,17.6.2,17.7.1,17.7.1,Current
+lint-staged,dev/log/issues/330/pulls/331/templates/js/package.json,^17.6.2,^17.7.1,17.7.1,Current
+lint-staged,dev/log/issues/377/pulls/378/templates/js/package-lock.json,17.6.2,17.7.1,17.7.1,Current
+lint-staged,dev/log/issues/377/pulls/378/templates/js/package.json,^17.6.2,^17.7.1,17.7.1,Current
+locate-path,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.0.0,6.0.0,8.0.0,Resolver constraints from find-up ^6.0.0
+locate-path,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,6.0.0,6.0.0,8.0.0,Resolver constraints from find-up ^6.0.0
+locate-path,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.0.0,6.0.0,8.0.0,Resolver constraints from find-up ^6.0.0
+locate-path,docs/website/package-lock.json,6.0.0,6.0.0,8.0.0,Resolver constraints from find-up ^6.0.0
+locate-path,js/bun.lock,6.0.0,6.0.0,8.0.0,Resolver constraints from find-up ^6.0.0
+locate-path,js/package-lock.json,6.0.0,6.0.0,8.0.0,Resolver constraints from find-up ^6.0.0
+lodash,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,4.18.1,4.18.1,4.18.1,Current
+lodash,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,4.18.1,4.18.1,4.18.1,Current
+log-lazy,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.4,1.1.0,1.1.0,Current
+log-lazy,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.4,1.1.0,1.1.0,Current
+lru-cache,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,11.5.3,,11.6.8,Removed from graph
+lru-cache,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,11.5.3,,11.6.8,Removed from graph
+lru-cache,kotlin/kotlin-js-store/yarn.lock,11.5.3,,11.6.8,Removed from graph
+math-intrinsics,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+math-intrinsics,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+meta-language,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.46.0,0.46.0,0.46.0,Current
+meta-language,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.46.0,0.46.0,0.46.0,Current
+minimatch,dev/log/issues/330/pulls/331/templates/js/package-lock.json,11.0.13,11.0.27,11.0.27,Current
+minimatch,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,11.0.9,11.0.27,11.0.27,Current
+minimatch,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,11.0.9 / 5.1.9,11.0.27 / 5.1.9,11.0.27,"Resolver constraints from glob ^11.0.27, glob-parent 10.2.6, readdir-glob ^5.1.0"
+minimatch,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,11.0.9,11.0.27,11.0.27,Current
+minimatch,dev/log/issues/377/pulls/378/templates/js/package-lock.json,11.0.13,11.0.27,11.0.27,Current
+minimatch,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,11.0.9 / 5.1.9,11.0.27 / 5.1.9,11.0.27,"Resolver constraints from glob ^11.0.27, glob-parent 10.2.6, readdir-glob ^5.1.0"
+minimatch,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package.json,11.0.9,11.0.27,11.0.27,Current
+minimatch,docs/website/package-lock.json,11.0.9,11.0.27,11.0.27,Current
+minimatch,js/bun.lock,11.0.9,11.0.27,11.0.27,Current
+minimatch,js/package-lock.json,11.0.9,11.0.27,11.0.27,Current
+minimatch,kotlin/kotlin-js-store/yarn.lock,11.0.9,11.0.27,11.0.27,Current
+minimist,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.8,,1.2.8,Removed from graph
+minimist,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.8,,1.2.8,Removed from graph
+minipass,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.1.3,,7.1.3,Removed from graph
+minipass,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.1.3,,7.1.3,Removed from graph
+minipass,kotlin/kotlin-js-store/yarn.lock,7.1.3,,7.1.3,Removed from graph
+mkdirp,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.5.6,,3.0.1,Removed from graph
+mkdirp,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.5.6,,3.0.1,Removed from graph
+mocha,kotlin/kotlin-js-store/yarn.lock,12.0.3,12.0.3,12.0.3,Current
+ms,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.1.3,2.1.3,2.1.3,Current
+ms,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.1.3,2.1.3,2.1.3,Current
+ms,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.1.3,2.1.3,2.1.3,Current
+ms,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.1.3,2.1.3,2.1.3,Current
+ms,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.1.3,2.1.3,2.1.3,Current
+ms,docs/website/package-lock.json,2.1.3,2.1.3,2.1.3,Current
+ms,js/bun.lock,2.1.3,2.1.3,2.1.3,Current
+ms,js/package-lock.json,2.1.3,2.1.3,2.1.3,Current
+ms,kotlin/kotlin-js-store/yarn.lock,2.1.3,2.1.3,2.1.3,Current
+nanoid,docs/website/package-lock.json,3.3.20,3.3.20,6.0.2,Resolver constraints from postcss ^3.3.20
+napi-windows-process-start-time,docs/website/package-lock.json,,0.1.0,0.1.0,Current
+natural-compare,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+natural-compare,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+natural-compare,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+natural-compare,docs/website/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+natural-compare,js/bun.lock,1.4.0,1.4.0,1.4.0,Current
+natural-compare,js/package-lock.json,1.4.0,1.4.0,1.4.0,Current
+node-addon-api,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.1.1 / 8.9.2,7.1.1 / 8.9.2,8.9.2,"Resolver constraints from better-sqlite3 ^8.0.0, node-pty ^7.1.0"
+node-addon-api,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.1.1 / 8.9.2,7.1.1 / 8.9.2,8.9.2,"Resolver constraints from better-sqlite3 ^8.0.0, node-pty ^7.1.0"
+node-pty,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.1.0,1.1.0,1.1.0,Current
+node-pty,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.1.0,1.1.0,1.1.0,Current
+normalize-path,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.0,3.0.0,3.0.0,Current
+normalize-path,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.0,3.0.0,3.0.0,Current
+npm,.github/workflows/publish-js.yml,12.2.3,12.2.3,12.2.3,Current
+npm-run-path,dev/log/issues/330/pulls/331/templates/js/package-lock.json,6.0.0,6.0.0,6.0.0,Current
+npm-run-path,dev/log/issues/377/pulls/378/templates/js/package-lock.json,6.0.0,6.0.0,6.0.0,Current
+object-inspect,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.14.0,,1.14.0,Removed from graph
+object-inspect,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.14.0,,1.14.0,Removed from graph
+object-keys,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+object-keys,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+object.assign,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,4.1.7,,4.1.7,Removed from graph
+object.assign,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,4.1.7,,4.1.7,Removed from graph
+optionator,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.9.4,0.9.4,0.9.4,Current
+optionator,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.9.4,0.9.4,0.9.4,Current
+optionator,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.9.4,0.9.4,0.9.4,Current
+optionator,docs/website/package-lock.json,0.9.4,0.9.4,0.9.4,Current
+optionator,js/bun.lock,0.9.4,0.9.4,0.9.4,Current
+optionator,js/package-lock.json,0.9.4,0.9.4,0.9.4,Current
+own-keys,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+own-keys,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+p-limit,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.1.0,3.1.0,7.3.3,Resolver constraints from p-locate ^3.0.2
+p-limit,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.1.0,3.1.0,7.3.3,Resolver constraints from p-locate ^3.0.2
+p-limit,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.1.0,3.1.0,7.3.3,Resolver constraints from p-locate ^3.0.2
+p-limit,docs/website/package-lock.json,3.1.0,3.1.0,7.3.3,Resolver constraints from p-locate ^3.0.2
+p-limit,js/bun.lock,3.1.0,3.1.0,7.3.3,Resolver constraints from p-locate ^3.0.2
+p-limit,js/package-lock.json,3.1.0,3.1.0,7.3.3,Resolver constraints from p-locate ^3.0.2
+p-locate,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.0.0,5.0.0,7.0.0,Resolver constraints from locate-path ^5.0.0
+p-locate,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,5.0.0,5.0.0,7.0.0,Resolver constraints from locate-path ^5.0.0
+p-locate,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.0.0,5.0.0,7.0.0,Resolver constraints from locate-path ^5.0.0
+p-locate,docs/website/package-lock.json,5.0.0,5.0.0,7.0.0,Resolver constraints from locate-path ^5.0.0
+p-locate,js/bun.lock,5.0.0,5.0.0,7.0.0,Resolver constraints from locate-path ^5.0.0
+p-locate,js/package-lock.json,5.0.0,5.0.0,7.0.0,Resolver constraints from locate-path ^5.0.0
+package-manager-detector,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.9.0,1.10.0,1.10.0,Current
+package-manager-detector,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.9.0,1.10.0,1.10.0,Current
+pako,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.11,1.0.11,3.0.3,Resolver constraints from upng-js ^1.0.5
+pako,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.11,1.0.11,3.0.3,Resolver constraints from upng-js ^1.0.5
+parse-ms,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from pretty-ms ^4.0.0
+parse-ms,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from pretty-ms ^4.0.0
+path-exists,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from find-up ^4.0.0
+path-exists,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from find-up ^4.0.0
+path-exists,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from find-up ^4.0.0
+path-exists,docs/website/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from find-up ^4.0.0
+path-exists,js/bun.lock,4.0.0,4.0.0,5.0.0,Resolver constraints from find-up ^4.0.0
+path-exists,js/package-lock.json,4.0.0,4.0.0,5.0.0,Resolver constraints from find-up ^4.0.0
+path-expression-matcher,benchmarks/tools/package-lock.json,1.6.2,1.6.2,1.6.2,Current
+path-expression-matcher,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.6.2,1.6.2,1.6.2,Current
+path-expression-matcher,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.6.2,1.6.2,1.6.2,Current
+path-key,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.1.1 / 4.0.0,3.1.1 / 4.0.0,4.0.0,"Resolver constraints from cross-spawn ^3.1.0, cross-spawn ^4.0.0, npm-run-path ^4.0.0"
+path-key,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.1.1,3.1.1,4.0.0,Resolver constraints from cross-spawn ^3.1.0
+path-key,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.1.1 / 4.0.0,3.1.1 / 4.0.0,4.0.0,"Resolver constraints from cross-spawn ^3.1.0, cross-spawn ^4.0.0, npm-run-path ^4.0.0"
+path-key,docs/website/package-lock.json,3.1.1,3.1.1,4.0.0,Resolver constraints from cross-spawn ^3.1.0
+path-key,js/bun.lock,3.1.1,3.1.1,4.0.0,Resolver constraints from cross-spawn ^3.1.0
+path-key,js/package-lock.json,3.1.1,3.1.1,4.0.0,Resolver constraints from cross-spawn ^3.1.0
+path-scurry,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.0.0,4.1.6,4.1.6,Current
+path-scurry,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.0.0,4.1.6,4.1.6,Current
+path-scurry,kotlin/kotlin-js-store/yarn.lock,3.0.0,4.1.6,4.1.6,Current
+peggy,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.1.0,5.1.1,5.1.1,Current
+peggy,dev/log/issues/330/pulls/331/templates/js/package.json,,5.1.1,5.1.1,Current
+peggy,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.1.0,5.1.1,5.1.1,Current
+peggy,dev/log/issues/377/pulls/378/templates/js/package.json,,5.1.1,5.1.1,Current
+peggy,js/bun.lock,5.1.1,5.1.1,5.1.1,Current
+peggy,js/package-lock.json,5.1.1,5.1.1,5.1.1,Current
+peggy,js/package.json,^5.1.1,^5.1.1,5.1.1,Current
+picocolors,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+picocolors,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+picocolors,docs/website/package-lock.json,1.1.1,1.1.1,1.1.1,Current
+picocolors,kotlin/kotlin-js-store/yarn.lock,1.1.1,1.1.1,1.1.1,Current
+picomatch,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.7,4.0.7,4.0.7,Current
+picomatch,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.7,4.0.7,4.0.7,Current
+picomatch,docs/website/package-lock.json,4.0.7,4.0.7,4.0.7,Current
+playwright,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.65.1,1.66.1,1.66.1,Current
+playwright,dev/log/issues/330/pulls/331/templates/js/package.json,1.65.1,1.66.1,1.66.1,Current
+playwright,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.65.1,1.66.1,1.66.1,Current
+playwright,dev/log/issues/377/pulls/378/templates/js/package.json,1.65.1,1.66.1,1.66.1,Current
+playwright-core,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.65.1,1.66.1,1.66.1,Current
+playwright-core,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.65.1,1.66.1,1.66.1,Current
+plist,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.1.2,5.2.2,6.0.2,Resolver constraints from browser-commander ^5.1.3
+plist,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.1.2,5.2.2,6.0.2,Resolver constraints from browser-commander ^5.1.3
+possible-typed-array-names,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+possible-typed-array-names,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+postcss,docs/website/package-lock.json,8.5.33,8.5.35,8.5.35,Current
+prelude-ls,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+prelude-ls,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+prelude-ls,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+prelude-ls,docs/website/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+prelude-ls,js/bun.lock,1.2.1,1.2.1,1.2.1,Current
+prelude-ls,js/package-lock.json,1.2.1,1.2.1,1.2.1,Current
+prettier,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.10.1,3.10.3,3.10.3,Current
+prettier,dev/log/issues/330/pulls/331/templates/js/package.json,^3.10.1,^3.10.3,3.10.3,Current
+prettier,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.10.1,3.10.3,3.10.3,Current
+prettier,dev/log/issues/377/pulls/378/templates/csharp/package.json,3.10.1,3.10.3,3.10.3,Current
+prettier,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.10.1,3.10.3,3.10.3,Current
+prettier,dev/log/issues/377/pulls/378/templates/js/package.json,^3.10.1,^3.10.3,3.10.3,Current
+prettier,js/bun.lock,3.10.3,3.10.3,3.10.3,Current
+prettier,js/package-lock.json,3.10.1,3.10.3,3.10.3,Current
+prettier,js/package.json,^3.10.1,^3.10.3,3.10.3,Current
+prettier-linter-helpers,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+prettier-linter-helpers,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+pretty-ms,dev/log/issues/330/pulls/331/templates/js/package-lock.json,9.3.1,9.3.1,10.0.0,Resolver constraints from execa ^9.3.1
+pretty-ms,dev/log/issues/377/pulls/378/templates/js/package-lock.json,9.3.1,9.3.1,10.0.0,Resolver constraints from execa ^9.3.1
+process,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.11.10,0.11.10,0.11.10,Current
+process,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.11.10,0.11.10,0.11.10,Current
+process-nextick-args,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.1,2.0.1,2.0.1,Current
+process-nextick-args,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.1,2.0.1,2.0.1,Current
+punycode,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.3.1,2.3.1,2.3.1,Current
+punycode,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.3.1,2.3.1,2.3.1,Current
+punycode,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.3.1,2.3.1,2.3.1,Current
+punycode,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,2.3.1,2.3.1,2.3.1,Current
+punycode,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.3.1,2.3.1,2.3.1,Current
+punycode,docs/website/package-lock.json,2.3.1,2.3.1,2.3.1,Current
+punycode,js/bun.lock,2.3.1,2.3.1,2.3.1,Current
+punycode,js/package-lock.json,2.3.1,2.3.1,2.3.1,Current
+qified,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.10.1,0.13.4,0.13.4,Current
+qified,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.10.1,0.13.4,0.13.4,Current
+qified,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.10.1,0.13.4,0.13.4,Current
+qified,docs/website/package-lock.json,0.10.1,0.13.4,0.13.4,Current
+qified,js/bun.lock,0.10.1,0.13.4,0.13.4,Current
+qified,js/package-lock.json,0.10.1,0.13.4,0.13.4,Current
+readable-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.3.8 / 4.8.0,2.3.8 / 4.8.0,4.8.0,"Resolver constraints from archiver ^4.0.0, archiver-utils ^4.0.0, compress-commons ^4.0.0, crc32-stream ^4.0.0, lazystream ^2.0.5, zip-stream ^4.0.0"
+readable-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.3.8 / 4.8.0,2.3.8 / 4.8.0,4.8.0,"Resolver constraints from archiver ^4.0.0, archiver-utils ^4.0.0, compress-commons ^4.0.0, crc32-stream ^4.0.0, lazystream ^2.0.5, zip-stream ^4.0.0"
+readdir-glob,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.3,1.1.3,4.0.1,Resolver constraints from archiver ^1.1.2
+readdir-glob,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.3,1.1.3,4.0.1,Resolver constraints from archiver ^1.1.2
+readdirp,kotlin/kotlin-js-store/yarn.lock,5.1.1,5.1.1,5.1.1,Current
+reflect.getprototypeof,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.10,,1.0.10,Removed from graph
+reflect.getprototypeof,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.10,,1.0.10,Removed from graph
+regexp.prototype.flags,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.5.4,,1.5.4,Removed from graph
+regexp.prototype.flags,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.5.4,,1.5.4,Removed from graph
+rolldown,docs/website/package-lock.json,1.2.19,1.6.0,1.6.0,Current
+safe-array-concat,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.4,,1.1.4,Removed from graph
+safe-array-concat,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.4,,1.1.4,Removed from graph
+safe-buffer,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,5.1.2 / 5.2.1,5.1.2 / 5.2.1,5.2.1,"Resolver constraints from readable-stream ~5.1.1, string_decoder ~5.1.0, string_decoder ~5.2.0"
+safe-buffer,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,5.1.2 / 5.2.1,5.1.2 / 5.2.1,5.2.1,"Resolver constraints from readable-stream ~5.1.1, string_decoder ~5.1.0, string_decoder ~5.2.0"
+safe-push-apply,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.0,,1.0.0,Removed from graph
+safe-push-apply,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.0,,1.0.0,Removed from graph
+safe-regex-test,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+safe-regex-test,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+semver,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.8.6,7.8.6,7.8.6,Current
+semver,dev/log/issues/330/pulls/331/templates/js/package.json,^7.8.6,^7.8.6,7.8.6,Current
+semver,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.8.6,7.8.6,7.8.6,Current
+semver,dev/log/issues/377/pulls/378/templates/js/package.json,^7.8.6,^7.8.6,7.8.6,Current
+semver,js/bun.lock,7.8.6,7.8.6,7.8.6,Current
+semver,js/package-lock.json,7.8.6,7.8.6,7.8.6,Current
+serialize-javascript,kotlin/kotlin-js-store/yarn.lock,7.1.4,7.1.6,7.1.6,Current
+set-function-length,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.2,,1.2.2,Removed from graph
+set-function-length,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.2,,1.2.2,Removed from graph
+set-function-name,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.0.2,,2.0.2,Removed from graph
+set-function-name,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.0.2,,2.0.2,Removed from graph
+set-proto,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.0,,1.0.0,Removed from graph
+set-proto,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.0,,1.0.0,Removed from graph
+shebang-command,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.0,2.0.0,2.0.0,Current
+shebang-command,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.0.0,2.0.0,2.0.0,Current
+shebang-command,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.0,2.0.0,2.0.0,Current
+shebang-command,docs/website/package-lock.json,2.0.0,2.0.0,2.0.0,Current
+shebang-command,js/bun.lock,2.0.0,2.0.0,2.0.0,Current
+shebang-command,js/package-lock.json,2.0.0,2.0.0,2.0.0,Current
+shebang-regex,dev/log/issues/330/pulls/331/templates/js/package-lock.json,3.0.0,3.0.0,4.0.0,Resolver constraints from shebang-command ^3.0.0
+shebang-regex,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,3.0.0,3.0.0,4.0.0,Resolver constraints from shebang-command ^3.0.0
+shebang-regex,dev/log/issues/377/pulls/378/templates/js/package-lock.json,3.0.0,3.0.0,4.0.0,Resolver constraints from shebang-command ^3.0.0
+shebang-regex,docs/website/package-lock.json,3.0.0,3.0.0,4.0.0,Resolver constraints from shebang-command ^3.0.0
+shebang-regex,js/bun.lock,3.0.0,3.0.0,4.0.0,Resolver constraints from shebang-command ^3.0.0
+shebang-regex,js/package-lock.json,3.0.0,3.0.0,4.0.0,Resolver constraints from shebang-command ^3.0.0
+shell-quote,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.12.0,1.12.0,1.12.0,Current
+shell-quote,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.12.0,1.12.0,1.12.0,Current
+side-channel,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+side-channel,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+side-channel-list,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,,1.0.1,Removed from graph
+side-channel-list,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,,1.0.1,Removed from graph
+side-channel-map,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,,1.0.1,Removed from graph
+side-channel-map,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,,1.0.1,Removed from graph
+side-channel-weakmap,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+side-channel-weakmap,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+signal-exit,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.1.0,4.1.0,4.1.0,Current
+signal-exit,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.1.0,4.1.0,4.1.0,Current
+sisteransi,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.0,2.0.1,2.0.1,Current
+sisteransi,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.0,2.0.1,2.0.1,Current
+source-map,kotlin/kotlin-js-store/yarn.lock,0.6.1,0.6.1,0.8.0,Resolver constraints from source-map@^0.6.0
+source-map-generator,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.6,2.0.7,2.0.7,Current
+source-map-generator,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.6,2.0.7,2.0.7,Current
+source-map-generator,js/bun.lock,2.0.7,2.0.7,2.0.7,Current
+source-map-generator,js/package-lock.json,2.0.7,2.0.7,2.0.7,Current
+source-map-js,docs/website/package-lock.json,1.2.4,1.3.0,1.3.0,Current
+source-map-support,kotlin/kotlin-js-store/yarn.lock,0.5.21,0.5.21,0.5.21,Current
+stop-iteration-iterator,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+stop-iteration-iterator,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+streamx,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.28.1,2.28.1,2.28.1,Current
+streamx,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.28.1,2.28.1,2.28.1,Current
+string-argv,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.4.0,0.4.0,0.4.0,Current
+string-argv,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.4.0,0.4.0,0.4.0,Current
+string-width,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.2.0 / 8.3.0,7.2.0 / 8.3.0,9.0.0,"Resolver constraints from cliui ^7.2.0, wrap-ansi ^7.0.0, yargs ^8.2.1"
+string-width,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.2.0 / 8.3.0,7.2.0 / 8.3.0,9.0.0,"Resolver constraints from cliui ^7.2.0, wrap-ansi ^7.0.0, yargs ^8.2.1"
+string.prototype.trim,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.11,,1.2.11,Removed from graph
+string.prototype.trim,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.11,,1.2.11,Removed from graph
+string.prototype.trimend,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.10,,1.0.10,Removed from graph
+string.prototype.trimend,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.10,,1.0.10,Removed from graph
+string.prototype.trimstart,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.8,,1.0.8,Removed from graph
+string.prototype.trimstart,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.8,,1.0.8,Removed from graph
+string_decoder,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1 / 1.3.0,1.1.1 / 1.4.0,1.4.0,"Resolver constraints from readable-stream ^1.3.0, readable-stream ~1.1.1"
+string_decoder,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1 / 1.3.0,1.1.1 / 1.4.0,1.4.0,"Resolver constraints from readable-stream ^1.3.0, readable-stream ~1.1.1"
+strip-ansi,dev/log/issues/330/pulls/331/templates/js/package-lock.json,7.2.0,7.2.0,8.0.0,"Resolver constraints from cliui ^7.1.0, string-width ^7.1.0, string-width ^7.1.2, wrap-ansi ^7.1.0"
+strip-ansi,dev/log/issues/377/pulls/378/templates/js/package-lock.json,7.2.0,7.2.0,8.0.0,"Resolver constraints from cliui ^7.1.0, string-width ^7.1.0, string-width ^7.1.2, wrap-ansi ^7.1.0"
+strip-final-newline,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+strip-final-newline,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.0.0,4.0.0,4.0.0,Current
+strip-json-comments,kotlin/kotlin-js-store/yarn.lock,5.0.3,5.1.0,5.1.0,Current
+strnum,benchmarks/tools/package-lock.json,2.5.1,2.5.1,2.5.1,Current
+strnum,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.5.1,2.5.1,2.5.1,Current
+strnum,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.5.1,2.5.1,2.5.1,Current
+supports-color,kotlin/kotlin-js-store/yarn.lock,8.1.1,8.1.1,11.0.0,Resolver constraints from supports-color@^8.1.1
+synckit,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.12.3,0.12.5,0.12.5,Current
+synckit,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.12.3,0.12.5,0.12.5,Current
+tar-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,3.3.0,3.3.0,3.3.0,Current
+tar-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,3.3.0,3.3.0,3.3.0,Current
+teex,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+teex,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.1,1.0.1,1.0.1,Current
+test-anywhere,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.9.1,0.9.1,0.9.1,Current
+test-anywhere,dev/log/issues/330/pulls/331/templates/js/package.json,^0.9.1,^0.9.1,0.9.1,Current
+test-anywhere,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.9.1,0.9.1,0.9.1,Current
+test-anywhere,dev/log/issues/377/pulls/378/templates/js/package.json,^0.9.1,^0.9.1,0.9.1,Current
+text-decoder,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.7,1.2.7,1.2.7,Current
+text-decoder,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.7,1.2.7,1.2.7,Current
+tinyexec,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.3.1,1.6.0,1.6.0,Current
+tinyexec,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.3.1,1.6.0,1.6.0,Current
+tinyglobby,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.2.17,0.2.17,0.2.17,Current
+tinyglobby,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.2.17,0.2.17,0.2.17,Current
+tinyglobby,docs/website/package-lock.json,0.2.17,0.2.17,0.2.17,Current
+traverse,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.3.10,,0.6.14,Removed from graph
+traverse,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.3.10,,0.6.14,Removed from graph
+tslib,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,2.9.1,2.9.1,2.9.1,Current
+tslib,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,2.9.1,2.9.1,2.9.1,Current
+tslib,docs/website/package-lock.json,2.9.1,,2.9.1,Removed from graph
+tunnel,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.0.6,0.0.6,0.0.6,Current
+tunnel,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.0.6,0.0.6,0.0.6,Current
+type-check,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.4.0,0.4.0,0.4.0,Current
+type-check,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.4.0,0.4.0,0.4.0,Current
+type-check,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.4.0,0.4.0,0.4.0,Current
+type-check,docs/website/package-lock.json,0.4.0,0.4.0,0.4.0,Current
+type-check,js/bun.lock,0.4.0,0.4.0,0.4.0,Current
+type-check,js/package-lock.json,0.4.0,0.4.0,0.4.0,Current
+typed-array-buffer,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.3,,1.0.3,Removed from graph
+typed-array-buffer,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.3,,1.0.3,Removed from graph
+typed-array-byte-length,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.3,,1.0.3,Removed from graph
+typed-array-byte-length,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.3,,1.0.3,Removed from graph
+typed-array-byte-offset,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.5,,1.0.5,Removed from graph
+typed-array-byte-offset,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.5,,1.0.5,Removed from graph
+typed-array-length,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.8,,1.0.8,Removed from graph
+typed-array-length,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.8,,1.0.8,Removed from graph
+typedarray.prototype.slice,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.6,,1.0.6,Removed from graph
+typedarray.prototype.slice,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.6,,1.0.6,Removed from graph
+typescript,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+typescript,dev/log/issues/377/pulls/378/templates/csharp/package.json,7.0.2,7.1.2,7.1.2,Current
+typescript,js/bun.lock,7.0.2,7.1.2,7.1.2,Current
+typescript,js/package-lock.json,7.0.2,7.1.2,7.1.2,Current
+typescript,js/package.json,^7.0.2,^7.1.2,7.1.2,Current
+unbox-primitive,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.0,,1.1.0,Removed from graph
+unbox-primitive,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.0,,1.1.0,Removed from graph
+undici,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.29.1,6.29.2,8.14.1,"Resolver constraints from @actions/github ^6.23.0, @actions/http-client ^6.23.0"
+undici,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.29.1,6.29.2,8.14.1,"Resolver constraints from @actions/github ^6.23.0, @actions/http-client ^6.23.0"
+undici-types,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,8.9.0,8.9.0,8.14.1,"Resolver constraints from @types/node ~8.9.0, bun-types *"
+undici-types,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.24.6,7.24.6,8.14.1,Resolver constraints from @types/node >=7.24.0 <7.24.7
+undici-types,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.24.6,7.24.6,8.14.1,Resolver constraints from @types/node >=7.24.0 <7.24.7
+undici-types,js/bun.lock,8.9.0,8.9.0,8.14.1,"Resolver constraints from @types/node ~8.9.0, bun-types *"
+undici-types,js/package-lock.json,8.13.1 / 8.9.0,8.14.1 / 8.9.0,8.14.1,"Resolver constraints from @types/node ~8.9.0, bun-types *"
+unicorn-magic,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.3.0,0.3.0,0.4.1,Resolver constraints from npm-run-path ^0.3.0
+unicorn-magic,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.3.0,0.3.0,0.4.1,Resolver constraints from npm-run-path ^0.3.0
+universal-user-agent,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,7.0.3,7.0.3,7.0.3,Current
+universal-user-agent,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,7.0.3,7.0.3,7.0.3,Current
+unzip-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.3.4,0.4.0,0.4.0,Current
+unzip-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package.json,0.3.4,0.4.0,0.4.0,Current
+unzip-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.3.4,0.4.0,0.4.0,Current
+unzip-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package.json,,0.4.0,0.4.0,Current
+upng-js,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+upng-js,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.1.0,2.1.0,2.1.0,Current
+uri-js,dev/log/issues/330/pulls/331/templates/js/package-lock.json,4.4.1,4.4.1,4.4.1,Current
+uri-js,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,4.4.1,4.4.1,4.4.1,Current
+uri-js,dev/log/issues/377/pulls/378/templates/js/package-lock.json,4.4.1,4.4.1,4.4.1,Current
+uri-js,docs/website/package-lock.json,4.4.1,4.4.1,4.4.1,Current
+uri-js,js/bun.lock,4.4.1,4.4.1,4.4.1,Current
+uri-js,js/package-lock.json,4.4.1,4.4.1,4.4.1,Current
+util-deprecate,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,1.0.2,1.0.2,Current
+util-deprecate,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,1.0.2,1.0.2,Current
+vite,docs/website/package-lock.json,8.3.8,8.4.6,8.4.6,Current
+vite,docs/website/package.json,^8.3.8,^8.4.6,8.4.6,Current
+webp-wasm,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.0.6,1.0.6,1.0.6,Current
+webp-wasm,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.0.6,1.0.6,1.0.6,Current
+which,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.0.2,2.0.2,7.0.0,Resolver constraints from cross-spawn ^2.0.1
+which,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,2.0.2,2.0.2,7.0.0,Resolver constraints from cross-spawn ^2.0.1
+which,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.0.2,2.0.2,7.0.0,Resolver constraints from cross-spawn ^2.0.1
+which,docs/website/package-lock.json,2.0.2,2.0.2,7.0.0,Resolver constraints from cross-spawn ^2.0.1
+which,js/bun.lock,2.0.2,2.0.2,7.0.0,Resolver constraints from cross-spawn ^2.0.1
+which,js/package-lock.json,2.0.2,2.0.2,7.0.0,Resolver constraints from cross-spawn ^2.0.1
+which-boxed-primitive,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.1,,1.1.1,Removed from graph
+which-boxed-primitive,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.1,,1.1.1,Removed from graph
+which-builtin-type,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.2.1,,1.2.1,Removed from graph
+which-builtin-type,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.2.1,,1.2.1,Removed from graph
+which-collection,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.0.2,,1.0.2,Removed from graph
+which-collection,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.0.2,,1.0.2,Removed from graph
+which-command,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.1.0,0.1.0,0.1.0,Current
+which-command,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.1.0,0.1.0,0.1.0,Current
+which-typed-array,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,1.1.24,,1.1.24,Removed from graph
+which-typed-array,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,1.1.24,,1.1.24,Removed from graph
+word-wrap,dev/log/issues/330/pulls/331/templates/js/package-lock.json,1.2.5,1.2.5,1.2.5,Current
+word-wrap,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,1.2.5,1.2.5,1.2.5,Current
+word-wrap,dev/log/issues/377/pulls/378/templates/js/package-lock.json,1.2.5,1.2.5,1.2.5,Current
+word-wrap,docs/website/package-lock.json,1.2.5,1.2.5,1.2.5,Current
+word-wrap,js/bun.lock,1.2.5,1.2.5,1.2.5,Current
+word-wrap,js/package-lock.json,1.2.5,1.2.5,1.2.5,Current
+workerpool,kotlin/kotlin-js-store/yarn.lock,10.0.3,10.0.3,10.0.3,Current
+wrap-ansi,dev/log/issues/330/pulls/331/templates/js/package-lock.json,9.0.2,9.0.2,11.0.0,Resolver constraints from cliui ^9.0.0
+wrap-ansi,dev/log/issues/377/pulls/378/templates/js/package-lock.json,9.0.2,9.0.2,11.0.0,Resolver constraints from cliui ^9.0.0
+xml-naming,benchmarks/tools/package-lock.json,0.3.0,0.3.1,0.3.1,Current
+xml-naming,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,0.3.0,0.3.1,0.3.1,Current
+xml-naming,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,0.3.0,0.3.1,0.3.1,Current
+xmlbuilder,dev/log/issues/330/pulls/331/templates/js/package-lock.json,15.1.1,15.1.1,15.1.1,Current
+xmlbuilder,dev/log/issues/377/pulls/378/templates/js/package-lock.json,15.1.1,15.1.1,15.1.1,Current
+y18n,dev/log/issues/330/pulls/331/templates/js/package-lock.json,5.0.8,5.0.8,6.0.0,Resolver constraints from yargs ^5.0.5
+y18n,dev/log/issues/377/pulls/378/templates/js/package-lock.json,5.0.8,5.0.8,6.0.0,Resolver constraints from yargs ^5.0.5
+yaml,benchmarks/tools/package-lock.json,2.9.1,2.9.1,2.9.1,Current
+yaml,benchmarks/tools/package.json,^2.9.1,^2.9.1,2.9.1,Current
+yaml,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.9.1,2.9.1,2.9.1,Current
+yaml,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.9.1,2.9.1,2.9.1,Current
+yaml,docs/comparison/package-lock.json,2.9.1,2.9.1,2.9.1,Current
+yaml,docs/comparison/package.json,^2.9.1,^2.9.1,2.9.1,Current
+yargs,dev/log/issues/330/pulls/331/templates/js/package-lock.json,18.2.0,18.2.1,18.2.1,Current
+yargs,dev/log/issues/377/pulls/378/templates/js/package-lock.json,18.2.0,18.2.1,18.2.1,Current
+yargs-parser,dev/log/issues/330/pulls/331/templates/js/package-lock.json,22.0.0,22.0.1,22.0.1,Current
+yargs-parser,dev/log/issues/377/pulls/378/templates/js/package-lock.json,22.0.0,22.0.1,22.0.1,Current
+yocto-queue,dev/log/issues/330/pulls/331/templates/js/package-lock.json,0.1.0,0.1.0,1.2.2,Resolver constraints from p-limit ^0.1.0
+yocto-queue,dev/log/issues/377/pulls/378/templates/csharp/package-lock.json,0.1.0,0.1.0,1.2.2,Resolver constraints from p-limit ^0.1.0
+yocto-queue,dev/log/issues/377/pulls/378/templates/js/package-lock.json,0.1.0,0.1.0,1.2.2,Resolver constraints from p-limit ^0.1.0
+yocto-queue,docs/website/package-lock.json,0.1.0,0.1.0,1.2.2,Resolver constraints from p-limit ^0.1.0
+yocto-queue,js/bun.lock,0.1.0,0.1.0,1.2.2,Resolver constraints from p-limit ^0.1.0
+yocto-queue,js/package-lock.json,0.1.0,0.1.0,1.2.2,Resolver constraints from p-limit ^0.1.0
+yoctocolors,dev/log/issues/330/pulls/331/templates/js/package-lock.json,2.2.0,2.2.0,2.2.0,Current
+yoctocolors,dev/log/issues/377/pulls/378/templates/js/package-lock.json,2.2.0,2.2.0,2.2.0,Current
+zip-stream,dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport/package-lock.json,6.0.1,6.0.1,7.0.5,Resolver constraints from archiver ^6.0.1
+zip-stream,dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact/package-lock.json,6.0.1,6.0.1,7.0.5,Resolver constraints from archiver ^6.0.1

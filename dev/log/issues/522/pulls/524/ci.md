@@ -1,0 +1,64 @@
+# Build and CI investigation
+
+## Reproductions from issue 522
+
+- [Release audit on #505][audit] failed at lines 198 and 202 of the
+  individual job log. Java and Kotlin registry requests exceeded their
+  deadlines. A fake fetch throwing a timeout reproduced the single-attempt
+  failure. Run `node --test experiments/issue-339/release-audit.test.mjs`.
+  Each attempt now has its own deadline. Persistent timeouts still fail
+  after the bounded retry budget. This also covers HTTP 429 backoff.
+- [Freshness on #513][fresh] failed at line 269 of the run log. Vite
+  ^8.4.5 lagged 8.4.6. Refresh ranges and locks together and run
+  `python3 scripts/ci/check-dependencies.py`. The registry check returned
+  137 releases across 219 declarations.
+- [Maven floor on #521][floor] failed at line 714 of the job log. Surefire
+  3.7.0 rejects Maven 3.6.3. The Source Plugin now has the same minimum.
+  Both 3.9.0 and the 3.10.3 wrapper ran the Java suite with the new plugins.
+- [#513][mac1], [#515][mac2] and [#516][mac3] also show runner acquisition
+  failures. Check runs 160667857664, 160671465192, 160675721976 and
+  160676386196 have annotations reporting macOS arm64 capacity limits.
+  There is no job log for a test that never ran. The existing recovery
+  workflow checks these annotations before retrying. Keep the Apple jobs.
+- [Main after #486][main] targets 4f0c4bf. Its CI run was pending during
+  the investigation. [The initial PR run][original] targets 6e90d11 and
+  predates all changes. Neither provides validation of the new commits.
+  Consult the PR checks for the current head and remaining platform jobs.
+
+## Local checks
+
+| Component | Evidence |
+| --- | --- |
+| JavaScript | Build, lint, format, 413 tests and release audit tests |
+| Templates | Both JS suites, artifact discovery and ZIP roundtrip |
+| Rust | fmt, Clippy, default and no-default tests, benchmark fixtures |
+| Python | sdist, wheel, Black, isort, flake8, mypy and 865 tests |
+| PHP | Composer, lint and 319 tests with 18,171 assertions |
+| Java | Spotless, package and 249 tests on both Maven versions |
+| Kotlin JS | Yarn lock audit and Mocha discovery with TeamCity reporter |
+| C# | SDK 11.0.101 restore, format, build, 398 tests and debug example |
+| Swift | Build, format, tests and a separate 20,000-vector differential |
+| Go | Module tidy, tests and vet on packages, verify on templates |
+| C++ | CMake build, 406 tests and formatting |
+| CI | ShellCheck, actionlint, zizmor, parity and workflow contract tests |
+
+Run `bash scripts/ci/registry-probe.test.sh` to exercise early matches in
+large input. A producer used to receive SIGPIPE when grep stopped early,
+which made a successful match fail under pipefail. The test exercises both
+match and miss cases. The dependency checker tests cover the ktlint group
+migration. The Dependabot tests exercise missing directories and labels.
+
+Security checks used npm audit in all ten npm roots, Bun audit, Yarn
+lock audit, pip-audit, Composer audit, dotnet package list with transitive
+packages, and OSV queries for Maven, Cargo, NuGet and Go. These local
+reports returned no known advisories in their queried sets. They do not
+establish the status of hosted scans, container scans or release delivery.
+
+[audit]: https://github.com/link-foundation/links-notation/actions/runs/50921200224/job/157280261159
+[fresh]: https://github.com/link-foundation/links-notation/actions/runs/51964162517/job/160663971902
+[floor]: https://github.com/link-foundation/links-notation/actions/runs/51964358532/job/160671869872
+[mac1]: https://github.com/link-foundation/links-notation/actions/runs/51964162730/job/160667857664
+[mac2]: https://github.com/link-foundation/links-notation/actions/runs/51964479052/job/160671465192
+[mac3]: https://github.com/link-foundation/links-notation/actions/runs/51964555719/job/160675721976
+[main]: https://github.com/link-foundation/links-notation/actions/runs/51980960430
+[original]: https://github.com/link-foundation/links-notation/actions/runs/51993014366

@@ -1,0 +1,35 @@
+Tool,Before,After,Stable release,Registry or release index,Scope
+Node.js,26.13.1,26.15.1,26.15.1,https://nodejs.org/dist/index.json,Workflows and Kotlin JS/Wasm. Node 27 is alpha.
+npm,12.2.3,12.2.3,12.2.3,https://registry.npmjs.org/npm/latest,Explicit workflow installs
+Bun,1.4.4 / 1.4.5,1.5.0,1.5.0,https://registry.npmjs.org/bun/latest,Includes templates and bun-types
+Deno,2.x,2.9.10,2.9.10,https://github.com/denoland/deno/releases,Template runner
+Yarn Classic,1.22.22,1.22.22,1.22.22,https://registry.npmjs.org/yarn/latest,Gradle uses the v1 lock format
+Playwright,1.65.1,1.66.1,1.66.1,https://registry.npmjs.org/playwright/latest,Four template images use v1.66.1-noble
+mcr.microsoft.com/playwright,1507cbfc550a,6e51ecafc37c,6e51ecafc37c,https://mcr.microsoft.com/v2/playwright/manifests/v1.66.1-noble,OCI index SHA-256 prefixes. Full digests in both pinned workflows.
+browser-commander,0.34.1 / 0.35.0,0.37.2,0.37.2,https://registry.npmjs.org/browser-commander/latest,Template screenshots
+Secretlint,13.0.7,15.3.0,15.3.0,https://registry.npmjs.org/secretlint/latest,Built-in preset
+Rust,stable,stable,1.101.0,https://static.rust-lang.org/dist/channel-rust-stable.toml,Template floor 1.101. Library CI also verifies 1.87 and rejection on 1.86.
+cargo-audit,0.23.0,0.23.0,0.23.0,https://crates.io/api/v1/crates/cargo-audit,Workflow scanner
+Python,3.15.2,3.15.3,3.15.3,https://www.python.org/api/v2/downloads/release/?is_published=true,Retain 3.11 for compatibility testing
+pip,26.3,26.3.1,26.3.1,https://pypi.org/pypi/pip/json,Explicit installs
+build,1.6.1,1.6.1,1.6.1,https://pypi.org/pypi/build/json,Template builds
+twine,7.0.0,7.0.0,7.0.0,https://pypi.org/pypi/twine/json,Template uploads
+scriv,1.8.2,1.8.2,1.8.2,https://pypi.org/pypi/scriv/json,Template fragments
+PHP,8.5.12 / 8.6.0,8.6.1,8.6.1,https://www.php.net/releases/index.php?json&version=8,Keep 8.4 consumer coverage
+Temurin,27.0.1,27.0.1,27.0.1+100000004,https://api.adoptium.net/v3/info/release_versions?release_type=ga,check-latest selects the vendor build. Java 21 and 25 remain in the matrix.
+Android SDK,36,37.2,37.2,https://dl.google.com/android/repository/repository2-3.xml,Stable base platform revision 2. API 38 is in preview. Device floor stays at 21.
+Kotlin public consumer,0.31.6,0.32.0,0.32.0,https://repo.maven.apache.org/maven2/io/github/link-foundation/kotlin/links-notation/maven-metadata.xml,Latest public KMP artifact
+.NET SDK,11.0.100 / 11.0.101,11.0.101,11.0.101,https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json,Keep net10.0 LTS library and net11.0 test runner
+Swift,6.4.2,6.4.4,6.4.4,https://www.swift.org/api/v1/install/releases.json,Swift tools version 5.9 preserves consumer coverage
+library/swift,23d9b28ad97f,bebbd782deed,bebbd782deed,https://hub.docker.com/v2/repositories/library/swift/tags/6.4.4-noble,OCI SHA-256 prefixes. Also exercise 5.9-jammy as the package minimum.
+Go,1.27.4,1.27.5,1.27.5,https://go.dev/dl/?mode=json,Keep Go 1.26 as supported module floor
+staticcheck,2026.2.2,2026.2.2,2026.2.2,https://github.com/dominikh/go-tools/releases,Template analysis
+gitpod/workspace-dotnet,2026-02-12-23-06-03,2026-02-12-23-06-03,2026-02-12-23-06-03,https://hub.docker.com/v2/repositories/gitpod/workspace-dotnet/tags/,Both Dockerfiles use the latest dated digest and install global.json
+actionlint,1.7.7 / 1.7.12,1.7.12,1.7.12,https://github.com/rhysd/actionlint/releases,Includes Docker action uses
+zizmor,1.32.0,1.33.1,1.33.1,https://github.com/zizmorcore/zizmor-action/tree/v0.9.2/support/locks,Action v0.9.2 includes the native lock
+shellcheck-py,0.11.0.1,0.12.0.1,0.12.0.1,https://pypi.org/pypi/shellcheck-py/json,Shell lint
+vcpkg baseline,2ebb714221ad,415366541899,415366541899,https://github.com/microsoft/vcpkg/commit/41536654189961b6bf8ff603207f7efc2cf98ca3,Registry HEAD
+gtest,1.18.0,1.18.0,1.18.0,https://github.com/google/googletest/releases,Template vcpkg tests
+benchmark,1.10.0,1.10.0,1.10.0,https://github.com/google/benchmark/releases,Template vcpkg benchmarks
+org.jetbrains:annotations,26.1.0,26.1.0,26.1.0,https://repo.maven.apache.org/maven2/org/jetbrains/annotations/maven-metadata.xml,Kotlin JVM tests
+org.hamcrest:hamcrest-core,3.0,3.0,3.0,https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/maven-metadata.xml,Kotlin JVM tests
