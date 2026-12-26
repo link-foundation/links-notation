@@ -135,7 +135,7 @@ jobs:
           name: benchmark-output
           path: benchmarks
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: '26.13.1'
           cache: 'npm'
@@ -166,7 +166,7 @@ jobs:
           name: benchmark-output
           path: benchmarks
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: '26.13.1'
           cache: 'npm'
@@ -361,7 +361,7 @@ jobs:
           name: benchmark-output
           path: benchmarks
       - name: Set up PHP 8.5
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: '8.6.0'
           extensions: mbstring

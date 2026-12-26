@@ -93,7 +93,7 @@ jobs:
           persist-credentials: false
           submodules: true
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: '26.13.1'
           cache: 'npm'
@@ -139,7 +139,7 @@ jobs:
         uses: actions/configure-pages@v6.0.0
       - name: Upload artifact
         if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: docs/website/dist
 
