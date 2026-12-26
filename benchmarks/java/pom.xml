@@ -24,7 +24,7 @@
             <dependency>
                 <groupId>com.google.errorprone</groupId>
                 <artifactId>error_prone_annotations</artifactId>
-                <version>2.53.0</version>
+                <version>2.54.0</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
@@ -34,7 +34,7 @@
             <!-- The parser under measurement, built from ../../java by `java/mvnw install`. -->
             <groupId>io.github.link-foundation</groupId>
             <artifactId>links-notation</artifactId>
-            <version>0.35.0</version>
+            <version>0.35.1</version>
         </dependency>
         <dependency>
             <!-- JTokkit carries the BPE ranks with the jar, so counting a token
@@ -66,10 +66,10 @@
                         <configuration>
                             <rules>
                                 <requireMavenVersion>
-                                    <!-- A range, not the bare "3.6.3": Dependabot raises every
+                                    <!-- A range, not the bare "3.9.0": Dependabot raises every
                                          literal equal to a plugin version it bumps, so bumping
                                          this plugin from 3.6.3 also raised the floor (#363, #377). -->
-                                    <version>[3.6.3,)</version>
+                                    <version>[3.9.0,)</version>
                                 </requireMavenVersion>
                             </rules>
                         </configuration>
@@ -99,7 +99,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
-                <version>3.7.0</version>
+                <version>3.8.0</version>
                 <configuration>
                     <mainClass>io.github.linkfoundation.benchmark.Benchmark</mainClass>
                 </configuration>

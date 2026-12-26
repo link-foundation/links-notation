@@ -6,7 +6,7 @@
 
     <groupId>io.github.link-foundation</groupId>
     <artifactId>links-notation</artifactId>
-    <version>0.35.0</version>
+    <version>0.35.1</version>
     <packaging>jar</packaging>
 
     <name>Links Notation</name>
@@ -85,10 +85,10 @@
                         <configuration>
                             <rules>
                                 <requireMavenVersion>
-                                    <!-- A range, not the bare "3.6.3": Dependabot raises every
+                                    <!-- A range, not the bare "3.9.0": Dependabot raises every
                                          literal equal to a plugin version it bumps, so bumping
                                          this plugin from 3.6.3 also raised the floor (#363, #377). -->
-                                    <version>[3.6.3,)</version>
+                                    <version>[3.9.0,)</version>
                                 </requireMavenVersion>
                             </rules>
                         </configuration>
@@ -106,7 +106,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.6.1</version>
+                <version>3.7.0</version>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -116,7 +116,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-source-plugin</artifactId>
-                <version>3.4.0</version>
+                <version>3.5.0</version>
                 <executions>
                     <execution>
                         <id>attach-sources</id>

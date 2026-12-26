@@ -42,10 +42,10 @@
         <spotless.version>3.12.0</spotless.version>
         <spotbugs.version>4.10.5.0</spotbugs.version>
         <jacoco.version>0.8.16</jacoco.version>
-        <maven-surefire.version>3.6.1</maven-surefire.version>
+        <maven-surefire.version>3.7.0</maven-surefire.version>
         <maven-compiler.version>3.16.0</maven-compiler.version>
         <maven-jar.version>3.5.1</maven-jar.version>
-        <maven-source.version>3.4.0</maven-source.version>
+        <maven-source.version>3.5.0</maven-source.version>
         <maven-javadoc.version>3.12.0</maven-javadoc.version>
         <maven-enforcer.version>3.7.0</maven-enforcer.version>
     </properties>
@@ -259,7 +259,7 @@
                         <configuration>
                             <rules>
                                 <requireMavenVersion>
-                                    <version>[3.8.0,)</version>
+                                    <version>[3.9.0,)</version>
                                 </requireMavenVersion>
                                 <requireJavaVersion>
                                     <version>[17,)</version>
