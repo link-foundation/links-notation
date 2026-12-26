@@ -273,6 +273,14 @@ plugins.withType<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsRootPlugin>
 plugins.withType<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsPlugin> {
     the<org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsEnvSpec>().version.set("26.15.1")
 }
+// KotlinWasmNode requires no npm tools. Use its own local tool directory
+// so KGP does not install the bundled browser, webpack and Karma graph for
+// a Node-only target. Revisit this when adding browser or bundler targets.
+plugins.withType<org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsRootPlugin> {
+    the<org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNpmTooling>()
+        .installationDir
+        .set(layout.buildDirectory.dir("wasm-node-tools"))
+}
 plugins.withType<org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsPlugin> {
     the<org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsEnvSpec>().version.set("26.15.1")
 }
@@ -348,5 +356,34 @@ dependencies {
     constraints {
         add("jvmTestImplementation", "org.hamcrest:hamcrest-core:3.0")
         add("jvmTestImplementation", "org.jetbrains:annotations:26.1.0")
+        add("ktlint", "ch.qos.logback:logback-classic:1.6.10")
+        add("ktlint", "com.fasterxml:aalto-xml:1.4.0")
+        add("ktlint", "com.github.ajalt.colormath:colormath:3.7.1")
+        add("ktlint", "com.github.ben-manes.caffeine:caffeine:3.3.1")
+        add("ktlint", "com.google.auto.value:auto-value-annotations:1.11.1")
+        add("ktlint", "com.google.code.findbugs:jsr305:3.0.2")
+        add("ktlint", "com.google.errorprone:error_prone_annotations:2.54.0")
+        add("ktlint", "com.google.guava:guava:33.8.0-jre")
+        add("ktlint", "com.google.j2objc:j2objc-annotations:3.1")
+        add("ktlint", "io.opentelemetry:opentelemetry-api:1.69.1")
+        add("ktlint", "io.vavr:vavr:1.1.0")
+        add("ktlint", "one.util:streamex:0.9.0")
+        add("ktlint", "org.codehaus.woodstox:stax2-api:4.3.2")
+        add("ktlint", "org.fusesource.jansi:jansi:2.4.3")
+        add("ktlint", "org.jetbrains.kotlin:kotlin-reflect:2.5.0")
+        add("ktlint", "org.jetbrains.kotlinx:kotlinx-collections-immutable-jvm:0.5.2")
+        add("ktlint", "org.jetbrains.kotlinx:kotlinx-io-core:0.9.3")
+        add("ktlint", "org.jetbrains.kotlinx:kotlinx-serialization-json-io:1.13.0")
+        add("ktlint", "org.jetbrains:annotations:26.1.0")
+        add("ktlint", "org.slf4j:slf4j-api:2.0.20")
+    }
+}
+
+// ktlint 2 brings the IntelliJ Analysis API onto the formatter classpath.
+// Use the maintained LZ4 coordinates and align its libraries without
+// substituting any compiler components or changing published dependencies.
+configurations.matching { it.name.startsWith("ktlint") }.configureEach {
+    resolutionStrategy.dependencySubstitution {
+        substitute(module("org.lz4:lz4-java")).using(module("at.yawk.lz4:lz4-java:1.17.0"))
     }
 }

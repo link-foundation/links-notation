@@ -6,10 +6,13 @@ gradle.projectsEvaluated {
     rootProject.tasks.register('issue405ResolvedGraph') {
         doLast {
             def rows = []
-            rootProject.configurations.findAll {
+            rootProject.configurations.matching {
                 it.canBeResolved && (it.name == 'jvmTestRuntimeClasspath' || it.name.startsWith('ktlint'))
             }.each { configuration ->
                 configuration.incoming.resolutionResult.allDependencies.each { dependency ->
+                    if (dependency instanceof org.gradle.api.artifacts.result.UnresolvedDependencyResult) {
+                        throw dependency.failure
+                    }
                     if (dependency instanceof org.gradle.api.artifacts.result.ResolvedDependencyResult) {
                         def id = dependency.selected.moduleVersion
                         if (id != null) {
