@@ -21,8 +21,8 @@ for attempt in 1 2 3; do
     state=enabled
     break
   fi
-  if ! printf '%s' "$response" | grep -qi 'rate.limit' &&
-    printf '%s' "$response" | grep -q '(HTTP 403)'; then
+  if ! grep -qi 'rate.limit' <<< "$response" &&
+    grep -q '(HTTP 403)' <<< "$response"; then
     state=disabled
     break
   fi

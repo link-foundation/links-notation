@@ -39,5 +39,5 @@ XML
 dotnet restore "$work/project/check.csproj" --packages "$work/packages"
 extracted="$work/packages/$(printf '%s' "$id" | tr '[:upper:]' '[:lower:]')/$version"
 test -f "$extracted/build/native/$id.targets"
-find "$extracted/lib/native/include" -type f | grep -q .
+find "$extracted/lib/native/include" -type f | grep . >/dev/null
 echo "NuGet restore of $id $version: OK"

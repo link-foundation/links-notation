@@ -107,7 +107,7 @@ crate_version_published() {
   if [ "${CI_VERBOSE:-false}" = "true" ]; then
     echo "  index ${url} has: $(printf '%s' "$body" | grep -o '"vers":"[^"]*"' | tr '\n' ' ')"
   fi
-  printf '%s' "$body" | grep -qF "\"vers\":\"${version}\""
+  grep -qF "\"vers\":\"${version}\"" <<< "$body"
 }
 
 wait_for_crate_version() {
@@ -139,7 +139,7 @@ wait_for_registry_match() {
         --retry 3 --retry-connrefused \
         --user-agent "$REGISTRY_USER_AGENT" "$url" 2>/dev/null
     ) || body=''
-    if printf '%s' "$body" | grep -qF "$needle"; then
+    if grep -qF "$needle" <<< "$body"; then
       echo "Verified ${label} (attempt ${attempt}/${tries})"
       return 0
     fi

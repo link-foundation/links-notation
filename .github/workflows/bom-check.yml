@@ -35,7 +35,7 @@ jobs:
 
           while IFS= read -r -d '' file; do
             # Check if file starts with UTF-8 BOM (EF BB BF)
-            if head -c 3 "$file" | od -An -tx1 | grep -q "ef bb bf"; then
+            if head -c 3 "$file" | od -An -tx1 | grep "ef bb bf" >/dev/null; then
               files_with_bom="$files_with_bom$file"$'\n'
             fi
           done < <(find . -type f \

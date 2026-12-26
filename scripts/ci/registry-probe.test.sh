@@ -29,10 +29,12 @@ trap 'kill "${SERVER_PID:-}" 2>/dev/null || true; rm -rf "$SERVER_DIR"' EXIT
 cat > "$SERVER_DIR/server.py" <<'PYEOF'
 import http.server
 
+# Keep the match near the start of a response larger than a pipe buffer.
+# Under pipefail, an early grep exit used to give the writer SIGPIPE.
 INDEX = (
     b'{"name":"links-notation","vers":"0.15.0","deps":[]}\n'
     b'{"name":"links-notation","vers":"0.16.0","deps":[]}\n'
-)
+) + b'{"name":"links-notation","vers":"0.17.0","deps":[]}\n' * 4096
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
@@ -98,12 +100,12 @@ check "verbose diagnostics do not corrupt the body" "$BODY" '{"ok":true}'
 echo "# wait_for_registry gives up with an actionable message"
 OUT=$(wait_for_registry "widget@1.0.0" "${BASE}/missing" 2 0 2>&1) && RC=0 || RC=$?
 check "a missing package fails the step" "$RC" "1"
-if printf '%s' "$OUT" | grep -q 'last status: HTTP 404'; then
+if grep -q 'last status: HTTP 404' <<< "$OUT"; then
   ok "the final status code reaches the log"
 else
   no "the final status code is missing from: $OUT"
 fi
-if printf '%s' "$OUT" | grep -q '::error::'; then ok "the failure is annotated"
+if grep -q '::error::' <<< "$OUT"; then ok "the failure is annotated"
 else no "the failure is not annotated"; fi
 
 echo "# wait_for_registry_match inspects the body, not just the status"
@@ -140,7 +142,7 @@ echo "# CI_VERBOSE is off by default"
 OUT=$(probe_registry "${BASE}/ok" 2>&1)
 check "nothing is printed unless asked" "$OUT" ""
 OUT=$(CI_VERBOSE=true probe_registry "${BASE}/ok" 2>&1)
-if printf '%s' "$OUT" | grep -q 'HTTP 200'; then ok "CI_VERBOSE=true prints the status code"
+if grep -q 'HTTP 200' <<< "$OUT"; then ok "CI_VERBOSE=true prints the status code"
 else no "CI_VERBOSE=true printed nothing useful: $OUT"; fi
 
 echo "# crates.io sparse-index paths follow the cargo layout"

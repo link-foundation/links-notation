@@ -67,7 +67,7 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then
             # A release from an earlier run keeps its archive: the version is
             # immutable. Only a missing archive is backfilled, from this commit.
-            if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -qxF "$ASSET"; then
+            if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -xF "$ASSET" >/dev/null; then
               echo "Release $TAG already has $ASSET"
               echo "published=skipped" >> "$GITHUB_OUTPUT"
               exit 0

@@ -32,9 +32,9 @@ classify() {
   local status="$1" response="$2"
   if [ "$status" = 0 ]; then
     echo enabled
-  elif printf '%s' "$response" | grep -qi 'rate limit'; then
+  elif grep -qi 'rate limit' <<< "$response"; then
     echo retry
-  elif printf '%s' "$response" | grep -q '(HTTP 403)'; then
+  elif grep -q '(HTTP 403)' <<< "$response"; then
     echo disabled
   else
     echo retry
