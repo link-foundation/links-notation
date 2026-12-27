@@ -112,7 +112,8 @@ class SharedTextParityTest extends TestCase
         $rows = file(dirname(__DIR__, 2) . '/parity/diagnostics.tsv', FILE_IGNORE_NEW_LINES);
         foreach ($rows as $row) {
             [$case, $raw, $expected] = explode("\t", $row);
-            $reports = DocumentChecker::check(strtr($raw, ['\n' => "\n", '\r' => "\r"]), ['unused-definition' => 'warning']);
+            $source = strtr($raw, ['\n' => "\n", '\r' => "\r"]);
+            $reports = DocumentChecker::check($source, ['unused-definition' => 'warning']);
             $actual = [];
             foreach ($reports as $d) {
                 $first = $d['first'] ? '/' . implode(':', $d['first']) : '';
