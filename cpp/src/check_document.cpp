@@ -1,6 +1,7 @@
 #include "links_notation/check_document.hpp"
 
 #include <algorithm>
+#include <unordered_set>
 #include <utility>
 
 #include "links_notation/parser.hpp"
@@ -34,6 +35,8 @@ bool padded_base64(std::string_view text) {
 struct Checker {
   explicit Checker(const Rules& levels) : rules(levels) {}
   const Rules& rules;
+  const bool check_uses = rules.count("unused-definition") && rules.at("unused-definition") != "ignored";
+  std::unordered_set<std::string> used;
   DocumentPosition pos;
   std::unordered_map<std::string, DocumentPosition> definitions;
   std::vector<DocumentDiagnostic> reports;
@@ -58,9 +61,13 @@ struct Checker {
     const auto& id = t.value.value();
     if (definition) {
       auto entry = definitions.emplace(id, pos);
-      if (!entry.second) report("duplicate-definition", t, entry.first->second);
+      if (!entry.second)
+        report("duplicate-definition", t, entry.first->second);
+      else if (check_uses)
+        report("unused-definition", t);
       if (!id.empty() && std::all_of(id.begin(), id.end(), digit)) report("numeric-id", t);
-    }
+    } else if (check_uses)
+      used.insert(id);
     if (!t.quote) {
       for (std::size_t i = 0; i + 2 < text.size(); ++i) {
         if (text[i] == '%' && hex_digit(text[i + 1]) && hex_digit(text[i + 2])) {
@@ -123,6 +130,11 @@ struct Checker {
 std::vector<DocumentDiagnostic> check_document(std::string_view source, const Rules& rules) {
   Checker checker(rules);
   checker.visit(Parser().parse_cst(source), false);
+  auto& reports = checker.reports;
+  reports.erase(
+      std::remove_if(reports.begin(), reports.end(),
+                     [&](const auto& d) { return d.rule == "unused-definition" && checker.used.count(*d.id); }),
+      reports.end());
   return std::move(checker.reports);
 }
 }  // namespace links_notation

@@ -106,7 +106,7 @@ class SharedTextParityTest {
         fun at(p: DocumentPosition) = p.line.toString() + ":" + p.column
         for (row in DIAGNOSTIC_LINES.filter { it.isNotEmpty() }) {
             val (name, raw, expected) = row.split('\t')
-            val reports = checkDocument(raw.replace("\\n", "\n").replace("\\r", "\r"))
+            val reports = checkDocument(raw.replace("\\n", "\n").replace("\\r", "\r"), mapOf("unused-definition" to "warning"))
             val actual = reports.joinToString(",") { d -> d.rule + "@" + at(d.start) + (d.first?.let { "/" + at(it) } ?: "") }
             assertEquals(expected, actual.ifEmpty { "-" }, name)
         }

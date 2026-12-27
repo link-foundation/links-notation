@@ -42,7 +42,7 @@ test('shared document diagnostics and resolver agree', () => {
   for (const row of readFileSync(fixture, 'utf8').trimEnd().split('\n')) {
     const [name, raw, expected] = row.split('\t');
     const source = raw.replaceAll('\\n', '\n').replaceAll('\\r', '\r');
-    const reports = lino.checkDocument(source);
+    const reports = lino.checkDocument(source, { rules: docsRules });
     expect(
       reports
         .map(
@@ -58,7 +58,7 @@ test('shared document diagnostics and resolver agree', () => {
     else expect(resolve).not.toThrow();
     for (const d of reports) {
       expect(d.severity).toBe('warning');
-      const rules = { [d.rule]: 'ignored' };
+      const rules = { ...docsRules, [d.rule]: 'ignored' };
       expect(
         lino
           .checkDocument(source, { rules })
@@ -108,4 +108,65 @@ test('lino-check supports stdin, JSON, files, repository rules and CI failure mo
   expect(
     JSON.parse(result.stdout).map((r) => r.diagnostics.map((d) => d.rule))
   ).toEqual([[], [], ['syntax']]);
+});
+
+const docsRules = { 'unused-definition': 'warning' };
+const exampleDir = fileURLToPath(
+  import.meta.resolve('../../examples/references/')
+);
+const exampleSource = (file) =>
+  readFileSync(exampleDir + file + '.lino', 'utf8');
+test('agent-commander #103 layers parse and resolve but define unused IDs', () => {
+  for (const [file, ids] of [
+    [
+      'global',
+      ['defaults', 'tools', 'codex', 'claude', 'qwen', 'profiles', 'review'],
+    ],
+    ['trial', ['defaults', 'tools', 'codex', 'pi']],
+    ['once', ['defaults']],
+  ]) {
+    const source = exampleSource('negative/' + file);
+    const graph = lino.resolveReferences(new lino.Parser().parse(source));
+    expect(graph.nodes.filter((n) => n.id !== null && n.defined)).toHaveLength(
+      ids.length
+    );
+    expect(lino.checkDocument(source)).toEqual([]);
+    const reports = lino.checkDocument(source, { rules: docsRules });
+    expect(reports.map((d) => d.id)).toEqual(ids);
+    expect(reports[0]).toMatchObject({
+      rule: 'unused-definition',
+      severity: 'warning',
+      start: { line: file === 'global' ? 2 : 1, column: 1 },
+    });
+    expect(reports[0].message).toContain('defaults timeout-ms 60000');
+  }
+});
+
+test('public IDs and cross-file uses require explicit scope', () => {
+  const config = fileURLToPath(import.meta.resolve('./fixtures/public.json'));
+  const args = ['--json', '--config', config];
+  const definition = exampleDir + 'negative/once.lino';
+  const ref = 'read "defaults"';
+  expect(run([...args, definition, '-'], ref).status).toBe(1);
+  expect(run([...args, '--scope', definition, '-'], ref).status).toBe(0);
+  expect(run([...args, '--scope', '-', definition], ref).status).toBe(0);
+  expect(
+    run([...args, '--scope', definition, '-'], 'read "defaults:"').status
+  ).toBe(1);
+  const result = run(args, "'public root': x\nexternal: y\n'local': z");
+  expect(result.status).toBe(1);
+  expect(JSON.parse(result.stdout)[0].diagnostics).toMatchObject([
+    {
+      id: 'local',
+      rule: 'unused-definition',
+      severity: 'error',
+      start: { line: 3, column: 1 },
+      length: 7,
+    },
+  ]);
+  expect(
+    run([...args, '--rule', 'unused-definition=ignored'], 'example: value')
+      .status
+  ).toBe(0);
+  expect(() => lino.checkDocument('', { publicIds: 'abc' })).toThrow();
 });

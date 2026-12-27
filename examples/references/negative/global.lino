@@ -1,0 +1,16 @@
+schema 1
+defaults:
+  timeout-ms 900000
+  json true
+tools:
+  codex:
+    reasoning-effort high
+    native (agents.max_concurrent_threads_per_session 256)
+  claude:
+    model sonnet
+  qwen:
+    model qwen3-coder
+profiles:
+  review:
+    read-only true
+    timeout-ms 300000

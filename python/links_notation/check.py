@@ -28,6 +28,7 @@ def _indent(row: CstNode) -> int:
 def check_document(source: str, rules: Mapping[str, str] | None = None) -> list[DocumentDiagnostic]:
     """Report source sites as one-based (line, UTF-16 column) pairs."""
     levels = rules or {}
+    used: set[str] | None = set() if levels.get("unused-definition", "ignored") != "ignored" else None
     result: list[DocumentDiagnostic] = []
     definitions: dict[str, tuple[int, int]] = {}
     line = column = 1
@@ -51,8 +52,12 @@ def check_document(source: str, rules: Mapping[str, str] | None = None) -> list[
                 report("duplicate-definition", node, definitions[value])
             else:
                 definitions[value] = (line, column)
+                if used is not None:
+                    report("unused-definition", node)
             if re.fullmatch("[0-9]+", value):
                 report("numeric-id", node)
+        elif used is not None:
+            used.add(value)
         if node.quote is None and re.search("%[0-9a-fA-F]{2}", text):
             report("percent-encoding", node)
         if re.fullmatch("0[xX][0-9a-fA-F]{4,}", text):
@@ -96,4 +101,6 @@ def check_document(source: str, rules: Mapping[str, str] | None = None) -> list[
                     advance(token.text)
 
     visit(Parser().parse_cst(source))
+    if used is not None:
+        return [d for d in result if d.rule != "unused-definition" or d.id not in used]
     return result

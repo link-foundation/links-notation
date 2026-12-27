@@ -161,7 +161,7 @@ TEST(SharedTextParityTests, SharedDiagnostics) {
         source += fields[1][i];
     }
     std::string actual;
-    for (const auto& d : check_document(source)) {
+    for (const auto& d : check_document(source, {{"unused-definition", "warning"}})) {
       if (!actual.empty()) actual += ',';
       actual += d.rule + "@" + at(d.start);
       if (d.first) actual += "/" + at(*d.first);

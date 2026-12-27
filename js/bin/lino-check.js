@@ -6,6 +6,7 @@ import { checkDocument } from '../dist/index.js';
 function main() {
   const { values, positionals: files } = parseArgs({
     options: {
+      scope: { type: 'boolean' },
       config: { type: 'string' },
       rule: { type: 'string', multiple: true },
       json: { type: 'boolean' },
@@ -15,7 +16,7 @@ function main() {
   });
   if (values.help) {
     console.log(
-      'Usage: lino-check [--json] [--config FILE] [--rule NAME=warning|info|error|ignored] [FILE ...]\nUse - or omit files to read stdin.'
+      'Usage: lino-check [--json] [--scope] [--config FILE] [--rule NAME=warning|info|error|ignored] [FILE ...]\nUse - or omit files to read stdin.\n--scope shares reference uses across the files for unused-definition.'
     );
     return;
   }
@@ -27,9 +28,9 @@ function main() {
     !config ||
     typeof config !== 'object' ||
     Array.isArray(config) ||
-    Object.keys(config).some((key) => key !== 'rules')
+    Object.keys(config).some((key) => key !== 'rules' && key !== 'publicIds')
   )
-    throw Error('Expected a config object with rules');
+    throw Error('Expected a config object with rules and optional publicIds');
   checkDocument('', config);
   const rules = { ...config.rules };
   for (const pair of values.rule ?? []) {
@@ -44,6 +45,8 @@ function main() {
   }
   checkDocument('', { rules });
   const results = [];
+  const used = values.scope ? new Set() : null;
+  const onReference = used ? (id) => used.add(id) : undefined;
   if (!files.length) files.push('-');
   let status = 0;
   for (const file of files) {
@@ -51,7 +54,11 @@ function main() {
     let diagnostics;
     try {
       source = readFileSync(file === '-' ? 0 : file, 'utf8');
-      diagnostics = checkDocument(source, { rules });
+      diagnostics = checkDocument(source, {
+        rules,
+        publicIds: config.publicIds,
+        onReference,
+      });
     } catch (error) {
       status = Math.max(status, source === undefined ? 2 : 1);
       diagnostics = [
@@ -63,6 +70,15 @@ function main() {
         },
       ];
     }
+    results.push({ file, diagnostics });
+  }
+  for (const result of results) {
+    if (used) {
+      result.diagnostics = result.diagnostics.filter(
+        (d) => d.rule !== 'unused-definition' || !used.has(d.id)
+      );
+    }
+    const { file, diagnostics } = result;
     for (const d of diagnostics) {
       if (d.severity === 'error') status = Math.max(status, 1);
       if (values.json) continue;
@@ -74,7 +90,6 @@ function main() {
         `${file}:${d.start.line}:${d.start.column} ${d.severity} ${d.rule}${id}${first} ${d.message}`
       );
     }
-    if (values.json) results.push({ file, diagnostics });
   }
   if (values.json) console.log(JSON.stringify(results));
   process.exitCode = status;

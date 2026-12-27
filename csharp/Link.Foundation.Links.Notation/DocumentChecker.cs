@@ -19,6 +19,8 @@ public static class DocumentChecker
     public static IReadOnlyList<Diagnostic> Check(string source, IReadOnlyDictionary<string, string>? rules = null)
     {
         var reports = new List<Diagnostic>();
+        var checkUses = (rules?.GetValueOrDefault("unused-definition") ?? "ignored") != "ignored";
+        var used = new HashSet<string>();
         var definitions = new Dictionary<string, Position>();
         int line = 1, column = 1;
 
@@ -50,8 +52,10 @@ public static class DocumentChecker
             {
                 if (!definitions.TryAdd(id, new Position(line, column)))
                     Report("duplicate-definition", token, definitions[id]);
+                else if (checkUses) Report("unused-definition", token);
                 if (Regex.IsMatch(id, @"^[0-9]+\z")) Report("numeric-id", token);
             }
+            else if (checkUses) used.Add(id);
             if (token.Quote == null && Regex.IsMatch(text, "%[a-fA-F0-9]{2}")) Report("percent-encoding", token);
             if (Regex.IsMatch(text, @"^0[xX][a-fA-F0-9]{4,}\z")) Report("hex-encoding", token);
             if (text.Length >= 8 && text.Length % 4 == 0 && Regex.IsMatch(text, @"^[a-zA-Z0-9+/]+={1,2}\z"))
@@ -101,6 +105,7 @@ public static class DocumentChecker
         }
 
         Visit(new Parser().ParseCst(source), false);
+        reports.RemoveAll(d => d.Rule == "unused-definition" && used.Contains(d.Id!));
         return reports;
     }
 }

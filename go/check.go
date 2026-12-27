@@ -2,6 +2,7 @@ package lino
 
 import (
 	"regexp"
+	"slices"
 	"strings"
 	"unicode/utf16"
 )
@@ -40,6 +41,10 @@ func CheckDocument(source string, rules map[string]string) ([]DocumentDiagnostic
 	if err != nil {
 		return nil, err
 	}
+	var used map[string]bool
+	if level := rules["unused-definition"]; level != "" && level != "ignored" {
+		used = make(map[string]bool)
+	}
 	pos := DocumentPosition{1, 1}
 	definitions := map[string]DocumentPosition{}
 	var reports []DocumentDiagnostic
@@ -73,10 +78,16 @@ func CheckDocument(source string, rules map[string]string) ([]DocumentDiagnostic
 				report("duplicate-definition", t, &first)
 			} else {
 				definitions[id] = pos
+				if used != nil {
+					report("unused-definition", t, nil)
+				}
 			}
 			if numericID.MatchString(id) {
 				report("numeric-id", t, nil)
 			}
+		}
+		if !definition && used != nil {
+			used[id] = true
 		}
 		if t.Quote == "" && percentEncoding.MatchString(text) {
 			report("percent-encoding", t, nil)
@@ -150,5 +161,7 @@ func CheckDocument(source string, rules map[string]string) ([]DocumentDiagnostic
 		}
 	}
 	visit(root, false)
-	return reports, nil
+	return slices.DeleteFunc(reports, func(d DocumentDiagnostic) bool {
+		return d.Rule == "unused-definition" && used[*d.ID]
+	}), nil
 }

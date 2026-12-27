@@ -1,0 +1,5 @@
+review-policy:
+  read-only true
+  timeout-ms 300000
+profile review uses review-policy
+profile audit uses review-policy

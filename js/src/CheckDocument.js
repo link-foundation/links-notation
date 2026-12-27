@@ -1,6 +1,8 @@
 import { Parser } from './Parser.js';
 
 const messages = {
+  'unused-definition':
+    'No reference to this ID was found. For a setting, try an anonymous statement such as defaults timeout-ms 60000. Declare externally used IDs in publicIds.',
   'duplicate-definition':
     'Multiple definitions of this ID. For a shared relation, drop the colon at each use. Otherwise define it once and refer to it by ID.',
   'prefer-indentation':
@@ -24,8 +26,18 @@ function indent(line) {
   return head?.kind === 'whitespace' ? head.text.length : 0;
 }
 
-/** Check one document. Each rule defaults to a warning. Syntax errors still throw. */
-export function checkDocument(source, { rules = {} } = {}) {
+/** Check one document. Enable unused-definition explicitly. Syntax errors still throw. */
+export function checkDocument(
+  source,
+  { rules = {}, publicIds = [], onReference } = {}
+) {
+  if (
+    !Array.isArray(publicIds) ||
+    publicIds.some((id) => typeof id !== 'string')
+  )
+    throw new TypeError('Expected publicIds to be an array of strings');
+  if (onReference !== undefined && typeof onReference !== 'function')
+    throw new TypeError('Expected an onReference function');
   if (!rules || typeof rules !== 'object' || Array.isArray(rules))
     throw new TypeError('Expected a rules object');
   for (const [rule, severity] of Object.entries(rules)) {
@@ -36,6 +48,10 @@ export function checkDocument(source, { rules = {} } = {}) {
   }
   const diagnostics = [];
   const definitions = new Map();
+  const used =
+    rules['unused-definition'] && rules['unused-definition'] !== 'ignored'
+      ? new Set(publicIds)
+      : null;
   let line = 1,
     column = 1,
     offset = 0;
@@ -64,9 +80,14 @@ export function checkDocument(source, { rules = {} } = {}) {
     if (definition) {
       const first = definitions.get(value);
       if (first) report('duplicate-definition', token, first);
-      else
+      else {
         definitions.set(value, { line, column, offset, length: text.length });
+        if (used) report('unused-definition', token);
+      }
       if (/^[0-9]+$/.test(value)) report('numeric-id', token);
+    } else {
+      used?.add(value);
+      onReference?.(value);
     }
     if (token.quote === null && /%[a-fA-F0-9]{2}/.test(text))
       report('percent-encoding', token);
@@ -133,5 +154,10 @@ export function checkDocument(source, { rules = {} } = {}) {
     }
   }
   visit(new Parser().parseCst(source));
-  return diagnostics;
+  // Defer the decision until forward uses and cycles have been seen.
+  return used
+    ? diagnostics.filter(
+        (d) => d.rule !== 'unused-definition' || !used.has(d.id)
+      )
+    : diagnostics;
 }

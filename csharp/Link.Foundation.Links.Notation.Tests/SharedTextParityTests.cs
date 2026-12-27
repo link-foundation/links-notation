@@ -90,7 +90,7 @@ public static class SharedTextParityTests
         {
             TestContext.Current.CancellationToken.ThrowIfCancellationRequested();
             var fields = row.Split('\t');
-            var diagnostics = DocumentChecker.Check(fields[1].Replace("\\n", "\n").Replace("\\r", "\r"));
+            var diagnostics = DocumentChecker.Check(fields[1].Replace("\\n", "\n").Replace("\\r", "\r"), new Dictionary<string, string> { ["unused-definition"] = "warning" });
             var actual = string.Join(",", diagnostics.Select(d => d.Rule + "@" + At(d.Start) + (d.First == null ? "" : "/" + At(d.First))));
             Assert.Equal(fields[2], actual.Length == 0 ? "-" : actual);
         }

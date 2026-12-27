@@ -8,19 +8,25 @@ namespace LinkFoundation\LinksNotation;
 final class DocumentChecker
 {
     private array $definitions = [];
+    private array $used = [];
+    private bool $checkUses;
     private array $reports = [];
     private int $line = 1;
     private int $column = 1;
 
     private function __construct(private array $rules)
     {
+        $this->checkUses = ($rules['unused-definition'] ?? 'ignored') !== 'ignored';
     }
 
     public static function check(string $source, array $rules = []): array
     {
         $checker = new self($rules);
         $checker->visit((new Parser())->parseCst($source), false);
-        return $checker->reports;
+        return array_values(array_filter(
+            $checker->reports,
+            static fn ($d) => $d['rule'] !== 'unused-definition' || !isset($checker->used[$d['id']])
+        ));
     }
 
     private function advance(string $text): void
@@ -54,10 +60,15 @@ final class DocumentChecker
                 $this->report('duplicate-definition', $token, $this->definitions[$id]);
             } else {
                 $this->definitions[$id] = [$this->line, $this->column];
+                if ($this->checkUses) {
+                    $this->report('unused-definition', $token);
+                }
             }
             if (preg_match('/^[0-9]+\z/', $id)) {
                 $this->report('numeric-id', $token);
             }
+        } elseif ($this->checkUses) {
+            $this->used[$id] = true;
         }
         if ($token->quote === null && preg_match('/%[0-9a-fA-F]{2}/', $text)) {
             $this->report('percent-encoding', $token);

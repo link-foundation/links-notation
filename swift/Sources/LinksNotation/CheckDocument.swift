@@ -23,10 +23,12 @@ private func indent(_ row: CstNode) -> Int {
     return head.text.utf16.count
 }
 
-/// Check one document. Each rule defaults to a warning.
+/// Check one document. Enable unused-definition explicitly.
 public func checkDocument(_ source: String, rules: [String: String] = [:]) throws -> [DocumentDiagnostic] {
     var reports = [DocumentDiagnostic]()
     // Swift strings use canonical equivalence. IDs compare by exact decoded spelling.
+    let checkUses = (rules["unused-definition"] ?? "ignored") != "ignored"
+    var used = Set<[UInt8]>()
     var definitions = [[UInt8]: DocumentPosition]()
     var line = 1
     var column = 1
@@ -60,8 +62,11 @@ public func checkDocument(_ source: String, rules: [String: String] = [:]) throw
                 report("duplicate-definition", token, first)
             } else {
                 definitions[key] = DocumentPosition(line: line, column: column)
+                if checkUses { report("unused-definition", token) }
             }
             if !id.isEmpty && id.utf8.allSatisfy({ (48...57).contains($0) }) { report("numeric-id", token) }
+        } else if checkUses {
+            used.insert(Array(id.utf8))
         }
         if token.quote == nil && text.range(of: "%[a-fA-F0-9]{2}", options: .regularExpression) != nil {
             report("percent-encoding", token)
@@ -117,5 +122,6 @@ public func checkDocument(_ source: String, rules: [String: String] = [:]) throw
         }
     }
     try visit(Parser().parseCst(source), inherits: false)
+    reports.removeAll { $0.rule == "unused-definition" && used.contains(Array(($0.id ?? "").utf8)) }
     return reports
 }
