@@ -511,3 +511,30 @@ test("registry permission errors fail immediately", async () => {
   assert.equal(attempts, 1);
   assert.equal(result.failures, 1);
 });
+
+test("read-only main audits direct recovery to the original push", async () => {
+  for (const eventName of ["workflow_dispatch", "schedule"]) {
+    const errors = [];
+    const result = await audit({
+      versions,
+      eventName,
+      releaseResult: "skipped",
+      fetcher: mockFetch((url) =>
+        url.includes("maven2/io/github/link-foundation/links-notation/") ||
+        url.endsWith("/releases/tags/kotlin_1.2.3")
+          ? new Response(null, { status: 404 })
+          : null,
+      ),
+      log: (line) => {
+        if (line.startsWith("::error::")) errors.push(line);
+      },
+    });
+    assert.equal(result.failures, 2);
+    assert.equal(errors.length, 2);
+    for (const error of errors) {
+      assert.ok(error.includes(eventName));
+      assert.match(error, /original push to main for 1\.2\.3/);
+      assert.doesNotMatch(error, /failed jobs of this CI run/);
+    }
+  }
+});

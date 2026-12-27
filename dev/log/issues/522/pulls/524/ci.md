@@ -56,6 +56,34 @@ No PR run establishes that the prepared version has been released.
 [iosgate]: https://github.com/link-foundation/links-notation/actions/runs/51980960430/job/160851500151
 [central]: https://github.com/link-foundation/links-notation/actions/runs/51980960430/job/160852219138
 
+## Main after #517
+
+[Run 52012462948][dispatch] on 6e8c643 used workflow_dispatch. All ten
+language gates passed. Only the [audit][dispatched-audit] failed. Its
+artifact matched the first #486 audit byte for byte. Java and Kotlin
+0.35.0 were still missing at lines 186 and 190. The suggested rerun of
+that same workflow cannot publish because only pushes to main can do so.
+
+The test named `read-only main audits direct recovery to the original push`
+recreates a missing Maven version and a missing GitHub release in both
+scheduled and manually dispatched runs. The audit still fails and points
+to the push for the corresponding version. Check its validation and
+provider logs before retrying failed jobs. Keep immutable release tags on
+the original source. A later dispatch can verify the result.
+
+[dispatch]: https://github.com/link-foundation/links-notation/actions/runs/52012462948
+[dispatched-audit]: https://github.com/link-foundation/links-notation/actions/runs/52012462948/job/160868140065
+
+## Hosted dependency checks
+
+Run 52025537813 on 20fb77b2 passed all ten language gates. The other
+five workflows passed, including the stable dependency check. The eight
+Dependabot alerts on main were compared against the exact lock paths.
+Alerts 57 and 58 affect docutils below 0.23.1. Both Python templates
+resolve 0.23.2. Alerts 49, 51 and 53 through 56 affect minimatch 11.0.6
+through 11.0.9. All six locks resolve minimatch 11.0.27. The two artifact
+actions also resolve 5.1.9, outside that range.
+
 ## Local checks
 
 | Component | Evidence |

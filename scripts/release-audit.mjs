@@ -141,6 +141,7 @@ export async function audit({
   // or "skipped"), or "" when the caller does not know it. An aggregate
   // failure can mean partial publication; only skipped means no publisher ran.
   releaseResult = "",
+  eventName = "",
   pause = (milliseconds) =>
     new Promise((resolve) => setTimeout(resolve, milliseconds)),
 }) {
@@ -204,6 +205,14 @@ export async function audit({
     log(`${error ? "::error::" : "::notice::"}${message}`);
     if (error) failures++;
   };
+  const reportMissing = (message, version, recovery) => {
+    if (!expectPublished) return report(message, false);
+    if (releaseSkipped && ["workflow_dispatch", "schedule"].includes(eventName))
+      return report(
+        `${message}. A ${eventName} run cannot publish. Check the original push to main for ${version} and re-run its failed jobs after correcting the failure (docs/releases.md).`,
+      );
+    report(message + recovery);
+  };
   for (const target of registryTargets(versions)) {
     const record = {
       language: target.name,
@@ -266,13 +275,12 @@ export async function audit({
       if (!present) {
         // On main the version must exist, so the error names the fix.
         const absent = `${target.name}: ${record.version} is absent from ${target.registry}`;
-        report(
-          !expectPublished
-            ? absent
-            : releaseSkipped
-              ? `${absent}; the release job did not run to completion (skipped). Check the event and validation stages. Fix or re-run the failed jobs of this CI run (docs/releases.md).`
-              : `${absent}. To publish it, ${target.setup}, then re-run the main CI run (docs/releases.md).${releaseResult === "failure" || releaseResult === "cancelled" ? ` The release result is ${releaseResult}; inspect this provider's job. Other providers may have delivered successfully.` : ""}`,
-          expectPublished,
+        reportMissing(
+          absent,
+          record.version,
+          releaseSkipped
+            ? "; the release job did not run to completion (skipped). Check the event and validation stages. Fix or re-run the failed jobs of this CI run (docs/releases.md)."
+            : `. To publish it, ${target.setup}, then re-run the main CI run (docs/releases.md).${releaseResult === "failure" || releaseResult === "cancelled" ? ` The release result is ${releaseResult}; inspect this provider's job. Other providers may have delivered successfully.` : ""}`,
         );
         continue;
       }
@@ -321,11 +329,10 @@ export async function audit({
       await response.body?.cancel();
       if (response.status === 404) {
         const missing = `${target.name}: registry version ${record.version} has no GitHub release ${tag}`;
-        report(
-          expectPublished
-            ? `${missing}. To complete delivery, re-run the provider's publish job for ${record.version} and verify the release tag (docs/releases.md).`
-            : missing,
-          expectPublished,
+        reportMissing(
+          missing,
+          record.version,
+          `. To complete delivery, re-run the provider's publish job for ${record.version} and verify the release tag (docs/releases.md).`,
         );
       } else if (!response.ok)
         throw new Error(`GitHub release ${tag}: HTTP ${response.status}`);
@@ -364,6 +371,7 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
       process.env.GITHUB_REPOSITORY || "link-foundation/links-notation",
     verbose: process.env.CI_VERBOSE === "true",
     releaseResult: process.env.RELEASE_RESULT ?? "",
+    eventName: process.env.GITHUB_EVENT_NAME ?? "",
   });
   if (process.env.AUDIT_REPORT)
     writeFileSync(

@@ -60,7 +60,7 @@ The numbers refer to pull requests in link-foundation/links-notation.
 | #506 | clang-format v23.1.8 hook and tool pins |
 | #509 | setup-node, setup-php, Pages artifact, CodeQL and TruffleHog |
 | #510 | uv projects with current Ruff, mypy and MyST floors |
-| #512 | docutils 0.23.1 and matching hashed locks |
+| #512 | docutils 0.23.2 and matching hashed locks |
 | #513 | Refresh seven npm directories and update Vite to 8.4.6 |
 | #515, #516 | lino-arguments 0.6.0 in both Rust templates |
 | #517 | clang-format, clang-tidy, Conan and uv with hashed locks |
