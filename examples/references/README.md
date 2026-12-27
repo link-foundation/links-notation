@@ -63,7 +63,9 @@ node js/bin/lino-check.js --rule unused-definition=error examples/references/neg
 ```
 
 The [negative global file](negative/global.lino) reproduces the original
-seven unused IDs. The [overlay](negative/trial.lino) reconstructs the
-four section names from the proposed settings. The [one-shot input](negative/once.lino)
-defines just one unnecessary ID. Keep layers separate. Concatenating them
-creates four additional conflicts. See the [migration guide](../../docs/checking-documents.md).
+seven unused IDs. The original [overlay](negative/trial.lino) defines four
+section names. The [one-shot input](negative/once.lino) defines just one
+unnecessary ID. Keep layers separate. Concatenating them creates four
+additional conflicts. See the [migration guide][guide].
+
+[guide]: ../../docs/checking-documents.md
