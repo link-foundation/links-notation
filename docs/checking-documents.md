@@ -1,14 +1,38 @@
 # Check a Links Notation document
 
-Choose a policy for the reader of the file. Parsing checks syntax.
-[Reference resolution](reference-graphs.md) gives each decoded ID a
-single identity in a forest and rejects multiple definitions. Other
-interpreters may allow reassignment or accumulate values. The checker
-offers advice without changing either API or writing to your files.
+Start with ordinary statements. Use a bare name for a reference, including
+an external ID supplied by the application. A single name can appear in
+many links without a local definition.
 
-## Decide what the name means
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
 
-Save this as `bad.lino`.
+Parsing gives two anonymous roots with three ordered values each.
+[Resolution](reference-graphs.md) turns the two `defaults` leaves into
+edges to one node. The application decides that `60000` is a duration in
+milliseconds. LiNo has no built-in configuration vocabulary or merge rules.
+
+## Migrate by checking the graph
+
+Ask **what needs a stable ID, and where is that ID used?** A name with a
+colon and values defines that ID throughout the graph. A childless `x:`
+is a leaf like `x`. Indentation never creates a namespace.
+
+**Negative example.** This parses and resolves, yet the only statement
+defines a node that nobody uses.
+
+```lino
+defaults: (timeout-ms 60000)
+```
+
+If the intended statement has three arguments including the relation,
+write `defaults timeout-ms 60000` as above. Removing only the colon would
+leave two values including a nested link. Keeping indented children under
+a plain head can expand paths into extra roots.
+
+**Negative inventory example.** Save as `bad.lino`.
 
 ```lino
 inventory:
@@ -18,32 +42,43 @@ inventory:
     implementations: rust
 ```
 
-A successful round trip preserves both definitions. The different parents
-do not create separate scopes. The checker reports `implementations` at
-5:5 and points back to 3:5. For a relation used in two statements, write
-the [inventory example](../examples/inventory.lino) this way.
+A round trip preserves both definitions of `implementations`. Strict
+resolution rejects the second one. The checker reports 5:5 and points
+back to 3:5. The three outer definitions also lack an observable use.
+When these are two inventory facts, use [two anonymous roots](../examples/inventory.lino).
 
 ```lino
-inventory:
-  first:
-    implementations js
-  second:
-    implementations rust
+inventory first implementations js
+inventory second implementations rust
 ```
 
-Each statement is an anonymous link with two values. Its first value
-refers to the shared relation. A reference can come from outside the file.
-If the two records share **one list**, define that list once instead.
+If both records need one list, give that list an ID so each can refer to it.
 
 ```lino
 implementations: js rust
-first: implementations
-second: implementations
+inventory first uses implementations
+inventory second uses implementations
 ```
 
-If the records need **different named lists**, give each list its own ID.
-Never remove colons mechanically. Either site could be the real definition,
-and changing a definition to an anonymous link changes the graph.
+| Source | Parsed | Resolved |
+| --- | --- | --- |
+| `implementations: js rust` | ID and two leaves | One node with two edges |
+| `inventory first uses implementations` | Four leaves | Last edge to list |
+| `inventory second uses implementations` | Four leaves | Same final handle |
+
+### Checklist for reviewers and AI assistants
+
+1. State the intended roots and ordered arguments. Identify the application
+   responsible for interpreting them.
+2. Justify each definition with a specific reference, public lookup or
+   intentional syntax demonstration. Prefer an ordinary relation otherwise.
+3. Check independent examples separately. Run the consumer before and after
+   any migration. Compare resolved handles, root counts and ordered edges.
+4. Preserve stored bytes and public IDs until compatibility is tested.
+   Never remove colons automatically. The checker reads files without edits.
+
+See [the runnable layers and negative fixtures](../examples/references/README.md)
+and [consumer checklist](consumer-rollout.md).
 
 ## Run locally or in CI
 
@@ -58,14 +93,15 @@ npx lino-check --json < bad.lino
 npx lino-check --rule duplicate-definition=error examples/inventory.lino
 ```
 
-All seven rules start at `warning`. Save a project policy in `lino.json`.
+The original seven rules default to warnings. Enable the additional
+advisory explicitly for docs and configuration. Copy the
+[recommended policy](../js/lino-docs.json) to `lino.json`.
 
 ```json
 {
   "rules": {
     "duplicate-definition": "error",
-    "prefer-indentation": "info",
-    "numeric-id": "ignored"
+    "unused-definition": "warning"
   }
 }
 ```
@@ -80,7 +116,41 @@ their codec. No configuration is loaded implicitly.
 - Exit 2 signals invalid arguments, configuration or unreadable files.
   The highest status wins. A bad input file leaves other files checkable.
 
+### Use the same policy in a consumer
+
+Pin the package in your lockfile and run these commands after installation.
+
+```sh
+npx lino-check --config lino.json --rule unused-definition=error examples/*.lino
+npx lino-check --config lino.json --rule unused-definition=error --markdown README.md
+npx lino-check --config lino.json --scope vocabulary.lino references.lino
+```
+
+`--markdown` checks each top-level `lino` fence and each literal single-line
+quoted `--config-lino` argument in prose or sh, bash, shell and console
+fences. Use simple quotes without shell escapes or expansions. Reports
+point into the Markdown source. Use standalone files for generated or
+multiline CLI arguments.
+
+`--scope` lets a leaf in any supplied file count as a use in the others.
+It never joins documents or changes duplicate checks. Do not use it for
+independent layers. It cannot be combined with `--markdown`.
+
+For a public root looked up by a consumer, add a top-level
+`"publicIds": ["entry point"]` alongside `rules`. List exact decoded names.
+Limit this exception to files that expose that API. Check intentional
+syntax and negative fixtures in separate runs with expected findings.
+Use `--rule unused-definition=ignored` when the policy does not apply.
+
 ## Prefer readable links
+
+- **unused-definition** reports the first definition of each ID with no
+  observable leaf reference. Nested definitions count too. A bare use,
+  a childless named leaf, a forward reference, a self-edge or a cycle
+  counts as use. A comment, a substring in a longer string or a second
+  definition does not. The check uses decoded IDs in parsed tokens.
+  This is advice about local evidence, independent of reachability or
+  syntax validity.
 
 - **duplicate-definition** tracks named links with values in source
   order. `x: a`, `'x': b` and `~1{78}: c` define the same decoded ID.
@@ -91,9 +161,8 @@ their codec. No configuration is loaded implicitly.
   grouped values after an ID. The group must begin with a reference and
   contain values. Try `a b` for `(a b)`. Keep structural parentheses such
   as `((a b))`, `()` and `(a)`. Check the parsed tree after editing.
-- **numeric-id** flags definitions with an all-ASCII-digit ID. Prefer
-  `language: rust` to opaque labels like `42: rust`. Counts and numeric
-  references such as the value in `count: 42` are fine.
+- **numeric-id** flags definitions with an all-ASCII-digit ID. Choose a
+  descriptive public name where possible. Counts like `count 42` are fine.
 - **percent-encoding** detects a percent sign and two hex digits in an
   unquoted token. Write `'New York'` for a human name. Quote a literal
   URL as a whole to preserve punctuation, including its colon.
@@ -107,7 +176,8 @@ their codec. No configuration is loaded implicitly.
   contains no ASCII controls or DEL. Prefer `x` to `~1{78}`. Keep literals
   for binary data, control characters or exact protocol requirements.
 
-For example, consider replacing `root: (first x) (second y)` with
+For a public entry point named `root`, consider replacing
+`root: (first x) (second y)` with
 
 ```lino
 root:

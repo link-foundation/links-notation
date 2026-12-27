@@ -2,6 +2,20 @@
 
 Java implementation of the Links Notation parser.
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../docs/checking-documents.md).
+
 ## Installation
 
 ### Maven
@@ -183,6 +197,8 @@ parent
 
 ### Indented ID Syntax
 
+Here an external database looks up the record by ID `3`.
+
 ```lino
 3:
   papa
@@ -248,11 +264,11 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 Both comments are gone by the time the document is read, leaving the single
-link `(deploy: staging)`. A `#` only opens a comment where a reference could
+link `(deploy staging)`. A `#` only opens a comment where a reference could
 begin, so a `#` inside a token (`issue#1047`) and a `#` inside a delimited
 reference (`"#"`) stay ordinary characters. Where a reference could begin, a
 `#` opens a comment when only indentation stands before it on its line, or when
@@ -268,8 +284,8 @@ Comments are on by default, and a parser can be told to read `#` as an ordinary
 character again, for documents written before comments existed:
 
 ```java
-String document = "# the machines this deploys to\ndeploy: staging # only staging, for now\n";
-System.out.println(new Parser().parse(document).get(0).format(false)); // (deploy: staging)
+String document = "# the machines this deploys to\ndeploy staging # only staging, for now\n";
+System.out.println(new Parser().parse(document).get(0).format(false)); // (deploy staging)
 
 System.out.println(new Parser(false).parse("# a b\n").get(0).format(false)); // (# a b)
 ```

@@ -1,5 +1,10 @@
 # Resolve a forest into a graph
 
+Start with an anonymous statement like `defaults timeout-ms 60000`.
+Parsing yields three ordered references. Resolution assigns handles to
+their decoded IDs. An application can then interpret the last value as a
+duration. Introduce a definition when another statement needs its identity.
+
 Run the optional [document checker](checking-documents.md) on the source
 to locate repeated definitions before resolving. Parsing alone allows
 them, and other interpreters can choose their own policy.

@@ -6,6 +6,20 @@
 
 Реализация парсера Links Notation для Python.
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../docs/checking-documents.md).
+
 ## Установка
 
 ```bash
@@ -18,7 +32,7 @@ pip install links-notation
 from links_notation import Parser
 
 parser = Parser()
-links = parser.parse("папа (любитМаму: любит маму)")
+links = parser.parse("defaults timeout-ms 60000")
 
 # Обращение к распарсенным связям
 for link in links:
@@ -152,7 +166,7 @@ for link in parse_chunks(["одна свя", "зь\nвторая связь"]):
 ```python
 from links_notation import Link, Parser
 
-links: list[Link] = Parser().parse("папа (любитМаму: любит маму)")
+links: list[Link] = Parser().parse("defaults timeout-ms 60000")
 ```
 
 Состояние типизации: все публичные функции, методы и классы аннотированы, CI
@@ -327,11 +341,11 @@ print(format_links(parser.parse(text)))
 
 ```lino
 # машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 ```
 
 К моменту чтения документа обоих комментариев уже нет, остаётся одна связь
-`(deploy: staging)`. `#` открывает комментарий только там, где могла бы
+`(deploy staging)`. `#` открывает комментарий только там, где могла бы
 начаться ссылка, поэтому `#` внутри токена (`issue#1047`) и `#` внутри ссылки
 в кавычках (`"#"`) остаются обычными символами. В начале строки, после любого
 отступа, `#` всегда открывает комментарий. Дальше в строке он открывает его
@@ -347,8 +361,8 @@ deploy: staging # пока только staging
 обычный символ - для документов, написанных до появления комментариев:
 
 ```python
-document = "# машины, на которые идёт выкладка\ndeploy: staging # пока только staging\n"
-print(format_links(Parser().parse(document)))  # (deploy: staging)
+document = "# машины, на которые идёт выкладка\ndeploy staging # пока только staging\n"
+print(format_links(Parser().parse(document)))  # (deploy staging)
 
 print(format_links(Parser(comments=False).parse("# a b\n")))  # (# a b)
 ```

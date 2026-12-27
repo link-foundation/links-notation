@@ -2,6 +2,20 @@
 
 PHP implementation of the Links Notation (lino) parser and formatter.
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../docs/checking-documents.md).
+
 ## Installation
 
 ### Composer
@@ -243,6 +257,8 @@ parent
 
 ### Indented ID Syntax
 
+Here an external database looks up the record by ID `3`.
+
 ```lino
 3:
   papa
@@ -292,11 +308,11 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 Both comments are gone by the time the document is read, leaving the single
-link `(deploy: staging)`. A `#` opens a comment at the start of a line, and
+link `(deploy staging)`. A `#` opens a comment at the start of a line, and
 later on a line when it follows whitespace and is followed by whitespace, a
 parenthesis, a colon or the end of the document. Every other `#` is an
 ordinary character: inside a token (`issue#1047`), inside a delimited
@@ -320,8 +336,8 @@ Comments are on by default, and a parser can be told to read `#` as an ordinary
 character again, for documents written before comments existed:
 
 ```php
-$document = "# the machines this deploys to\ndeploy: staging # only staging, for now\n";
-echo Formatter::formatLinks((new Parser())->parse($document)); // (deploy: staging)
+$document = "# the machines this deploys to\ndeploy staging # only staging, for now\n";
+echo Formatter::formatLinks((new Parser())->parse($document)); // (deploy staging)
 
 $plain = new Parser(comments: false);
 echo Formatter::formatLinks($plain->parse("# a b\n")); // (# a b)

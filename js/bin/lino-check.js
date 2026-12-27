@@ -2,10 +2,39 @@
 import { readFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { checkDocument } from '../dist/index.js';
+import { examples } from './markdown.js';
+
+function checkSnippet(snippet, options) {
+  const position = (p) => ({
+    ...p,
+    offset: p.offset + snippet.offset,
+    line: p.line + snippet.line - 1,
+    column: p.column + (p.line === 1 ? snippet.column - 1 : 0),
+  });
+  try {
+    return checkDocument(snippet.source, options).map((d) => ({
+      ...d,
+      start: position(d.start),
+      ...(d.first && { first: position(d.first) }),
+    }));
+  } catch (error) {
+    return [
+      {
+        rule: 'syntax',
+        severity: 'error',
+        message: error.message,
+        start: position(
+          error.location?.start ?? { line: 1, column: 1, offset: 0 }
+        ),
+      },
+    ];
+  }
+}
 
 function main() {
   const { values, positionals: files } = parseArgs({
     options: {
+      markdown: { type: 'boolean' },
       scope: { type: 'boolean' },
       config: { type: 'string' },
       rule: { type: 'string', multiple: true },
@@ -16,10 +45,12 @@ function main() {
   });
   if (values.help) {
     console.log(
-      'Usage: lino-check [--json] [--scope] [--config FILE] [--rule NAME=warning|info|error|ignored] [FILE ...]\nUse - or omit files to read stdin.\n--scope shares reference uses across the files for unused-definition.'
+      'Usage: lino-check [--json] [--scope | --markdown] [--config FILE] [--rule NAME=warning|info|error|ignored] [FILE ...]\nUse - or omit files to read stdin.\n--scope shares reference uses across the files for unused-definition.\n--markdown checks independent lino fences and quoted --config-lino arguments.'
     );
     return;
   }
+  if (values.scope && values.markdown)
+    throw Error('Markdown examples must be checked independently');
   const config =
     values.config === undefined
       ? {}
@@ -51,24 +82,34 @@ function main() {
   let status = 0;
   for (const file of files) {
     let source;
-    let diagnostics;
     try {
       source = readFileSync(file === '-' ? 0 : file, 'utf8');
-      diagnostics = checkDocument(source, {
+    } catch (error) {
+      status = 2;
+      results.push({
+        file,
+        diagnostics: [
+          {
+            rule: 'io',
+            severity: 'error',
+            start: { line: 1, column: 1, offset: 0 },
+            message: error.message,
+          },
+        ],
+      });
+      continue;
+    }
+    const snippets = values.markdown
+      ? examples(source)
+      : [{ source, line: 1, column: 1, offset: 0 }];
+    const diagnostics = [];
+    for (const snippet of snippets) {
+      for (const d of checkSnippet(snippet, {
         rules,
         publicIds: config.publicIds,
         onReference,
-      });
-    } catch (error) {
-      status = Math.max(status, source === undefined ? 2 : 1);
-      diagnostics = [
-        {
-          rule: source === undefined ? 'io' : 'syntax',
-          severity: 'error',
-          start: error.location?.start ?? { line: 1, column: 1, offset: 0 },
-          message: error.message,
-        },
-      ];
+      }))
+        diagnostics.push(d);
     }
     results.push({ file, diagnostics });
   }

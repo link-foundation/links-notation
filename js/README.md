@@ -3,6 +3,20 @@
 JavaScript implementation of the Links Notation parser using Bun and
 Peggy.js parser generator.
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../docs/checking-documents.md).
+
 ## Installation
 
 ### Installing from npm
@@ -36,6 +50,8 @@ imported Node's `events` module, and browser bundles needed the `events`
 package installed as a polyfill.
 
 ### Check a whole document
+
+Negative example. Both records accidentally define the same ID.
 
 ```js
 import { checkDocument } from 'links-notation';
@@ -111,7 +127,7 @@ const parser = new Parser({
   maxDepth: 64,
 });
 
-const links: Link[] = parser.parse('(source: type target)');
+const links: Link[] = parser.parse('source type target');
 ```
 
 ### Basic Parsing
@@ -509,11 +525,11 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 Both comments are gone by the time the document is read, leaving the single
-link `(deploy: staging)`. A `#` opens a comment at the start of a line, and
+link `(deploy staging)`. A `#` opens a comment at the start of a line, and
 later on a line when it follows whitespace and is followed by whitespace, a
 parenthesis, a colon or the end of the document. Every other `#` is an
 ordinary character: inside a token (`issue#1047`), inside a delimited
@@ -532,8 +548,8 @@ character again, for documents written before comments existed:
 import { Parser, formatLinks } from 'links-notation';
 
 const document =
-  '# the machines this deploys to\ndeploy: staging # only staging, for now\n';
-console.log(formatLinks(new Parser().parse(document))); // (deploy: staging)
+  '# the machines this deploys to\ndeploy staging # only staging, for now\n';
+console.log(formatLinks(new Parser().parse(document))); // (deploy staging)
 
 const plain = new Parser({ comments: false });
 console.log(formatLinks(plain.parse('# a b\n'))); // (# a b)

@@ -170,3 +170,36 @@ test('public IDs and cross-file uses require explicit scope', () => {
   ).toBe(0);
   expect(() => lino.checkDocument('', { publicIds: 'abc' })).toThrow();
 });
+
+test('Markdown examples keep independent scopes and source positions', () => {
+  const md = [
+    '```lino',
+    'a: value',
+    '```',
+    '```lino',
+    'read a',
+    '```',
+    '```sh',
+    "start-agent --config-lino 'defaults: (timeout-ms 60000)'",
+    '```',
+    '~~~lino',
+    'x: a',
+    "'x': b",
+    '~~~',
+  ].join('\r\n');
+  const args = ['--markdown', '--json', '--rule', 'unused-definition=error'];
+  const result = run(args, md);
+  expect(result.status).toBe(1);
+  const [{ diagnostics }] = JSON.parse(result.stdout);
+  expect(
+    diagnostics.map((d) => [d.rule, d.start.line, d.start.column])
+  ).toEqual([
+    ['unused-definition', 2, 1],
+    ['unused-definition', 8, 28],
+    ['unused-definition', 11, 1],
+    ['duplicate-definition', 12, 1],
+  ]);
+  expect(diagnostics[1].start.offset).toBe(md.indexOf('defaults'));
+  expect(diagnostics[3].first.line).toBe(11);
+  expect(run([...args, '--scope'], md).status).toBe(2);
+});

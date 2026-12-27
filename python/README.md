@@ -6,6 +6,20 @@
 
 Python implementation of the Links Notation parser.
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../docs/checking-documents.md).
+
 ## Installation
 
 ```bash
@@ -18,7 +32,7 @@ pip install links-notation
 from links_notation import Parser
 
 parser = Parser()
-links = parser.parse("papa (lovesMama: loves mama)")
+links = parser.parse("defaults timeout-ms 60000")
 
 # Access parsed links
 for link in links:
@@ -34,7 +48,7 @@ from links_notation import Parser, format_links
 
 parser = Parser()
 
-# Parse simple links
+# The database retrieves this record by its public ID.
 links = parser.parse("(papa: loves mama)")
 print(links[0].id)  # 'papa'
 print(len(links[0].values))  # 2
@@ -149,7 +163,7 @@ instead of reporting `import-untyped`:
 ```python
 from links_notation import Link, Parser
 
-links: list[Link] = Parser().parse("papa (lovesMama: loves mama)")
+links: list[Link] = Parser().parse("defaults timeout-ms 60000")
 ```
 
 Typing status: every public function, method and class is annotated, and CI
@@ -322,11 +336,11 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 Both comments are gone by the time the document is read, leaving the single
-link `(deploy: staging)`. A `#` only opens a comment where a reference could
+link `(deploy staging)`. A `#` only opens a comment where a reference could
 begin, so a `#` inside a token (`issue#1047`) and a `#` inside a delimited
 reference (`"#"`) stay ordinary characters. At the start of a line, after any
 indentation, a `#` always opens a comment. Later on a line it opens one only
@@ -342,8 +356,8 @@ Comments are on by default, and a parser can be told to read `#` as an ordinary
 character again, for documents written before comments existed:
 
 ```python
-document = "# the machines this deploys to\ndeploy: staging # only staging, for now\n"
-print(format_links(Parser().parse(document)))  # (deploy: staging)
+document = "# the machines this deploys to\ndeploy staging # only staging, for now\n"
+print(format_links(Parser().parse(document)))  # (deploy staging)
 
 print(format_links(Parser(comments=False).parse("# a b\n")))  # (# a b)
 ```

@@ -7,6 +7,20 @@ C++17 implementation of Link Foundation's Links Notation (Lino) parser and
 formatter. It has no dependencies beyond the standard library and builds with
 CMake 3.16 or newer on GCC, Clang, Apple Clang and MSVC.
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../docs/checking-documents.md).
+
 ## Installation
 
 Every release publishes the `cpp/` folder as a source archive on the GitHub
@@ -64,7 +78,7 @@ target_link_libraries(your_target PRIVATE links_notation::links_notation)
 
 int main() {
   // Parse links notation
-  const std::vector<links_notation::Link> links = links_notation::parse("papa (lovesMama: loves mama)");
+  const std::vector<links_notation::Link> links = links_notation::parse("defaults timeout-ms 60000");
 
   // Format back to string
   std::cout << links_notation::format_links(links) << '\n';
@@ -279,7 +293,7 @@ them back exactly, byte for byte the same as the other implementations:
 
 ```cpp
 const links_notation::BinaryLinoCodec codec;
-const std::vector<std::uint8_t> bytes = codec.encode_text("papa (lovesMama: loves mama)");
+const std::vector<std::uint8_t> bytes = codec.encode_text("defaults timeout-ms 60000");
 std::cout << codec.decode_text(bytes) << '\n';
 
 // Version 2 features: external references, a range of arities, packed widths.
@@ -383,9 +397,12 @@ mama has house
 I'm a friendly AI.
 (I'm a friendly AI too.)
 (linksNotation: links notation)
+use linksNotation
 ```
 
 ### Indented Syntax
+
+Here an external database looks up the record by ID `3`.
 
 ```lino
 3:
@@ -426,11 +443,11 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 Both comments are gone by the time the document is read, leaving the single
-link `(deploy: staging)`. A `#` only opens a comment where a reference could
+link `(deploy staging)`. A `#` only opens a comment where a reference could
 begin, so a `#` inside a token (`issue#1047`) and a `#` inside a delimited
 reference (`"#"`) stay ordinary characters. At the start of a line, after any
 indentation, a `#` always opens a comment; later on a line it opens one only
@@ -447,8 +464,8 @@ character again, for documents written before comments existed:
 
 ```cpp
 const auto links =
-    links_notation::parse("# the machines this deploys to\ndeploy: staging # only staging, for now\n");
-std::cout << links_notation::format_links(links) << '\n';  // (deploy: staging)
+    links_notation::parse("# the machines this deploys to\ndeploy staging # only staging, for now\n");
+std::cout << links_notation::format_links(links) << '\n';  // (deploy staging)
 
 links_notation::ParserOptions options;
 options.comments = false;

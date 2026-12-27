@@ -128,7 +128,7 @@ as the PyPI publisher. See [release setup](docs/releases.md).
 
 Add a fragment under `changelog.d/` for each user-visible change. Release PRs
 combine the reviewed fragments into `CHANGELOG.md` and update all ten declared
-versions together. This PR prepares 0.35.1. Per-registry tags remain for
+versions together. Per-registry tags remain for
 existing consumers, especially Go's required `go/vVERSION` tag. One CI run
 waits for all ten native stages before calling `release.yml` and running the
 Python publishing jobs directly in `js.yml` (its PyPI publisher identity),
@@ -142,3 +142,12 @@ an administrator applies the file to the live ruleset after changing it. Use
 a pull request for changes to main. Wait for every check, inspect the whole
 diff, ensure no existing feature disappeared, update the PR title/body with
 reproduction and validation, and mark the completed draft ready.
+
+## Authoring examples
+
+Begin with anonymous statements and repeated references. Require a specific
+identity or reuse reason for every definition in introductory examples.
+An external ID can be a leaf. A name with a body is graph-wide, even inside
+another definition. Use the [review checklist](docs/checking-documents.md).
+Run `bun test ./js/tests/ReferenceExamples.test.js` to check the published
+snippets, CLI arguments, negative fixtures and ordered graph edges.

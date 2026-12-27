@@ -18,6 +18,11 @@
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/4e7eb0a883e9439280c1097381d46b50)](https://app.codacy.com/gh/link-foundation/links-notation?utm_source=github.com&utm_medium=referral&utm_content=link-foundation/links-notation&utm_campaign=Badge_Grade_Settings)
 [![CodeFactor](https://www.codefactor.io/repository/github/link-foundation/links-notation/badge)](https://www.codefactor.io/repository/github/link-foundation/links-notation)
 
+Start with **anonymous links**. In `defaults timeout-ms 60000` the three
+words are ordered references. Repeating a name refers to the same node
+anywhere in the graph. Indentation creates no private names. External IDs
+can be used without a local definition.
+
 Link Foundation's Links Notation Class Library.
 
 Development starts in JavaScript and is checked against all ten hand-written
@@ -30,46 +35,57 @@ This library gives you an ability to convert any string that contains
 links notation into a list of links and back to the string after
 modifications are made.
 
-Links notation is based on two concepts references and links. Each
-reference references other link. The notation supports links with any
-number of references to other links.
-
 ## Quick Start
+
+Each line makes a separate link. Reuse references freely.
+
+```lino
+defaults timeout-ms 900000
+defaults json true
+tool codex reasoning-effort high
+tool claude model sonnet
+profile review read-only true
+profile review timeout-ms 300000
+```
+
+**What needs a stable ID, and where is that ID used?** A colon with a
+body defines a node. A childless `name:` remains a leaf reference just
+like bare `name`. Here two profiles share one policy.
+
+```lino
+review-policy:
+  read-only true
+  timeout-ms 300000
+profile review uses review-policy
+profile audit uses review-policy
+```
+
+| Parsed tree | Resolved graph |
+| --- | --- |
+| Anonymous `[defaults, json, true]` | Three edges in that order |
+| Two `review-policy` leaves | Both point to the same policy handle |
+
+The application interprets timeouts as milliseconds and chooses how
+settings combine. LiNo supplies neither units nor merge rules.
 
 ### Reuse a relation across records
 
-In the [reference graph](docs/reference-graphs.md), an ID has one meaning
-throughout a document. This parses, but defines `implementations` twice.
-
 ```lino
-inventory:
-  first:
-    implementations: js
-  second:
-    implementations: rust
+inventory first implementations js
+inventory second implementations rust
 ```
 
-For a shared relation, drop the colon at both uses. Each anonymous link
-now starts with a reference to the same `implementations` ID.
-
-```lino
-inventory:
-  first:
-    implementations js
-  second:
-    implementations rust
-```
-
-For a named link, define it once and use its ID elsewhere. The optional
-[document checker](docs/checking-documents.md) points to both sites
-(line 5 and line 3, column 5) and leaves the decision to you. Try
-`npx lino-check examples/inventory.lino` after installing the npm package.
+Even `inventory`, `first` and `second` are references here. Both roots
+use the same `implementations` handle. Check the [runnable example](examples/inventory.lino)
+with `npx lino-check --rule unused-definition=error examples/inventory.lino`.
+See the [negative example and migration guide](docs/checking-documents.md)
+and [reference graphs](docs/reference-graphs.md).
 
 ### C&#35;
 
 ```csharp
 var parser = new Link.Foundation.Links.Notation.Parser();
-var links = parser.Parse("papa (lovesMama: loves mama)");
+var links = parser.Parse("defaults timeout-ms 60000");
 ```
 
 ### JavaScript
@@ -77,14 +93,14 @@ var links = parser.Parse("papa (lovesMama: loves mama)");
 ```javascript
 import { Parser } from "links-notation";
 const parser = new Parser();
-const links = parser.parse("papa (lovesMama: loves mama)");
+const links = parser.parse("defaults timeout-ms 60000");
 ```
 
 ### Rust
 
 ```rust
 use links_notation::parse_lino;
-let links = parse_lino("papa (lovesMama: loves mama)").unwrap();
+let links = parse_lino("defaults timeout-ms 60000").unwrap();
 ```
 
 ### Python
@@ -92,14 +108,14 @@ let links = parse_lino("papa (lovesMama: loves mama)").unwrap();
 ```python
 from links_notation import Parser
 parser = Parser()
-links = parser.parse("papa (lovesMama: loves mama)")
+links = parser.parse("defaults timeout-ms 60000")
 ```
 
 ### Go
 
 ```go
 import lino "github.com/link-foundation/links-notation/go"
-links, _ := lino.Parse("papa (lovesMama: loves mama)")
+links, _ := lino.Parse("defaults timeout-ms 60000")
 ```
 
 ### Java
@@ -107,7 +123,7 @@ links, _ := lino.Parse("papa (lovesMama: loves mama)")
 ```java
 import io.github.linkfoundation.linksnotation.Parser;
 Parser parser = new Parser();
-List<Link> links = parser.parse("papa (lovesMama: loves mama)");
+List<Link> links = parser.parse("defaults timeout-ms 60000");
 ```
 
 ### PHP
@@ -115,28 +131,28 @@ List<Link> links = parser.parse("papa (lovesMama: loves mama)");
 ```php
 use LinkFoundation\LinksNotation\Parser;
 $parser = new Parser();
-$links = $parser->parse("papa (lovesMama: loves mama)");
+$links = $parser->parse("defaults timeout-ms 60000");
 ```
 
 ### C++
 
 ```cpp
 #include "links_notation.hpp"
-std::vector<links_notation::Link> links = links_notation::parse("papa (lovesMama: loves mama)");
+std::vector<links_notation::Link> links = links_notation::parse("defaults timeout-ms 60000");
 ```
 
 ### Swift
 
 ```swift
 import LinksNotation
-let links = try Parser().parse("papa (lovesMama: loves mama)")
+let links = try Parser().parse("defaults timeout-ms 60000")
 ```
 
 ### Kotlin
 
 ```kotlin
 import io.github.linkfoundation.linksnotation.Parser
-val links = Parser().parse("papa (lovesMama: loves mama)")
+val links = Parser().parse("defaults timeout-ms 60000")
 ```
 
 ## Examples
@@ -175,6 +191,8 @@ parentheses may be ommitted if the whole line is a single link
 #### Indented Syntax
 
 Links can also use indented syntax for better readability:
+
+Here an external database looks up the record by ID `3`.
 
 ```lino
 3:
@@ -231,10 +249,10 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
-That is the single link `(deploy: staging)`: both comments are gone by the time
+That is the single link `(deploy staging)`: both comments are gone by the time
 the document is read. A `#` opens a comment at the start of a line, and later
 on a line when it follows whitespace and is followed by whitespace, a
 parenthesis, a colon or the end of the document. Every other `#` is an
@@ -391,8 +409,8 @@ All ten language implementations (C#, JavaScript, Rust, Python, Go, Java, PHP, C
 | Language | Tests | Test categories |
 | --- | --- | --- |
 | Python | 305 | 32 |
-| JavaScript | 386 | 39 |
-| Rust | 453 | 36 |
+| JavaScript | 392 | 40 |
+| Rust | 454 | 36 |
 | C# | 350 | 33 |
 | Go | 186 | 24 |
 | Java | 237 | 22 |

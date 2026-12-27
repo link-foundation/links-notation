@@ -1,5 +1,2 @@
-inventory:
-  first:
-    implementations js
-  second:
-    implementations rust
+inventory first implementations js
+inventory second implementations rust
