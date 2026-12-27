@@ -12,7 +12,7 @@ Java-реализация парсера Links Notation.
 <dependency>
     <groupId>io.github.link-foundation</groupId>
     <artifactId>links-notation</artifactId>
-    <version>0.35.0</version>
+    <version>0.35.1</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ Java-реализация парсера Links Notation.
 Добавьте зависимость в ваш `build.gradle`:
 
 ```groovy
-implementation 'io.github.link-foundation:links-notation:0.35.0'
+implementation 'io.github.link-foundation:links-notation:0.35.1'
 ```
 
 ### Локальная разработка
@@ -452,7 +452,7 @@ Nesting too deep at line 1, column 4: nesting depth exceeds the maximum of 3
 ## Требования
 
 - Java 21 или выше
-- Maven 3.6.3 или новее (минимум, который принимают плагины сборки; `pom.xml` проверяет его,
+- Maven 3.9.0 или новее (минимум, который принимают плагины сборки; `pom.xml` проверяет его,
   а CI собирает проект этой версией). `./mvnw` загружает
   Maven, которым собирается этот репозиторий (3.10.0, указан в `.mvn/wrapper/maven-wrapper.properties`)
 

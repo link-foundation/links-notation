@@ -62,7 +62,13 @@ function mockFetch(change = () => null) {
   };
 }
 const run = (fetcher, expectPublished = true) =>
-  audit({ versions, fetcher, expectPublished, log: () => {} });
+  audit({
+    versions,
+    fetcher,
+    expectPublished,
+    log: () => {},
+    pause: async () => {},
+  });
 test("a transient NuGet connection reset is retried before verification", async () => {
   let attempts = 0;
   const fetcher = mockFetch();
@@ -415,3 +421,120 @@ test("a pull request ignores the release result", async () =>
     ).failures,
     0,
   ));
+
+test("Maven audit retries a timed out GET with a fresh deadline", async () => {
+  const signals = [];
+  const fetcher = mockFetch();
+  const result = await audit({
+    versions,
+    log: () => {},
+    pause: async () => {},
+    fetcher: async (url, options) => {
+      if (url.includes("repo1.maven.org") && signals.length < 2) {
+        signals.push(options.signal);
+        if (signals.length === 1) throw new DOMException("timeout", "TimeoutError");
+      }
+      return fetcher(url, options);
+    },
+  });
+  assert.equal(result.failures, 0);
+  assert.ok(signals[0] && signals[1]);
+  assert.notEqual(signals[0], signals[1]);
+});
+
+test("rate limits followed by socket timeouts still exhaust the retry budget", async () => {
+  let attempts = 0;
+  const result = await audit({
+    versions,
+    log: () => {},
+    pause: async () => {},
+    fetcher: mockFetch((url) => {
+      if (!url.includes("repo1.maven.org/maven2/io/github/link-foundation/links-notation/")) return;
+      if (++attempts <= 3) return new Response("", { status: 429 });
+      if (attempts > 5) throw new Error("unbounded retries");
+      throw new TypeError("fetch failed", { cause: { code: "ETIMEDOUT" } });
+    }),
+  });
+  assert.equal(attempts, 4);
+  assert.equal(result.failures, 1);
+});
+
+test("Swift manifest verification recovers from an HTTP 503", async () => {
+  let attempts = 0;
+  const waits = [];
+  const result = await audit({
+    versions,
+    log: () => {},
+    pause: async (milliseconds) => waits.push(milliseconds),
+    fetcher: mockFetch((url) => {
+      if (url.endsWith("/Package.swift") && ++attempts === 1)
+        return new Response("", {
+          status: 503,
+          headers: { "retry-after": "2" },
+        });
+    }),
+  });
+  assert.equal(result.failures, 0);
+  assert.equal(attempts, 2);
+  assert.deepEqual(waits, [2000]);
+});
+
+test("a persistent manifest outage fails after three attempts even on a PR", async () => {
+  const waits = [];
+  let attempts = 0;
+  const result = await audit({
+    versions,
+    expectPublished: false,
+    log: () => {},
+    pause: async (milliseconds) => waits.push(milliseconds),
+    fetcher: mockFetch((url) => {
+      if (!url.endsWith("/Package.swift")) return;
+      attempts++;
+      return new Response("", { status: 503 });
+    }),
+  });
+  assert.equal(result.failures, 1);
+  assert.equal(attempts, 3);
+  assert.deepEqual(waits, [1000, 2000]);
+});
+
+test("registry permission errors fail immediately", async () => {
+  let attempts = 0;
+  const result = await run(
+    mockFetch((url) => {
+      if (!url.endsWith("/Package.swift")) return;
+      attempts++;
+      return new Response("", { status: 403 });
+    }),
+    false,
+  );
+  assert.equal(attempts, 1);
+  assert.equal(result.failures, 1);
+});
+
+test("read-only main audits direct recovery to the original push", async () => {
+  for (const eventName of ["workflow_dispatch", "schedule"]) {
+    const errors = [];
+    const result = await audit({
+      versions,
+      eventName,
+      releaseResult: "skipped",
+      fetcher: mockFetch((url) =>
+        url.includes("maven2/io/github/link-foundation/links-notation/") ||
+        url.endsWith("/releases/tags/kotlin_1.2.3")
+          ? new Response(null, { status: 404 })
+          : null,
+      ),
+      log: (line) => {
+        if (line.startsWith("::error::")) errors.push(line);
+      },
+    });
+    assert.equal(result.failures, 2);
+    assert.equal(errors.length, 2);
+    for (const error of errors) {
+      assert.ok(error.includes(eventName));
+      assert.match(error, /original push to main for 1\.2\.3/);
+      assert.doesNotMatch(error, /failed jobs of this CI run/);
+    }
+  }
+});

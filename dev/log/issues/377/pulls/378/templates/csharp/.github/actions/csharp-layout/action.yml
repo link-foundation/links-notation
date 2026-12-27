@@ -14,10 +14,10 @@ runs:
       shell: bash
       run: |
         set -euo pipefail
-        if compgen -G "*.csproj" > /dev/null || compgen -G "*.sln" > /dev/null || find src -maxdepth 5 -name "*.csproj" -print -quit 2>/dev/null | grep -q .; then
+        if compgen -G "*.csproj" > /dev/null || compgen -G "*.sln" > /dev/null || find src -maxdepth 5 -name "*.csproj" -print -quit 2>/dev/null | grep . >/dev/null; then
           CSHARP_ROOT="."
           MULTI_LANGUAGE="false"
-        elif find csharp -maxdepth 6 -name "*.csproj" -print -quit 2>/dev/null | grep -q .; then
+        elif find csharp -maxdepth 6 -name "*.csproj" -print -quit 2>/dev/null | grep . >/dev/null; then
           CSHARP_ROOT="csharp"
           MULTI_LANGUAGE="true"
         else

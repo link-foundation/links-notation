@@ -58,8 +58,8 @@ export async function downloadWithRetry(client, artifact, destination, options =
   return withRetry(async () => {
     const temporary = await mkdtemp(path.join(tmpdir(), 'artifact-download-'));
     try {
-      // Bypass unzip-stream's deprecated Buffer constructors. The SDK still
-      // computes and checks the uploaded digest; a mismatch is a hard failure.
+      // Check the uploaded digest with the SDK, then validate all destinations
+      // and entry types before writing any files with extract.py.
       const result = await client.downloadArtifact(artifact.id, {
         path: temporary, skipDecompress: true, expectedHash: artifact.digest,
       });

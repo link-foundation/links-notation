@@ -38,7 +38,7 @@ jobs:
       - name: Setup Go
         uses: actions/setup-go@v7.1.0
         with:
-          go-version: "1.27.4"
+          go-version: "1.27.5"
           # This module has no dependencies: go/go.sum does not exist and
           # go.mod has no require block. Pointing the dependency cache at a
           # file that is not there made setup-go emit "Restore cache failed:
@@ -108,7 +108,7 @@ jobs:
       # that should work does not.
       - name: Upload coverage
         if: env.CODECOV_TOKEN != ''
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ env.CODECOV_TOKEN }}
           files: go/coverage.out

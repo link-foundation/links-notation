@@ -56,7 +56,7 @@ jobs:
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
 
       - name: Detect changes
         id: changes
@@ -85,7 +85,7 @@ jobs:
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
 
       - name: Check for changeset
         env:
@@ -119,13 +119,13 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v7.1.0
         with:
-          go-version: '1.27.4'
+          go-version: '1.27.5'
           cache: false
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
 
       - name: Check formatting
         run: |
@@ -174,7 +174,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v7.1.0
         with:
-          go-version: '1.27.4'
+          go-version: '1.27.5'
           cache: false
 
       - name: Run tests (Unix)
@@ -187,7 +187,7 @@ jobs:
 
       - name: Upload coverage (Ubuntu only)
         if: matrix.os == 'ubuntu-latest' && env.CODECOV_TOKEN != ''
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           token: ${{ env.CODECOV_TOKEN }}
           files: ./coverage.out
@@ -213,7 +213,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v7.1.0
         with:
-          go-version: '1.27.4'
+          go-version: '1.27.5'
           cache: false
 
       - name: Build package
@@ -244,7 +244,7 @@ jobs:
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
 
       - name: Check for changesets
         id: check_changesets
@@ -309,7 +309,7 @@ jobs:
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
 
       - name: Configure git
         run: |
@@ -359,7 +359,7 @@ jobs:
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2.2.0
         with:
-          bun-version: 1.4.4
+          bun-version: 1.5.0
 
       - name: Check for changesets
         id: check_changesets

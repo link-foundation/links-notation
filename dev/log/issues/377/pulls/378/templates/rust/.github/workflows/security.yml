@@ -30,7 +30,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2.90.6
+      - uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
         with:
           tool: cargo-audit@0.23.0
 
@@ -61,7 +61,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: github/codeql-action/init@v4.39.3
+      - uses: github/codeql-action/init@v4.39.7
         with:
           languages: ${{ matrix.language }}
           build-mode: none
@@ -70,7 +70,7 @@ jobs:
       - name: Test SARIF gate
         run: node --test scripts/check-codeql-results.test.mjs
 
-      - uses: github/codeql-action/analyze@v4.39.3
+      - uses: github/codeql-action/analyze@v4.39.7
         with:
           output: codeql-results
 

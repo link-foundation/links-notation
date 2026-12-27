@@ -31,7 +31,7 @@ permissions:
   contents: read
 
 env:
-  PHP_VERSION: '8.5.12'
+  PHP_VERSION: '8.6.1'
 
 jobs:
   # === DETECT CHANGES - determines which downstream jobs need to run ===
@@ -53,7 +53,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none
@@ -89,7 +89,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none
@@ -136,7 +136,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ matrix.php }}
           coverage: xdebug
@@ -162,7 +162,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none
@@ -203,7 +203,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none
@@ -239,7 +239,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none
@@ -301,7 +301,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none

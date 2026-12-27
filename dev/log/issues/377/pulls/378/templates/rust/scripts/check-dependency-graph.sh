@@ -15,9 +15,9 @@ for ((attempt=1; attempt<=attempts; attempt++)); do
   if response="$(gh api "repos/${REPO}/dependency-graph/compare/${base}...${head}" 2>&1)"; then
     state=enabled
     break
-  elif printf '%s' "$response" | grep -qiE 'rate.?limit|abuse|retry.after'; then
+  elif grep -qiE 'rate.?limit|abuse|retry.after' <<< "$response"; then
     state=unknown
-  elif printf '%s' "$response" | grep -q '(HTTP 403)'; then
+  elif grep -q '(HTTP 403)' <<< "$response"; then
     state=disabled
     break
   else

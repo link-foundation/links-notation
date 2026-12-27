@@ -56,9 +56,9 @@ jobs:
         with:
           submodules: true
       - name: Set up PHP 8.3
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
-          php-version: '8.5.12'
+          php-version: '8.6.1'
           extensions: mbstring
           tools: composer:v2
       - name: Validate composer.json
@@ -76,13 +76,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php-version: ['8.4', '8.5.12']
+        php-version: ['8.4', '8.6.1']
     steps:
       - uses: actions/checkout@v7.0.1
         with:
           submodules: true
       - name: Set up PHP ${{ matrix.php-version }}
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ matrix.php-version }}
           extensions: mbstring
@@ -104,9 +104,9 @@ jobs:
         with:
           submodules: true
       - name: Set up PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
-          php-version: '8.5.12'
+          php-version: '8.6.1'
           extensions: mbstring
           tools: composer:v2
       - name: Check if version already published
@@ -117,7 +117,7 @@ jobs:
           echo "Package: $PACKAGE_NAME@$PACKAGE_VERSION"
 
           # Packagist serves all published versions of a package as JSON
-          if curl -sf "https://repo.packagist.org/p2/${PACKAGE_NAME}.json" | grep -q "\"version\":\"${PACKAGE_VERSION}\""; then
+          if curl -sf "https://repo.packagist.org/p2/${PACKAGE_NAME}.json" | grep "\"version\":\"${PACKAGE_VERSION}\"" >/dev/null; then
             echo "Version $PACKAGE_VERSION already exists on Packagist"
             echo "should_publish=false" >> $GITHUB_OUTPUT
           else
@@ -151,9 +151,9 @@ jobs:
         with:
           submodules: true
       - name: Set up PHP
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
-          php-version: '8.5.12'
+          php-version: '8.6.1'
           extensions: mbstring
       - name: Check if GitHub release already exists
         id: release-check

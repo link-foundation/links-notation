@@ -6,6 +6,7 @@ Runs only package-JSON generation: no compilation or package installation.
 import json
 import os
 import pathlib
+import re
 import subprocess
 import tempfile
 
@@ -13,7 +14,18 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 LOGS = ROOT / os.environ.get("ISSUE_ROOT_PROBE_LOGS", "ci-logs")
 PREFIX = os.environ.get("ISSUE_ROOT_PROBE_PREFIX", "issue405-root-inputs")
 LOGS.mkdir(parents=True, exist_ok=True)
-BUILD = """plugins { kotlin("multiplatform") version "2.4.21" }
+# Use the version under test, with the original version available for comparison.
+plugin = re.search(
+    r'kotlin\("multiplatform"\) version "[^"]+"',
+    (ROOT / "kotlin/build.gradle.kts").read_text(),
+)
+assert plugin
+declaration = (
+    'kotlin("multiplatform") version "2.4.21"'
+    if os.environ.get("ISSUE_ROOT_PROBE_HISTORICAL") == "1"
+    else plugin[0]
+)
+BUILD = """plugins { KOTLIN_PLUGIN }
 repositories { mavenCentral() }
 kotlin { js { nodejs() } }
 plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlugin> {
@@ -21,7 +33,7 @@ plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlugin> {
         .resolution("minimatch",
             providers.gradleProperty("probeResolution").get())
 }
-"""
+""".replace("KOTLIN_PLUGIN", declaration)
 
 with tempfile.TemporaryDirectory(prefix="issue405-kgp-inputs-") as directory:
     project = pathlib.Path(directory)
@@ -51,17 +63,11 @@ with tempfile.TemporaryDirectory(prefix="issue405-kgp-inputs-") as directory:
         if rerun:
             command.append("--rerun")
         with (LOGS / f"{PREFIX}-{number}.log").open("w") as log:
-            subprocess.run(
-                command, stdout=log, stderr=subprocess.STDOUT, check=True
-            )
+            subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True)
         output = json.loads((project / "build/js/package.json").read_text())
         selected.append(output.get("resolutions", {}).get("minimatch"))
-    evidence = dict(
-        requested=["^11.0.7", "^11.0.8", "^11.0.8"], generated=selected
-    )
-    (LOGS / f"{PREFIX}-result.json").write_text(
-        json.dumps(evidence, indent=2) + "\n"
-    )
+    evidence = dict(requested=["^11.0.7", "^11.0.8", "^11.0.8"], generated=selected)
+    (LOGS / f"{PREFIX}-result.json").write_text(json.dumps(evidence, indent=2) + "\n")
     print(json.dumps(evidence))
     # KGP serializes caret constraints into their equivalent range form.
     assert selected == [

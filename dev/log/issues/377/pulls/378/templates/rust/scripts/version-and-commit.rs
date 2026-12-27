@@ -13,18 +13,15 @@
 //!
 //! ```cargo
 //! [dependencies]
-//! regex = "1"
-//! chrono = "0.4"
-//! ureq = "2"
-//! serde = { version = "1", features = ["derive"] }
-//! serde_json = "1"
+//! regex = "1.13.2"
+//! time = "0.3.55"
+//! ureq = "3.6.0"
+//! serde_json = "1.0.157"
 //! ```
 
 // Test harnesses replace main; the real build still denies unused helpers.
 #![cfg_attr(test, allow(dead_code))]
 
-#[cfg(not(test))]
-use chrono::Utc;
 use regex::Regex;
 use std::env;
 use std::fs;
@@ -32,6 +29,8 @@ use std::path::{Path, PathBuf};
 #[cfg(not(test))]
 use std::process::exit;
 use std::process::Command;
+#[cfg(not(test))]
+use time::OffsetDateTime;
 
 #[path = "release-index.rs"]
 mod release_index;
@@ -298,7 +297,7 @@ fn remove_changelog_fragments(files: &[PathBuf]) {
 
 #[cfg(not(test))]
 fn collect_changelog(changelog_dir: &str, changelog_file: &str, version: &str) {
-    let date_str = Utc::now().format("%Y-%m-%d").to_string();
+    let date_str = OffsetDateTime::now_utc().date().to_string();
     collect_changelog_with_date(changelog_dir, changelog_file, version, &date_str);
 }
 

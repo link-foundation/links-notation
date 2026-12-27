@@ -26,7 +26,7 @@ describe('action versions', () => {
       '22d081ff2d3a40755e97629de92e3bcbfa7cf2ed': 'v2.0.5',
       '3ffccacd46053766916f087ce41d627c0b8cf2d1': 'v8.1.3',
       '3d3c42e5aac5ba805825da76410c181273ba90b1': 'v7.0.1',
-      '949feb2413d6458794dcd2491c4babbbce0c15c1': 'v7.1.0',
+      '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce': 'v7.2.0',
     };
     for (const file of yamlFiles('.github')) {
       const text = readFileSync(file, 'utf8');

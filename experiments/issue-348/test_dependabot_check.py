@@ -89,9 +89,12 @@ class DependabotCheckTests(unittest.TestCase):
 
     def test_template_manifests_under_dev_log_require_coverage(self):
         files = {"dev/log/issues/1/template/package.json"}
-        self.assertEqual(CHECK.problems(files, CONFIG), [
-            "dev/log/issues/1/template/package.json: no npm entry for /dev/log/issues/1/template"
-        ])
+        self.assertEqual(
+            CHECK.problems(files, CONFIG),
+            [
+                "dev/log/issues/1/template/package.json: no npm entry for /dev/log/issues/1/template"
+            ],
+        )
 
     def test_solution_directory_covers_its_projects(self):
         config = '  - package-ecosystem: "nuget"\n    directory: "/csharp"\n'
@@ -106,11 +109,24 @@ class DependabotCheckTests(unittest.TestCase):
             ["other/Demo/Demo.csproj: no nuget entry for /other/Demo"],
         )
 
-    def test_excluded_directory_must_stay_unlisted(self):
-        files = {"experiments/debug_test.csproj"}
-        self.assertEqual(CHECK.problems(files, ""), [])
-        config = '  - package-ecosystem: "nuget"\n    directory: "/experiments"\n'
-        self.assertEqual(len(CHECK.problems(files, config)), 1)
+    def test_experiments_and_template_owners_are_required(self):
+        files = {
+            "experiments/debug_test.csproj",
+            "experiments/issue-377/kgp-named-enum/build.gradle.kts",
+            "templates/csharp/Directory.Build.props",
+            "templates/js/.github/actions/upload/action.yml",
+            "templates/js/.github/workflows/check.yml",
+        }
+        self.assertEqual(len(CHECK.problems(files, "")), len(files))
+        config = """
+  - package-ecosystem: nuget
+    directories: ["/experiments", "/templates/csharp"]
+  - package-ecosystem: gradle
+    directory: "/experiments/issue-377/kgp-named-enum"
+  - package-ecosystem: github-actions
+    directory: "/templates/js"
+"""
+        self.assertEqual(CHECK.problems(files, config), [])
 
     def test_manifest_names_map_to_ecosystems(self):
         for path, expected in (

@@ -6,7 +6,7 @@ describe('workflow policy regression protection', () => {
     'secretlint',
     '@secretlint/preset',
     'secretlint@latest',
-    'secretlint@^13.0.7',
+    'secretlint@^15.3.0',
   ]) {
     for (const option of ['-p ', '--package=']) {
       it(`rejects unpinned package ${option}${spec}`, () => {
@@ -26,7 +26,7 @@ describe('workflow policy regression protection', () => {
     ).toBe(1);
     expect(
       checkWorkflowPolicy(
-        'run: npx -p secretlint@13.0.7 -p @secretlint/preset@13.0.7 scan'
+        'run: npx -p secretlint@15.3.0 -p @secretlint/preset@15.3.0 scan'
       )
     ).toEqual([]);
   });
@@ -42,14 +42,14 @@ describe('workflow policy regression protection', () => {
   });
   it('rejects zizmor version drift and versions unsupported by the pinned action', () => {
     const workflow =
-      'uses: zizmorcore/zizmor-action@v0.8.1\nwith:\n  version: 1.32.0\nrun: pipx run zizmor==1.32.0\n# pipx run zizmor==1.32.0';
+      'uses: zizmorcore/zizmor-action@v0.9.2\nwith:\n  version: 1.33.1\nrun: pipx run zizmor==1.33.1\n# pipx run zizmor==1.33.1';
     expect(checkWorkflowPolicy(workflow)).toEqual([]);
     expect(
-      checkWorkflowPolicy(workflow.replace('zizmor==1.32.0', 'zizmor==1.29.0'))
+      checkWorkflowPolicy(workflow.replace('zizmor==1.33.1', 'zizmor==1.29.0'))
         .length
     ).toBeGreaterThan(0);
     expect(
-      checkWorkflowPolicy(workflow.replaceAll('1.32.0', '9.0.0')).length
+      checkWorkflowPolicy(workflow.replaceAll('1.33.1', '9.0.0')).length
     ).toBeGreaterThan(0);
   });
 });

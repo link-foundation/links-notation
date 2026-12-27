@@ -1,0 +1,670 @@
+Package,Manifest or lock,Before,After,Registry,Resolution
+NuGet/login,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/release.yml,8d196754b4036150537f80ac539e15c2f1028841,8d196754b4036150537f80ac539e15c2f1028841,v1.2.0,"Immutable action ref, release tag in workflow"
+NuGet/login,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/release.yml,8d196754b4036150537f80ac539e15c2f1028841,8d196754b4036150537f80ac539e15c2f1028841,v1.2.0,"Immutable action ref, release tag in workflow"
+PyCQA/flake8,.pre-commit-config.yaml,7.5.0,7.5.0,7.5.0,Current
+PyCQA/isort,.pre-commit-config.yaml,9.0.2,9.0.2,9.0.2,Current
+Swatinem/rust-cache,.github/workflows/benchmarks.yml,v2.9.3,v2.9.3,v2.9.3,Current
+Swatinem/rust-cache,.github/workflows/csharp.yml,v2.9.3,v2.9.3,v2.9.3,Current
+Swatinem/rust-cache,.github/workflows/publish-rust.yml,v2.9.3,v2.9.3,v2.9.3,Current
+Swatinem/rust-cache,.github/workflows/rust.yml,v2.9.3,v2.9.3,v2.9.3,Current
+actions/attest,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/desktop-release.yml,v4.2.2,v4.2.2,v4.2.2,Current
+actions/attest,dev/log/issues/298/pulls/299/templates/rust/desktop-release.yml,v4.2.2,v4.2.2,v4.2.2,Current
+actions/attest,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/desktop-release.yml,v4.2.2,v4.2.2,v4.2.2,Current
+actions/attest,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/desktop-release.yml,v4.2.2,v4.2.2,v4.2.2,Current
+actions/cache,.github/workflows/benchmarks.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,.github/workflows/csharp.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/rust.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/298/pulls/299/templates/rust/release.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/377/pulls/378/templates/js/.github/workflows/links.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/377/pulls/378/templates/python/.github/workflows/links.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/links.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/cache,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/checkout,.github/workflows/AutoMerge.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/benchmarks.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/binary-interop.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/bom-check.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/cpp.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/csharp.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/dependencies.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/go.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/java.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/javascript.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/js.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/kotlin.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/pages.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/php.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-cpp.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-csharp.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-go.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-java.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-js.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-kotlin.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-php.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-rust.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/publish-swift.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/python.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/release-audit.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/rerun-unacquired.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/rust.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/swift.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/go/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/java/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/js/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/js/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/php/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/php/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/php/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/python/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/python/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/python/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/desktop-release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/bom-check.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/csharp.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/go.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/java.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/js.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/pages.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/php.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/python.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/rust.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/csharp/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/csharp/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/csharp/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/csharp/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/csharp/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/go/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/java/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/js/example-app.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/js/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/js/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/js/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/js/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/php/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/php/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/php/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/python/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/python/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/python/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/python/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/python/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/rust/desktop-release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/rust/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/rust/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/rust/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/298/pulls/299/templates/rust/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/go/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/go/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/java/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/js/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/js/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/js/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/php/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/php/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/php/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/php/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/php/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/python/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/python/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/python/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/python/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/desktop-release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/docs.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/links.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/release.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/security.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/workflows.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/docs.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/links.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/release.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/security.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/workflows.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/go/.github/workflows/release.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/go/.github/workflows/workflows.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/java/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/java/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/js/.github/workflows/example-app.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/js/.github/workflows/javascript-first-example.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/js/.github/workflows/javascript-first-gate.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/js/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/js/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/js/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/js/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/php/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/php/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/php/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/php/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/php/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/python/.github/workflows/docs.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/python/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/python/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/python/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/python/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/desktop-release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/javascript-first-example.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/javascript-first-gate.yml,3d3c42e5aac5ba805825da76410c181273ba90b1,3d3c42e5aac5ba805825da76410c181273ba90b1,v7.0.1,"Immutable action ref, release tag in workflow"
+actions/checkout,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/links.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/security.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/checkout,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/workflows.yml,v7.0.1,v7.0.1,v7.0.1,Current
+actions/configure-pages,.github/workflows/pages.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/290/pulls/291/templates/php/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/290/pulls/291/templates/python/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/pages.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/298/pulls/299/templates/csharp/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/298/pulls/299/templates/js/example-app.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/298/pulls/299/templates/php/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/298/pulls/299/templates/python/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/298/pulls/299/templates/rust/release.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/330/pulls/331/templates/php/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/330/pulls/331/templates/python/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/docs.yml,45bfe0192ca1faeb007ade9deae92b16b8254a0d,45bfe0192ca1faeb007ade9deae92b16b8254a0d,v6.0.0,"Immutable action ref, release tag in workflow"
+actions/configure-pages,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/docs.yml,45bfe0192ca1faeb007ade9deae92b16b8254a0d,45bfe0192ca1faeb007ade9deae92b16b8254a0d,v6.0.0,"Immutable action ref, release tag in workflow"
+actions/configure-pages,dev/log/issues/377/pulls/378/templates/js/.github/workflows/example-app.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/377/pulls/378/templates/php/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/377/pulls/378/templates/python/.github/workflows/docs.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/configure-pages,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v6.0.0,v6.0.0,v6.0.0,Current
+actions/dependency-review-action,.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/290/pulls/291/templates/js/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/290/pulls/291/templates/python/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/298/pulls/299/templates/csharp/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/298/pulls/299/templates/js/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/298/pulls/299/templates/python/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/298/pulls/299/templates/rust/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/330/pulls/331/templates/js/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/330/pulls/331/templates/php/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/security.yml,bbc44d14a204704ccc493733616cd1e93a0321ec,bbc44d14a204704ccc493733616cd1e93a0321ec,v5.0.1,"Immutable action ref, release tag in workflow"
+actions/dependency-review-action,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/security.yml,bbc44d14a204704ccc493733616cd1e93a0321ec,bbc44d14a204704ccc493733616cd1e93a0321ec,v5.0.1,"Immutable action ref, release tag in workflow"
+actions/dependency-review-action,dev/log/issues/377/pulls/378/templates/js/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/377/pulls/378/templates/php/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/dependency-review-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/security.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,.github/workflows/pages.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/290/pulls/291/templates/php/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/290/pulls/291/templates/python/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/pages.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/298/pulls/299/templates/csharp/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/298/pulls/299/templates/js/example-app.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/298/pulls/299/templates/php/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/298/pulls/299/templates/python/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/298/pulls/299/templates/rust/release.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/330/pulls/331/templates/php/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/330/pulls/331/templates/python/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/docs.yml,368f82528645a54fb793d4d04e342629a3f51346,368f82528645a54fb793d4d04e342629a3f51346,v5.0.1,"Immutable action ref, release tag in workflow"
+actions/deploy-pages,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/docs.yml,368f82528645a54fb793d4d04e342629a3f51346,368f82528645a54fb793d4d04e342629a3f51346,v5.0.1,"Immutable action ref, release tag in workflow"
+actions/deploy-pages,dev/log/issues/377/pulls/378/templates/js/.github/workflows/example-app.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/377/pulls/378/templates/php/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/377/pulls/378/templates/python/.github/workflows/docs.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/deploy-pages,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v5.0.1,v5.0.1,v5.0.1,Current
+actions/download-artifact,.github/workflows/benchmarks.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,.github/workflows/publish-csharp.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/desktop-release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/csharp.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/298/pulls/299/templates/js/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/298/pulls/299/templates/python/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/298/pulls/299/templates/rust/desktop-release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/298/pulls/299/templates/rust/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/desktop-release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v8.0.2,v8.0.2,v8.0.2,Current
+actions/download-artifact,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/security.yml,9000827ccba6bdab643e8b6fd33ac0654aef8333,9000827ccba6bdab643e8b6fd33ac0654aef8333,v8.0.2,"Immutable action ref, release tag in workflow"
+actions/download-artifact,dev/log/issues/377/pulls/378/templates/rust/.github/actions/download-artifact/action.yml,9000827ccba6bdab643e8b6fd33ac0654aef8333,9000827ccba6bdab643e8b6fd33ac0654aef8333,v8.0.2,"Immutable action ref, release tag in workflow"
+actions/setup-dotnet,.github/workflows/benchmarks.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,.github/workflows/binary-interop.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,.github/workflows/csharp.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,.github/workflows/publish-csharp.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/docs.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/release.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/csharp.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/298/pulls/299/templates/csharp/docs.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/298/pulls/299/templates/csharp/release.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/docs.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/release.yml,v6.1.0,v6.1.0,v6.1.0,Current
+actions/setup-dotnet,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/docs.yml,0f4a354dd5547a28c70b7853dbd95d5b67886e73,0f4a354dd5547a28c70b7853dbd95d5b67886e73,v6.1.0,"Immutable action ref, release tag in workflow"
+actions/setup-dotnet,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/release.yml,0f4a354dd5547a28c70b7853dbd95d5b67886e73,0f4a354dd5547a28c70b7853dbd95d5b67886e73,v6.1.0,"Immutable action ref, release tag in workflow"
+actions/setup-dotnet,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/security.yml,0f4a354dd5547a28c70b7853dbd95d5b67886e73,0f4a354dd5547a28c70b7853dbd95d5b67886e73,v6.1.0,"Immutable action ref, release tag in workflow"
+actions/setup-go,.github/workflows/benchmarks.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-go,.github/workflows/binary-interop.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-go,.github/workflows/go.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-go,dev/log/issues/290/pulls/291/templates/go/.github/workflows/release.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-go,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/go.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-go,dev/log/issues/298/pulls/299/templates/go/release.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-go,dev/log/issues/330/pulls/331/templates/go/.github/workflows/release.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-go,dev/log/issues/377/pulls/378/templates/go/.github/workflows/release.yml,d8cbb8045d7f43706b9177cceb36c1f91a6644d5,d8cbb8045d7f43706b9177cceb36c1f91a6644d5,v7.1.0,"Immutable action ref, release tag in workflow"
+actions/setup-java,.github/workflows/benchmarks.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,.github/workflows/binary-interop.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,.github/workflows/java.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,.github/workflows/kotlin.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,.github/workflows/publish-java.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,.github/workflows/publish-kotlin.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/290/pulls/291/templates/java/.github/workflows/release.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/java.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/298/pulls/299/templates/java/release.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/298/pulls/299/templates/js/example-app.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/330/pulls/331/templates/java/.github/workflows/release.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/377/pulls/378/templates/java/.github/workflows/release.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-java,dev/log/issues/377/pulls/378/templates/js/.github/workflows/example-app.yml,v6.3.0,v6.3.0,v6.3.0,Current
+actions/setup-node,.github/workflows/benchmarks.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/binary-interop.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/dependencies.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/docs.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/kotlin.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/pages.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/publish-js.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/release-audit.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/security.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,.github/workflows/swift.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/290/pulls/291/templates/js/.github/workflows/security.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/pages.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/298/pulls/299/templates/js/example-app.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/298/pulls/299/templates/js/release.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/298/pulls/299/templates/js/security.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/330/pulls/331/templates/js/.github/workflows/links.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/330/pulls/331/templates/js/.github/workflows/security.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/330/pulls/331/templates/js/.github/workflows/workflows.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/377/pulls/378/templates/js/.github/workflows/example-app.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/377/pulls/378/templates/js/.github/workflows/javascript-first-gate.yml,949feb2413d6458794dcd2491c4babbbce0c15c1,8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce,v7.2.0,"Immutable action ref, release tag in workflow"
+actions/setup-node,dev/log/issues/377/pulls/378/templates/js/.github/workflows/links.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/377/pulls/378/templates/js/.github/workflows/release.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/377/pulls/378/templates/js/.github/workflows/security.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/377/pulls/378/templates/js/.github/workflows/workflows.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/377/pulls/378/templates/python/.github/workflows/workflows.yml,v7.1.0,v7.2.0,v7.2.0,Current
+actions/setup-node,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/javascript-first-gate.yml,949feb2413d6458794dcd2491c4babbbce0c15c1,8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce,v7.2.0,"Immutable action ref, release tag in workflow"
+actions/setup-python,.github/workflows/AutoMerge.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/benchmarks.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/binary-interop.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/csharp.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/dependencies.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/docs.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/js.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/python.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,.github/workflows/workflows.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/290/pulls/291/templates/python/.github/workflows/docs.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/290/pulls/291/templates/python/.github/workflows/security.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/python.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/298/pulls/299/templates/python/docs.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/298/pulls/299/templates/python/release.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/298/pulls/299/templates/python/security.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/330/pulls/331/templates/python/.github/workflows/docs.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/330/pulls/331/templates/python/.github/workflows/security.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/release.yml,6d4fd22b20465ccc0f7354476588e8df7c9ca0e0,6d4fd22b20465ccc0f7354476588e8df7c9ca0e0,v7.1.0,"Immutable action ref, release tag in workflow"
+actions/setup-python,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/security.yml,6d4fd22b20465ccc0f7354476588e8df7c9ca0e0,6d4fd22b20465ccc0f7354476588e8df7c9ca0e0,v7.1.0,"Immutable action ref, release tag in workflow"
+actions/setup-python,dev/log/issues/377/pulls/378/templates/python/.github/workflows/docs.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/377/pulls/378/templates/python/.github/workflows/release.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/setup-python,dev/log/issues/377/pulls/378/templates/python/.github/workflows/security.yml,v7.1.0,v7.1.0,v7.1.0,Current
+actions/upload-artifact,.github/workflows/benchmarks.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,.github/workflows/csharp.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,.github/workflows/dependencies.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,.github/workflows/release-audit.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/java/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/php/.github/workflows/docs.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/python/.github/workflows/docs.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/desktop-release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/csharp.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/csharp/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/java/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/js/example-app.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/js/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/php/docs.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/python/docs.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/python/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/rust/desktop-release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/298/pulls/299/templates/rust/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/java/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/php/.github/workflows/docs.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/python/.github/workflows/docs.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/desktop-release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/docs.yml,cf430e030ddbb5b0abf93d22962f4752f3646cd9,cf430e030ddbb5b0abf93d22962f4752f3646cd9,v7.0.2,"Immutable action ref, release tag in workflow"
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/release.yml,cf430e030ddbb5b0abf93d22962f4752f3646cd9,cf430e030ddbb5b0abf93d22962f4752f3646cd9,v7.0.2,"Immutable action ref, release tag in workflow"
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/security.yml,cf430e030ddbb5b0abf93d22962f4752f3646cd9,cf430e030ddbb5b0abf93d22962f4752f3646cd9,v7.0.2,"Immutable action ref, release tag in workflow"
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/release.yml,cf430e030ddbb5b0abf93d22962f4752f3646cd9,cf430e030ddbb5b0abf93d22962f4752f3646cd9,v7.0.2,"Immutable action ref, release tag in workflow"
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/security.yml,cf430e030ddbb5b0abf93d22962f4752f3646cd9,cf430e030ddbb5b0abf93d22962f4752f3646cd9,v7.0.2,"Immutable action ref, release tag in workflow"
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/java/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/php/.github/workflows/docs.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/desktop-release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/links.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/security.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-artifact,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/workflows.yml,v7.0.2,v7.0.2,v7.0.2,Current
+actions/upload-pages-artifact,.github/workflows/pages.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/290/pulls/291/templates/php/.github/workflows/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/290/pulls/291/templates/python/.github/workflows/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/pages.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/298/pulls/299/templates/csharp/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/298/pulls/299/templates/js/example-app.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/298/pulls/299/templates/php/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/298/pulls/299/templates/python/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/298/pulls/299/templates/rust/release.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/330/pulls/331/templates/php/.github/workflows/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/330/pulls/331/templates/python/.github/workflows/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/docs.yml,fc324d3547104276b827a68afc52ff2a11cc49c9,184611a949513b20f61dfa428290541c8711cfdf,v5.0.1,"Immutable action ref, release tag in workflow"
+actions/upload-pages-artifact,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/docs.yml,fc324d3547104276b827a68afc52ff2a11cc49c9,184611a949513b20f61dfa428290541c8711cfdf,v5.0.1,"Immutable action ref, release tag in workflow"
+actions/upload-pages-artifact,dev/log/issues/377/pulls/378/templates/php/.github/workflows/docs.yml,v5.0.0,v5.0.1,v5.0.1,Current
+actions/upload-pages-artifact,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v5.0.0,v5.0.1,v5.0.1,Current
+android-actions/setup-android,dev/log/issues/290/pulls/291/templates/js/.github/workflows/example-app.yml,v4.0.4,v4.0.4,v4.0.4,Current
+android-actions/setup-android,dev/log/issues/298/pulls/299/templates/js/example-app.yml,be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd,be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd,v4.0.4,"Immutable action ref, release tag in workflow"
+android-actions/setup-android,dev/log/issues/330/pulls/331/templates/js/.github/workflows/example-app.yml,be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd,be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd,v4.0.4,"Immutable action ref, release tag in workflow"
+android-actions/setup-android,dev/log/issues/377/pulls/378/templates/js/.github/workflows/example-app.yml,be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd,be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd,v4.0.4,"Immutable action ref, release tag in workflow"
+astral-sh/ruff-pre-commit,dev/log/issues/330/pulls/331/templates/python/.pre-commit-config.yaml,v0.17.6,v0.17.8,v0.17.8,Current
+astral-sh/ruff-pre-commit,dev/log/issues/377/pulls/378/templates/python/.pre-commit-config.yaml,v0.17.6,v0.17.8,v0.17.8,Current
+codecov/codecov-action,.github/workflows/go.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/290/pulls/291/templates/go/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/290/pulls/291/templates/java/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/go.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/298/pulls/299/templates/csharp/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/298/pulls/299/templates/go/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/298/pulls/299/templates/java/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/298/pulls/299/templates/python/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/298/pulls/299/templates/rust/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/330/pulls/331/templates/go/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+codecov/codecov-action,dev/log/issues/330/pulls/331/templates/java/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+codecov/codecov-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+codecov/codecov-action,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+codecov/codecov-action,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+codecov/codecov-action,dev/log/issues/377/pulls/378/templates/go/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+codecov/codecov-action,dev/log/issues/377/pulls/378/templates/java/.github/workflows/release.yml,v7.1.1,v7.2.0,v7.2.0,Current
+codecov/codecov-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+codecov/codecov-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,303a32d7a59b442fa8d48b6a1cc6825c09c847a5,84b928902c8a96b3233d9019a0c1384c2a593d32,v7.2.0,"Immutable action ref, release tag in workflow"
+denoland/setup-deno,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v2.0.5,v2.0.5,v2.0.5,Current
+denoland/setup-deno,dev/log/issues/298/pulls/299/templates/js/release.yml,22d081ff2d3a40755e97629de92e3bcbfa7cf2ed,22d081ff2d3a40755e97629de92e3bcbfa7cf2ed,v2.0.5,"Immutable action ref, release tag in workflow"
+denoland/setup-deno,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,22d081ff2d3a40755e97629de92e3bcbfa7cf2ed,22d081ff2d3a40755e97629de92e3bcbfa7cf2ed,v2.0.5,"Immutable action ref, release tag in workflow"
+denoland/setup-deno,dev/log/issues/377/pulls/378/templates/js/.github/workflows/release.yml,22d081ff2d3a40755e97629de92e3bcbfa7cf2ed,22d081ff2d3a40755e97629de92e3bcbfa7cf2ed,v2.0.5,"Immutable action ref, release tag in workflow"
+dependabot/fetch-metadata,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/AutoMerge.yml,v3.1.0,v3.1.0,v3.1.0,Current
+docker/build-push-action,dev/log/issues/290/pulls/291/templates/js/.github/actions/publish-dockerhub/action.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/298/pulls/299/templates/js/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/298/pulls/299/templates/python/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/298/pulls/299/templates/rust/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/330/pulls/331/templates/js/.github/actions/publish-dockerhub/action.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/377/pulls/378/templates/js/.github/actions/publish-dockerhub/action.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/377/pulls/378/templates/js/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/javascript-first-example.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/build-push-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v7.4.0,v7.4.0,v7.4.0,Current
+docker/login-action,dev/log/issues/290/pulls/291/templates/js/.github/actions/publish-dockerhub/action.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/298/pulls/299/templates/js/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/298/pulls/299/templates/python/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/298/pulls/299/templates/rust/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/330/pulls/331/templates/js/.github/actions/publish-dockerhub/action.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/377/pulls/378/templates/js/.github/actions/publish-dockerhub/action.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/377/pulls/378/templates/js/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/login-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v4.8.0,v4.8.0,v4.8.0,Current
+docker/metadata-action,dev/log/issues/290/pulls/291/templates/js/.github/actions/publish-dockerhub/action.yml,v6.2.0,v6.2.0,v6.2.0,Current
+docker/metadata-action,dev/log/issues/330/pulls/331/templates/js/.github/actions/publish-dockerhub/action.yml,v6.2.0,v6.2.0,v6.2.0,Current
+docker/metadata-action,dev/log/issues/377/pulls/378/templates/js/.github/actions/publish-dockerhub/action.yml,v6.2.0,v6.2.0,v6.2.0,Current
+docker/setup-buildx-action,dev/log/issues/290/pulls/291/templates/js/.github/actions/setup-buildx-resilient/action.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/290/pulls/291/templates/rust/.github/actions/setup-buildx-resilient/action.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/298/pulls/299/templates/python/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/298/pulls/299/templates/rust/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/330/pulls/331/templates/js/.github/actions/setup-buildx-resilient/action.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/330/pulls/331/templates/rust/.github/actions/setup-buildx-resilient/action.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/377/pulls/378/templates/js/.github/actions/setup-buildx-resilient/action.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/377/pulls/378/templates/rust/.github/actions/setup-buildx-resilient/action.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/javascript-first-example.yml,v4.4.1,v4.4.1,v4.4.1,Current
+docker/setup-buildx-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,v4.4.1,v4.4.1,v4.4.1,Current
+doublify/pre-commit-rust,.pre-commit-config.yaml,v1.0,v1.0,v1.0,Current
+dtolnay/rust-toolchain,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/desktop-release.yml,683b588c487a69d01f6c6ddf40f036ff682cc2c8,683b588c487a69d01f6c6ddf40f036ff682cc2c8,v1,"Immutable action ref, release tag in workflow"
+dtolnay/rust-toolchain,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,683b588c487a69d01f6c6ddf40f036ff682cc2c8,683b588c487a69d01f6c6ddf40f036ff682cc2c8,v1,"Immutable action ref, release tag in workflow"
+dtolnay/rust-toolchain,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/desktop-release.yml,683b588c487a69d01f6c6ddf40f036ff682cc2c8,683b588c487a69d01f6c6ddf40f036ff682cc2c8,v1,"Immutable action ref, release tag in workflow"
+dtolnay/rust-toolchain,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/javascript-first-example.yml,683b588c487a69d01f6c6ddf40f036ff682cc2c8,683b588c487a69d01f6c6ddf40f036ff682cc2c8,v1,"Immutable action ref, release tag in workflow"
+dtolnay/rust-toolchain,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,683b588c487a69d01f6c6ddf40f036ff682cc2c8,683b588c487a69d01f6c6ddf40f036ff682cc2c8,v1,"Immutable action ref, release tag in workflow"
+dtolnay/rust-toolchain,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/workflows.yml,683b588c487a69d01f6c6ddf40f036ff682cc2c8,683b588c487a69d01f6c6ddf40f036ff682cc2c8,v1,"Immutable action ref, release tag in workflow"
+github/codeql-action,.github/workflows/security.yml,v4.39.5,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/290/pulls/291/templates/js/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/290/pulls/291/templates/python/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/298/pulls/299/templates/csharp/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/298/pulls/299/templates/js/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/298/pulls/299/templates/python/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/298/pulls/299/templates/rust/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/330/pulls/331/templates/js/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/330/pulls/331/templates/php/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/security.yml,33d7b85da1a04171e211befe2c739303b9a4c066,536ab0cf61cdc964bbc218ac93b5274e7c297b2c,v4.39.7,"Immutable action ref, release tag in workflow"
+github/codeql-action,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/security.yml,33d7b85da1a04171e211befe2c739303b9a4c066,536ab0cf61cdc964bbc218ac93b5274e7c297b2c,v4.39.7,"Immutable action ref, release tag in workflow"
+github/codeql-action,dev/log/issues/377/pulls/378/templates/js/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/377/pulls/378/templates/php/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+github/codeql-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/security.yml,v4.39.3,v4.39.7,v4.39.7,Current
+google/googletest,cpp/tests/CMakeLists.txt,v1.18.0,v1.18.0,v1.18.0,Current
+igorshubovych/markdownlint-cli,.pre-commit-config.yaml,v0.50.1,v0.50.1,v0.50.1,Current
+lycheeverse/lychee-action,.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/290/pulls/291/templates/js/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/290/pulls/291/templates/php/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/290/pulls/291/templates/python/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/298/pulls/299/templates/csharp/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/298/pulls/299/templates/js/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/298/pulls/299/templates/php/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/298/pulls/299/templates/python/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/298/pulls/299/templates/rust/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/330/pulls/331/templates/js/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/330/pulls/331/templates/php/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/links.yml,e7477775783ea5526144ba13e8db5eec57747ce8,e7477775783ea5526144ba13e8db5eec57747ce8,v2.9.0,"Immutable action ref, release tag in workflow"
+lycheeverse/lychee-action,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/links.yml,e7477775783ea5526144ba13e8db5eec57747ce8,e7477775783ea5526144ba13e8db5eec57747ce8,v2.9.0,"Immutable action ref, release tag in workflow"
+lycheeverse/lychee-action,dev/log/issues/377/pulls/378/templates/js/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/377/pulls/378/templates/php/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+lycheeverse/lychee-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/links.yml,v2.9.0,v2.9.0,v2.9.0,Current
+oven-sh/setup-bun,.github/workflows/dependencies.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,.github/workflows/javascript.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,.github/workflows/publish-js.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/290/pulls/291/templates/go/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/290/pulls/291/templates/java/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/js.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/298/pulls/299/templates/csharp/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/298/pulls/299/templates/go/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/298/pulls/299/templates/java/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/298/pulls/299/templates/js/release.yml,0c5077e51419868618aeaa5fe8019c62421857d6,0c5077e51419868618aeaa5fe8019c62421857d6,v2.2.0,"Immutable action ref, release tag in workflow"
+oven-sh/setup-bun,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/330/pulls/331/templates/go/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/330/pulls/331/templates/go/.github/workflows/workflows.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/330/pulls/331/templates/java/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,0c5077e51419868618aeaa5fe8019c62421857d6,0c5077e51419868618aeaa5fe8019c62421857d6,v2.2.0,"Immutable action ref, release tag in workflow"
+oven-sh/setup-bun,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/release.yml,0c5077e51419868618aeaa5fe8019c62421857d6,0c5077e51419868618aeaa5fe8019c62421857d6,v2.2.0,"Immutable action ref, release tag in workflow"
+oven-sh/setup-bun,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/security.yml,0c5077e51419868618aeaa5fe8019c62421857d6,0c5077e51419868618aeaa5fe8019c62421857d6,v2.2.0,"Immutable action ref, release tag in workflow"
+oven-sh/setup-bun,dev/log/issues/377/pulls/378/templates/go/.github/workflows/release.yml,0c5077e51419868618aeaa5fe8019c62421857d6,0c5077e51419868618aeaa5fe8019c62421857d6,v2.2.0,"Immutable action ref, release tag in workflow"
+oven-sh/setup-bun,dev/log/issues/377/pulls/378/templates/go/.github/workflows/workflows.yml,0c5077e51419868618aeaa5fe8019c62421857d6,0c5077e51419868618aeaa5fe8019c62421857d6,v2.2.0,"Immutable action ref, release tag in workflow"
+oven-sh/setup-bun,dev/log/issues/377/pulls/378/templates/java/.github/workflows/release.yml,v2.2.0,v2.2.0,v2.2.0,Current
+oven-sh/setup-bun,dev/log/issues/377/pulls/378/templates/js/.github/workflows/release.yml,0c5077e51419868618aeaa5fe8019c62421857d6,0c5077e51419868618aeaa5fe8019c62421857d6,v2.2.0,"Immutable action ref, release tag in workflow"
+peter-evans/create-pull-request,dev/log/issues/290/pulls/291/templates/csharp/.github/workflows/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/290/pulls/291/templates/java/.github/workflows/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/290/pulls/291/templates/js/.github/workflows/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/298/pulls/299/templates/csharp/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/298/pulls/299/templates/java/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/298/pulls/299/templates/js/release.yml,3ffccacd46053766916f087ce41d627c0b8cf2d1,197560e40247a4a511e4a792e6dbcfbcabd37b03,v8.1.4,"Immutable action ref, release tag in workflow"
+peter-evans/create-pull-request,dev/log/issues/298/pulls/299/templates/rust/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/330/pulls/331/templates/java/.github/workflows/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/330/pulls/331/templates/js/.github/workflows/release.yml,3ffccacd46053766916f087ce41d627c0b8cf2d1,197560e40247a4a511e4a792e6dbcfbcabd37b03,v8.1.4,"Immutable action ref, release tag in workflow"
+peter-evans/create-pull-request,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,3ffccacd46053766916f087ce41d627c0b8cf2d1,197560e40247a4a511e4a792e6dbcfbcabd37b03,v8.1.4,"Immutable action ref, release tag in workflow"
+peter-evans/create-pull-request,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/release.yml,3ffccacd46053766916f087ce41d627c0b8cf2d1,197560e40247a4a511e4a792e6dbcfbcabd37b03,v8.1.4,"Immutable action ref, release tag in workflow"
+peter-evans/create-pull-request,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/release.yml,3ffccacd46053766916f087ce41d627c0b8cf2d1,197560e40247a4a511e4a792e6dbcfbcabd37b03,v8.1.4,"Immutable action ref, release tag in workflow"
+peter-evans/create-pull-request,dev/log/issues/377/pulls/378/templates/java/.github/workflows/release.yml,v8.1.3,v8.1.4,v8.1.4,Current
+peter-evans/create-pull-request,dev/log/issues/377/pulls/378/templates/js/.github/workflows/release.yml,3ffccacd46053766916f087ce41d627c0b8cf2d1,197560e40247a4a511e4a792e6dbcfbcabd37b03,v8.1.4,"Immutable action ref, release tag in workflow"
+peter-evans/create-pull-request,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,3ffccacd46053766916f087ce41d627c0b8cf2d1,197560e40247a4a511e4a792e6dbcfbcabd37b03,v8.1.4,"Immutable action ref, release tag in workflow"
+pre-commit/mirrors-clang-format,dev/log/issues/377/pulls/378/templates/cpp/.pre-commit-config.yaml,v23.1.5,v23.1.8,v23.1.8,Current
+pre-commit/mirrors-eslint,.pre-commit-config.yaml,v10.17.0,v10.17.0,v10.17.0,Current
+pre-commit/mirrors-mypy,dev/log/issues/330/pulls/331/templates/python/.pre-commit-config.yaml,v2.4.1,v2.5.0,v2.5.0,Current
+pre-commit/mirrors-mypy,dev/log/issues/377/pulls/378/templates/python/.pre-commit-config.yaml,v2.4.1,v2.5.0,v2.5.0,Current
+pre-commit/pre-commit-hooks,.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/330/pulls/331/templates/csharp/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/330/pulls/331/templates/go/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/330/pulls/331/templates/java/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/330/pulls/331/templates/python/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/330/pulls/331/templates/rust/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/377/pulls/378/templates/cpp/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/377/pulls/378/templates/csharp/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/377/pulls/378/templates/go/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/377/pulls/378/templates/java/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/377/pulls/378/templates/python/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+pre-commit/pre-commit-hooks,dev/log/issues/377/pulls/378/templates/rust/.pre-commit-config.yaml,v6.0.0,v6.0.0,v6.0.0,Current
+psf/black,.pre-commit-config.yaml,26.12.0,26.12.0,26.12.0,Current
+pypa/gh-action-pypi-publish,dev/log/issues/290/pulls/291/templates/python/.github/workflows/release.yml,v1.14.3,v1.14.3,v1.14.3,Current
+pypa/gh-action-pypi-publish,dev/log/issues/298/pulls/299/templates/python/release.yml,v1.14.3,v1.14.3,v1.14.3,Current
+pypa/gh-action-pypi-publish,dev/log/issues/330/pulls/331/templates/python/.github/workflows/release.yml,7245906fb61fa33a13554f9d5fb856fe61758086,7245906fb61fa33a13554f9d5fb856fe61758086,v1.14.3,"Immutable action ref, release tag in workflow"
+pypa/gh-action-pypi-publish,dev/log/issues/377/pulls/378/templates/python/.github/workflows/release.yml,7245906fb61fa33a13554f9d5fb856fe61758086,7245906fb61fa33a13554f9d5fb856fe61758086,v1.14.3,"Immutable action ref, release tag in workflow"
+ramsey/composer-install,dev/log/issues/290/pulls/291/templates/php/.github/workflows/release.yml,4.0.0,4.0.0,4.0.0,Current
+ramsey/composer-install,dev/log/issues/298/pulls/299/templates/php/release.yml,4.0.0,4.0.0,4.0.0,Current
+ramsey/composer-install,dev/log/issues/330/pulls/331/templates/php/.github/workflows/release.yml,4.0.0,4.0.0,4.0.0,Current
+ramsey/composer-install,dev/log/issues/377/pulls/378/templates/php/.github/workflows/release.yml,4.0.0,4.0.0,4.0.0,Current
+rhysd/actionlint,.github/workflows/workflows.yml,1.7.12,1.7.12,v1.7.12,Current
+rust-lang/crates-io-auth-action,.github/workflows/publish-rust.yml,v1.0.6,v1.0.6,v1.0.6,Current
+rust-lang/crates-io-auth-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,3268eb413133e2960fa4ae0e963ca76380c54cd9,3268eb413133e2960fa4ae0e963ca76380c54cd9,v1.0.6,"Immutable action ref, release tag in workflow"
+shellcheck-py/shellcheck-py,dev/log/issues/377/pulls/378/templates/python/.pre-commit-config.yaml,v0.11.0.1-1,v0.12.0.1,v0.12.0.1,Current
+shellcheck-py/shellcheck-py,dev/log/issues/377/pulls/378/templates/rust/.pre-commit-config.yaml,v0.11.0.1-1,v0.12.0.1,v0.12.0.1,Current
+shivammathur/setup-php,.github/workflows/benchmarks.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,.github/workflows/binary-interop.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,.github/workflows/php.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,.github/workflows/publish-php.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/290/pulls/291/templates/php/.github/workflows/docs.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/290/pulls/291/templates/php/.github/workflows/links.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/290/pulls/291/templates/php/.github/workflows/release.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/php.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/298/pulls/299/templates/php/docs.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/298/pulls/299/templates/php/links.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/298/pulls/299/templates/php/release.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/330/pulls/331/templates/php/.github/workflows/docs.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/330/pulls/331/templates/php/.github/workflows/links.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/330/pulls/331/templates/php/.github/workflows/release.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/330/pulls/331/templates/php/.github/workflows/security.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/377/pulls/378/templates/php/.github/workflows/docs.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/377/pulls/378/templates/php/.github/workflows/links.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/377/pulls/378/templates/php/.github/workflows/release.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/377/pulls/378/templates/php/.github/workflows/security.yml,2.40.0,2.41.0,2.41.0,Current
+shivammathur/setup-php,dev/log/issues/377/pulls/378/templates/php/.github/workflows/workflows.yml,2.40.0,2.41.0,2.41.0,Current
+taiki-e/install-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/release.yml,v2.90.6,v2.91.10,v2.91.10,Current
+taiki-e/install-action,dev/log/issues/290/pulls/291/templates/rust/.github/workflows/security.yml,v2.90.6,v2.91.10,v2.91.10,Current
+taiki-e/install-action,dev/log/issues/298/pulls/299/templates/rust/release.yml,v2.90.6,v2.91.10,v2.91.10,Current
+taiki-e/install-action,dev/log/issues/298/pulls/299/templates/rust/security.yml,v2.90.6,v2.91.10,v2.91.10,Current
+taiki-e/install-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/release.yml,75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f,fa9a24974447b01f323a039fb99616ba813a2037,v2.91.10,"Immutable action ref, release tag in workflow"
+taiki-e/install-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/security.yml,75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f,fa9a24974447b01f323a039fb99616ba813a2037,v2.91.10,"Immutable action ref, release tag in workflow"
+taiki-e/install-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/release.yml,75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f,fa9a24974447b01f323a039fb99616ba813a2037,v2.91.10,"Immutable action ref, release tag in workflow"
+taiki-e/install-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/security.yml,75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f,fa9a24974447b01f323a039fb99616ba813a2037,v2.91.10,"Immutable action ref, release tag in workflow"
+tj-actions/changed-files,.github/workflows/benchmarks.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,.github/workflows/pages.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/csharp.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/go.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/java.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/js.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/pages.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/php.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/python.yml,v47.0.6,v47.0.6,v47.0.6,Current
+tj-actions/changed-files,dev/log/issues/290/pulls/291/workflows/repo-github/workflows/rust.yml,v47.0.6,v47.0.6,v47.0.6,Current
+trufflesecurity/trufflehog,.github/workflows/security.yml,v3.100.1,v3.101.0,v3.101.0,Current
+zizmorcore/zizmor-action,dev/log/issues/298/pulls/299/templates/js/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/330/pulls/331/templates/csharp/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/330/pulls/331/templates/js/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/330/pulls/331/templates/php/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/330/pulls/331/templates/python/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/330/pulls/331/templates/rust/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/377/pulls/378/templates/cpp/.github/workflows/workflows.yml,45d7276c9ca790aabd705e31ca99c6185c3e76dd,1b4550e929643b8b26a62303c6bd64814271a4f1,v0.9.2,"Immutable action ref, release tag in workflow"
+zizmorcore/zizmor-action,dev/log/issues/377/pulls/378/templates/csharp/.github/workflows/workflows.yml,45d7276c9ca790aabd705e31ca99c6185c3e76dd,1b4550e929643b8b26a62303c6bd64814271a4f1,v0.9.2,"Immutable action ref, release tag in workflow"
+zizmorcore/zizmor-action,dev/log/issues/377/pulls/378/templates/js/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/377/pulls/378/templates/php/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/377/pulls/378/templates/python/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current
+zizmorcore/zizmor-action,dev/log/issues/377/pulls/378/templates/rust/.github/workflows/workflows.yml,v0.8.1,v0.9.2,v0.9.2,Current

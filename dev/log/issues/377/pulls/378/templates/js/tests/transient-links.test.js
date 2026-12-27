@@ -124,6 +124,6 @@ describe('transient link failures', () => {
   it('pins every Bun setup to the supported major line', () => {
     const workflow = readFileSync('.github/workflows/release.yml', 'utf8');
     expect(workflow).not.toContain('bun-version: latest');
-    expect(workflow).toContain("bun-version: '1.4.4'");
+    expect(workflow).toContain("bun-version: '1.5.0'");
   });
 });

@@ -12,16 +12,16 @@
 //!
 //! ```cargo
 //! [dependencies]
-//! regex = "1"
-//! chrono = "0.4"
+//! regex = "1.13.2"
+//! time = "0.3.55"
 //! ```
 
-use chrono::Utc;
 use regex::Regex;
 use std::env;
 use std::fs;
 use std::path::Path;
 use std::process::exit;
+use time::OffsetDateTime;
 
 #[path = "changelog-files.rs"]
 mod changelog_files;
@@ -124,7 +124,7 @@ fn collect_fragments(changelog_dir: &str) -> std::io::Result<(String, Vec<std::p
 }
 
 fn update_changelog(changelog_file: &str, version: &str, fragments: &str) -> std::io::Result<()> {
-    let date_str = Utc::now().format("%Y-%m-%d").to_string();
+    let date_str = OffsetDateTime::now_utc().date().to_string();
     let new_entry = format!("\n## [{}] - {}\n\n{}\n", version, date_str, fragments);
 
     if Path::new(changelog_file).exists() {

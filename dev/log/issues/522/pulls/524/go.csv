@@ -1,0 +1,13 @@
+Package,Manifest or lock,Before,After,Registry,Resolution
+github.com/dlclark/regexp2,benchmarks/go/go.mod,v1.12.0,v1.12.0,1.12.0,Current
+github.com/dlclark/regexp2,benchmarks/go/go.sum,1.12.0,1.12.0,1.12.0,Current
+github.com/google/uuid,benchmarks/go/go.mod,v1.6.0,v1.6.0,1.6.0,Current
+github.com/google/uuid,benchmarks/go/go.sum,1.6.0,1.6.0,1.6.0,Current
+github.com/pkoukk/tiktoken-go,benchmarks/go/go.mod,v0.1.8,v0.1.8,0.1.8,Current
+github.com/pkoukk/tiktoken-go,benchmarks/go/go.sum,0.1.8,0.1.8,0.1.8,Current
+github.com/pkoukk/tiktoken-go-loader,benchmarks/go/go.mod,v0.0.2,v0.0.2,0.0.2,Current
+github.com/pkoukk/tiktoken-go-loader,benchmarks/go/go.sum,0.0.2,0.0.2,0.0.2,Current
+github.com/stretchr/testify,benchmarks/go/go.mod,v1.12.1,v1.12.1,1.12.1,Current
+github.com/stretchr/testify,benchmarks/go/go.sum,1.12.1,1.12.1,1.12.1,Current
+go.yaml.in/yaml/v3,benchmarks/go/go.mod,v3.0.6,v3.0.6,3.0.6,Current
+go.yaml.in/yaml/v3,benchmarks/go/go.sum,3.0.6,3.0.6,3.0.6,Current

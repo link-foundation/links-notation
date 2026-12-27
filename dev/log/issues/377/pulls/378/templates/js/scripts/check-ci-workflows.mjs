@@ -5,8 +5,8 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 // Verified against the action tag's native hashed lock, without network in CI:
-// https://github.com/zizmorcore/zizmor-action/blob/v0.8.1/support/locks/zizmor-1.32.0.txt
-const supportedZizmor = { 'v0.8.1': '1.32.0' };
+// https://github.com/zizmorcore/zizmor-action/blob/v0.9.2/support/locks/zizmor-1.33.1.txt
+const supportedZizmor = { 'v0.9.2': '1.33.1' };
 
 export function checkWorkflowPolicy(text) {
   const errors = [];

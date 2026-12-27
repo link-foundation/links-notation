@@ -18,14 +18,18 @@ from conan.tools.build import check_min_cppstd
 from conan.tools.cmake import CMake, CMakeToolchain, cmake_layout
 from conan.tools.files import copy, load, rmdir
 
-required_conan_version = ">=2.34.0"
+required_conan_version = ">=2.36.0"
 
 
 class MyPackageConan(ConanFile):
     name = "my_package"
-    description = "Example header-only C++ library of the AI-driven development pipeline template"
+    description = (
+        "Example header-only C++ library of the AI-driven development pipeline template"
+    )
     license = "Unlicense"
-    url = "https://github.com/link-foundation/cpp-ai-driven-development-pipeline-template"
+    url = (
+        "https://github.com/link-foundation/cpp-ai-driven-development-pipeline-template"
+    )
     homepage = url
     topics = ("header-only", "template", "ci-cd")
     package_type = "header-library"
@@ -40,7 +44,9 @@ class MyPackageConan(ConanFile):
 
     def set_version(self):
         cmakelists = load(self, os.path.join(self.recipe_folder, "CMakeLists.txt"))
-        match = re.search(r"project\s*\([^)]*?\bVERSION\s+(\d+\.\d+\.\d+)", cmakelists, re.S)
+        match = re.search(
+            r"project\s*\([^)]*?\bVERSION\s+(\d+\.\d+\.\d+)", cmakelists, re.S
+        )
         if match is None:
             raise ValueError("Cannot find project(VERSION ...) in CMakeLists.txt")
         self.version = match.group(1)
@@ -71,7 +77,12 @@ class MyPackageConan(ConanFile):
         # Consumers get their config files from CMakeDeps / PkgConfigDeps and
         # Conan expects the license under licenses/.
         rmdir(self, os.path.join(self.package_folder, "share"))
-        copy(self, "LICENSE", self.source_folder, os.path.join(self.package_folder, "licenses"))
+        copy(
+            self,
+            "LICENSE",
+            self.source_folder,
+            os.path.join(self.package_folder, "licenses"),
+        )
 
     def package_id(self):
         self.info.clear()

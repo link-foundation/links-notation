@@ -141,34 +141,49 @@ export async function audit({
   // or "skipped"), or "" when the caller does not know it. An aggregate
   // failure can mean partial publication; only skipped means no publisher ran.
   releaseResult = "",
+  eventName = "",
   pause = (milliseconds) =>
     new Promise((resolve) => setTimeout(resolve, milliseconds)),
 }) {
-  // Registry connection resets and rate limits (HTTP 429, which Maven
-  // Central returns under load: issue #437) are transient. Other HTTP failures
-  // and invalid metadata still fail immediately; an exhausted retry also fails.
+  // Maven Central throttles under load (#437). The Swift manifest host
+  // can also return a temporary 503 (#522). Retry only transient GET errors
+  // and pass the final response through for normal verification.
   const transport = fetcher;
   fetcher = async (url, options) => {
     for (let attempt = 1; ; attempt++) {
       try {
-        const response = await transport(url, options);
-        if (attempt < 5 && response?.status === 429) {
+        // A timeout signal stays aborted forever. Give each GET a new deadline
+        // so an earlier timeout or Retry-After cannot abort the next attempt.
+        const response = await transport(url, {
+          ...options,
+          signal: AbortSignal.timeout(30000),
+        });
+        const throttled = response?.status === 429;
+        const maxAttempts = throttled ? 5 : 3;
+        if (
+          attempt < maxAttempts &&
+          (throttled || [502, 503, 504].includes(response?.status))
+        ) {
+          await response.body?.cancel();
           const after = Number(response.headers?.get?.("retry-after"));
           const wait =
             Number.isFinite(after) && after > 0
               ? Math.min(after, 60) * 1000
-              : attempt * 5000;
+              : attempt * (throttled ? 5000 : 1000);
           if (verbose)
-            log(`GET ${url}: HTTP ${response.status}; retry ${attempt}/4`);
+            log(
+              `GET ${url}: HTTP ${response.status}; retry ${attempt}/${maxAttempts - 1}`,
+            );
           await pause(wait);
           continue;
         }
         return response;
       } catch (error) {
-        const code = error.cause?.code;
+        const code = error.name === "TimeoutError" ? error.name : error.cause?.code;
         if (
-          attempt === 3 ||
+          attempt >= 3 ||
           ![
+            "TimeoutError",
             "ECONNRESET",
             "ETIMEDOUT",
             "EAI_AGAIN",
@@ -189,6 +204,14 @@ export async function audit({
   const report = (message, error = true) => {
     log(`${error ? "::error::" : "::notice::"}${message}`);
     if (error) failures++;
+  };
+  const reportMissing = (message, version, recovery) => {
+    if (!expectPublished) return report(message, false);
+    if (releaseSkipped && ["workflow_dispatch", "schedule"].includes(eventName))
+      return report(
+        `${message}. A ${eventName} run cannot publish. Check the original push to main for ${version} and re-run its failed jobs after correcting the failure (docs/releases.md).`,
+      );
+    report(message + recovery);
   };
   for (const target of registryTargets(versions)) {
     const record = {
@@ -221,7 +244,6 @@ export async function audit({
       ).entries()) {
         const response = await fetcher(url, {
           headers,
-          signal: AbortSignal.timeout(30000),
         });
         record.requests.push({ url, status: response.status });
         if (verbose) log(`GET ${url} -> ${response.status}`);
@@ -253,13 +275,12 @@ export async function audit({
       if (!present) {
         // On main the version must exist, so the error names the fix.
         const absent = `${target.name}: ${record.version} is absent from ${target.registry}`;
-        report(
-          !expectPublished
-            ? absent
-            : releaseSkipped
-              ? `${absent}; the release job did not run to completion (skipped). Check the event and validation stages. Fix or re-run the failed jobs of this CI run (docs/releases.md).`
-              : `${absent}. To publish it, ${target.setup}, then re-run the main CI run (docs/releases.md).${releaseResult === "failure" || releaseResult === "cancelled" ? ` The release result is ${releaseResult}; inspect this provider's job. Other providers may have delivered successfully.` : ""}`,
-          expectPublished,
+        reportMissing(
+          absent,
+          record.version,
+          releaseSkipped
+            ? "; the release job did not run to completion (skipped). Check the event and validation stages. Fix or re-run the failed jobs of this CI run (docs/releases.md)."
+            : `. To publish it, ${target.setup}, then re-run the main CI run (docs/releases.md).${releaseResult === "failure" || releaseResult === "cancelled" ? ` The release result is ${releaseResult}; inspect this provider's job. Other providers may have delivered successfully.` : ""}`,
         );
         continue;
       }
@@ -273,7 +294,6 @@ export async function audit({
               ...headers,
               ...(token ? { authorization: `Bearer ${token}` } : {}),
             },
-            signal: AbortSignal.timeout(30000),
           });
           record.requests.push({ url: tagUrl, status: response.status });
           if (!response.ok) {
@@ -303,18 +323,16 @@ export async function audit({
           accept: "application/vnd.github+json",
           ...(token ? { authorization: `Bearer ${token}` } : {}),
         },
-        signal: AbortSignal.timeout(30000),
       });
       record.requests.push({ url, status: response.status });
       if (verbose) log(`GET ${url} -> ${response.status}`);
       await response.body?.cancel();
       if (response.status === 404) {
         const missing = `${target.name}: registry version ${record.version} has no GitHub release ${tag}`;
-        report(
-          expectPublished
-            ? `${missing}. To complete delivery, re-run the provider's publish job for ${record.version} and verify the release tag (docs/releases.md).`
-            : missing,
-          expectPublished,
+        reportMissing(
+          missing,
+          record.version,
+          `. To complete delivery, re-run the provider's publish job for ${record.version} and verify the release tag (docs/releases.md).`,
         );
       } else if (!response.ok)
         throw new Error(`GitHub release ${tag}: HTTP ${response.status}`);
@@ -353,6 +371,7 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
       process.env.GITHUB_REPOSITORY || "link-foundation/links-notation",
     verbose: process.env.CI_VERBOSE === "true",
     releaseResult: process.env.RELEASE_RESULT ?? "",
+    eventName: process.env.GITHUB_EVENT_NAME ?? "",
   });
   if (process.env.AUDIT_REPORT)
     writeFileSync(

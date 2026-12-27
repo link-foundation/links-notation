@@ -8,16 +8,15 @@
 //!
 //! ```cargo
 //! [dependencies]
-//! chrono = "0.4"
-//! getrandom = "0.2"
+//! time = { version = "0.3.55", features = ["formatting", "macros"] }
+//! getrandom = "0.4.4"
 //! ```
 
-use chrono::Utc;
-use getrandom::getrandom;
 use std::env;
 use std::fs;
 use std::path::Path;
 use std::process::exit;
+use time::OffsetDateTime;
 
 fn get_arg(name: &str) -> Option<String> {
     let args: Vec<String> = env::args().collect();
@@ -70,13 +69,16 @@ fn get_category(bump_type: &str) -> &'static str {
     }
 }
 
-fn generate_timestamp() -> String {
-    Utc::now().format("%Y%m%d%H%M%S").to_string()
+fn generate_timestamp(now: OffsetDateTime) -> String {
+    now.format(time::macros::format_description!(
+        "[year][month][day][hour][minute][second]"
+    ))
+    .expect("numeric timestamp fields can always be formatted")
 }
 
 fn generate_stop_commands_token() -> Result<String, String> {
     let mut bytes = [0_u8; 16];
-    getrandom(&mut bytes)
+    getrandom::fill(&mut bytes)
         .map_err(|error| format!("could not generate a stop-commands token: {error}"))?;
     Ok(bytes.iter().map(|byte| format!("{byte:02x}")).collect())
 }
@@ -113,7 +115,7 @@ fn main() {
 
     let rust_root = get_rust_root();
     let changelog_dir = get_changelog_dir(&rust_root);
-    let timestamp = generate_timestamp();
+    let timestamp = generate_timestamp(OffsetDateTime::now_utc());
     let fragment_file = format!("{}/{}-manual-{}.md", changelog_dir, timestamp, bump_type);
 
     // Determine changelog category based on bump type
@@ -153,6 +155,12 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn fragment_filename_uses_zero_padded_utc_fields() {
+        let instant = time::macros::datetime!(2024-02-29 03:04:05 UTC);
+        assert_eq!(generate_timestamp(instant), "20240229030405");
+    }
 
     #[test]
     fn stop_commands_tokens_are_random_128_bit_hex_values() {

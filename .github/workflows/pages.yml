@@ -93,9 +93,9 @@ jobs:
           persist-credentials: false
           submodules: true
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: 'npm'
           cache-dependency-path: docs/website/package-lock.json
       - name: Install dependencies
@@ -123,7 +123,7 @@ jobs:
           git archive --format=tar FETCH_HEAD | tar -x -C gh-pages-content
           # The branch carries a legacy landing page; the website owns the root.
           rm -f gh-pages-content/index.html
-          cp -r gh-pages-content/. docs/website/dist/
+          cp -R gh-pages-content/. docs/website/dist/
           rm -rf gh-pages-content
           if [ ! -f docs/website/dist/csharp/index.html ]; then
             echo "::warning::The gh-pages branch has no csharp/index.html, so the published site will not include the C# API reference"
@@ -139,7 +139,7 @@ jobs:
         uses: actions/configure-pages@v6.0.0
       - name: Upload artifact
         if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: docs/website/dist
 

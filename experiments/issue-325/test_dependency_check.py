@@ -249,7 +249,11 @@ class DependencyCheckTests(unittest.TestCase):
                 "</dependency></dependencies></profile></profiles></project>"
             )
             dependency = CHECK.Dependency(
-                pom, "maven", "com.google.googlejavaformat:google-java-format", "1.37.0", "1.37.0"
+                pom,
+                "maven",
+                "com.google.googlejavaformat:google-java-format",
+                "1.37.0",
+                "1.37.0",
             )
             self.assertIs(CHECK.update(dependency, "2.0.0"), True)
             self.assertIn("<version>2.0.0</version>", pom.read_text())
@@ -350,7 +354,7 @@ class DependencyCheckTests(unittest.TestCase):
                 '    id("com.vanniktech.maven.publish") version "0.37.0"\n'
                 "}\n"
                 'version = "0.29.0"\n'
-                'ktlint {\n    version.set("1.8.0")\n}\n'
+                'ktlint {\n    version.set("2.0.0")\n}\n'
             )
             properties = root / "kotlin/gradle/wrapper/gradle-wrapper.properties"
             properties.parent.mkdir(parents=True)
@@ -369,17 +373,17 @@ class DependencyCheckTests(unittest.TestCase):
                 [
                     ("gradle-plugin", "org.jetbrains.kotlin.multiplatform", "2.4.21"),
                     ("gradle-plugin", "com.vanniktech.maven.publish", "0.37.0"),
-                    ("maven", "com.pinterest.ktlint:ktlint-cli", "1.8.0"),
+                    ("maven", "io.github.ktlint.core:ktlint-cli", "2.0.0"),
                     ("gradle", "gradle", "9.8.2"),
                 ],
             )
             CHECK.update(records[0], "2.5.0")
             CHECK.update(records[1], "0.38.0")
-            CHECK.update(records[2], "1.9.0")
+            CHECK.update(records[2], "2.1.0")
             text = build.read_text()
             self.assertIn('kotlin("multiplatform") version "2.5.0"', text)
             self.assertIn('id("com.vanniktech.maven.publish") version "0.38.0"', text)
-            self.assertIn('version.set("1.9.0")', text)
+            self.assertIn('version.set("2.1.0")', text)
             self.assertIn('version = "0.29.0"', text)
             digest = "a" * 64
             with (
@@ -398,6 +402,39 @@ class DependencyCheckTests(unittest.TestCase):
                 "distributionUrl=" + url.format("9.9.0") + "\n",
             )
             self.assertIn("./gradlew wrapper --gradle-version 9.9.0", output.getvalue())
+
+    def test_formatter_constraints_and_relocated_modules_are_checked(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            build = root / "kotlin/build.gradle.kts"
+            build.parent.mkdir()
+            build.write_text(
+                'ktlint { version.set("2.0.0") }\n'
+                'add("ktlint", "com.google.guava:guava:33.3.1-jre")\n'
+                'add("jvmTestImplementation", "org.example:other:2.0.0")\n'
+                'substitute(module("org.lz4:lz4-java")).using(module("at.yawk.lz4:lz4-java:1.8.1"))\n'
+            )
+            records = {d.name: d for d in CHECK.manifests(root)}
+            self.assertNotIn("org.lz4:lz4-java", records)
+            CHECK.update(records["com.google.guava:guava"], "33.8.0-jre")
+            CHECK.update(records["at.yawk.lz4:lz4-java"], "1.17.0")
+            CHECK.update(records["org.example:other"], "2.1.0")
+            text = build.read_text()
+            self.assertIn('guava:33.8.0-jre"', text)
+            self.assertIn('at.yawk.lz4:lz4-java:1.17.0"', text)
+            self.assertIn('org.example:other:2.1.0"', text)
+            self.assertIn('ktlint { version.set("2.0.0") }', text)
+
+    def test_guava_jre_does_not_switch_to_android_or_an_unsuffixed_release(self):
+        metadata = (
+            b"<metadata><versioning><versions><version>23.0</version>"
+            b"<version>33.8.0-jre</version><version>34.0-android</version>"
+            b"<version>34.0-rc1-jre</version></versions></versioning></metadata>"
+        )
+        with patch.object(CHECK, "get", return_value=metadata):
+            version = CHECK.latest("maven", "com.google.guava:guava")
+        self.assertEqual(version, "33.8.0-jre")
+        self.assertEqual(CHECK.version_key(version), (33, 8, 0))
 
     def test_gradle_plugin_is_looked_up_in_every_plugin_repository(self):
         def fake(url, accept="application/json"):
@@ -427,7 +464,9 @@ class DependencyCheckTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             pom = Path(temporary) / "pom.xml"
             pom.write_text(
-                "<project><properties><junit.version>6.0.0</junit.version></properties><dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>${junit.version}</version></dependency></project>"
+                "<project><properties><junit.version>6.0.0</junit.version></properties>"
+                "<dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId>"
+                "<version>${junit.version}</version></dependency></project>"
             )
             CHECK.update(
                 CHECK.Dependency(
@@ -600,7 +639,6 @@ class DependencyCheckTests(unittest.TestCase):
                 self.assertTrue(CHECK.main())
                 self.assertIn("registry unavailable", errors.getvalue())
 
-
     def test_warn_only_turns_outdated_declarations_into_warnings(self):
         # Push and scheduled runs on main (issue #377, best practice 17).
         dependency = CHECK.Dependency(
@@ -631,6 +669,7 @@ class DependencyCheckTests(unittest.TestCase):
                 contextlib.redirect_stderr(io.StringIO()),
             ):
                 self.assertTrue(CHECK.main())
+
 
 if __name__ == "__main__":
     # A leaked HTTP response surfaces only as a ResourceWarning in a

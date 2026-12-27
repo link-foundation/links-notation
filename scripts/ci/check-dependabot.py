@@ -4,8 +4,7 @@
 A manifest added without a Dependabot entry is never updated, and nothing
 says so (issue #348). Each committed manifest maps to a
 package ecosystem; its directory, or the workspace or solution directory
-that owns it, must be listed for that ecosystem. Deliberate exclusions are
-named in EXCLUDED with their reason.
+that owns it, must be listed for that ecosystem.
 
 With GITHUB_REPOSITORY set (always, in Actions), it also requires every
 label the config applies to exist: Dependabot skips a missing label with
@@ -20,18 +19,6 @@ from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ".github/dependabot.yml"
-EXCLUDED = {
-    # Compiles every .cs file under experiments/ against a removed API and
-    # has not built for many releases; see
-    # experiments/issue-348/check-csharp-experiments.sh.
-    ("nuget", "/experiments"): "historical, unbuildable debug_test.csproj",
-    # Reproduces a deprecation that KGP 2.4.21 triggers (issue #377, W3); a
-    # Dependabot bump to the fixed 2.5.0 would erase the reproduction.
-    (
-        "gradle",
-        "/experiments/issue-377/kgp-named-enum",
-    ): "reproduction pinned to KGP 2.4.21 on purpose",
-}
 
 
 def uv_project(path, files):
@@ -58,7 +45,7 @@ def ecosystems(path, files=()):
         return ["cargo"]
     if name == "pyproject.toml" or re.fullmatch(r"requirements[\w.-]*\.txt", name):
         return ["pip"]
-    if name.endswith(".csproj"):
+    if name.endswith(".csproj") or name == "Directory.Build.props":
         return ["nuget"]
     if name == "global.json":
         return ["dotnet-sdk"]
@@ -78,7 +65,7 @@ def ecosystems(path, files=()):
         return ["pre-commit"]
     if re.search(r"dockerfile|containerfile", name, re.IGNORECASE):
         return ["docker"]
-    if path.startswith(".github/workflows/") and name.endswith((".yml", ".yaml")):
+    if re.search(r"(^|/)\.github/(workflows/[^/]+|actions/.+/action)\.ya?ml$", path):
         return ["github-actions"]
     return []
 
@@ -145,8 +132,8 @@ def owners(path, files):
     """Directories whose Dependabot entry would update the file at `path`."""
     parent = PurePosixPath(path).parent
     directory = "/" + parent.as_posix() if parent.as_posix() != "." else "/"
-    if path.startswith(".github/workflows/"):
-        return ["/"]
+    if ".github/" in path and "github-actions" in ecosystems(path):
+        return ["/" + path.partition(".github/")[0].rstrip("/")]
     # The Gradle wrapper lives in <project>/gradle/wrapper; Dependabot updates
     # it from the project directory, beside settings.gradle(.kts).
     if path.endswith("gradle/wrapper/gradle-wrapper.properties"):
@@ -179,8 +166,6 @@ def problems(files, text):
             listed = entries.get(ecosystem, set())
             if listed.intersection(candidates):
                 continue
-            if any((ecosystem, c) in EXCLUDED for c in candidates):
-                continue
             missing.append(f"{path}: no {ecosystem} entry for {candidates[0]}")
     for path in sorted(f for f in files if PurePosixPath(f).name == "uv.lock"):
         directory = owners(path, files)[0]
@@ -188,11 +173,6 @@ def problems(files, text):
             missing.append(
                 f"{directory} is listed for pip but is locked by uv; list it for "
                 "uv instead, or pip bumps leave uv.lock stale (issue #437)"
-            )
-    for (ecosystem, directory), reason in EXCLUDED.items():
-        if directory in entries.get(ecosystem, set()):
-            missing.append(
-                f"{directory} is listed for {ecosystem} but excluded: {reason}"
             )
     return missing
 

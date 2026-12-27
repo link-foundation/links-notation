@@ -59,7 +59,7 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v6.1.0
         with:
-          dotnet-version: '11.0.100'
+          dotnet-version: '11.0.101'
       - name: Restore Dependencies
         run: dotnet restore
       - name: Check formatting
@@ -77,7 +77,7 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v6.1.0
         with:
-          dotnet-version: '11.0.100' # Specify your desired .NET version
+          dotnet-version: '11.0.101' # Specify your desired .NET version
       - name: Restore Dependencies
         run: dotnet restore
       - name: Build
@@ -97,7 +97,7 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v6.1.0
         with:
-          dotnet-version: '11.0.100' # Ensure this matches your project's target
+          dotnet-version: '11.0.101' # Ensure this matches your project's target
       - name: Check if version already published to NuGet.org
         id: nuget-version-check
         run: |
@@ -140,7 +140,7 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v6.1.0
         with:
-          dotnet-version: '11.0.100' # Ensure this matches your project's target
+          dotnet-version: '11.0.101' # Ensure this matches your project's target
       - name: Read project information
         if: ${{ github.event_name == 'push' }}
         run: |
@@ -170,12 +170,12 @@ jobs:
           wget "$SCRIPTS_BASE_URL/publish-release.sh"
           chmod +x ./publish-release.sh
           wget "$SCRIPTS_BASE_URL/publish-csharp-release.sh"
-          
+
           # Override the tag format to use version_language instead of language_version
           PACKAGE_VERSION=$(<CSHARP_PACKAGE_VERSION.txt)
           PACKAGE_RELEASE_NOTES=$(<CSHARP_PACKAGE_RELEASE_NOTES.txt)
           PACKAGE_URL="https://www.nuget.org/packages/Link.Foundation.Links.Notation/$PACKAGE_VERSION"
-          
+
           TAG="${PACKAGE_VERSION}_csharp"
           RELEASE_NAME="[C#] $PACKAGE_VERSION"
           RELEASE_BODY="$PACKAGE_URL
@@ -194,7 +194,7 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v6.1.0
         with:
-          dotnet-version: '11.0.100' # Ensure this matches your project's target
+          dotnet-version: '11.0.101' # Ensure this matches your project's target
       - name: Install dependencies for PDF generation
         run: |
           sudo apt-get update
@@ -264,16 +264,16 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v6.1.0
         with:
-          dotnet-version: '11.0.100' # Ensure this matches your project's target
+          dotnet-version: '11.0.101' # Ensure this matches your project's target
       - name: Install dependencies for documentation
         run: |
           # Install docfx using dotnet tool instead of nuget
           sudo apt-get update
           sudo apt-get install -y mono-complete || echo "Mono installation not required"
-          
+
           # Install docfx as a dotnet global tool
           dotnet tool install -g docfx --version 2.81.0
-          
+
           # Add dotnet tools to PATH
           echo "~/.dotnet/tools" >> $GITHUB_PATH
       - name: Publish documentation to gh-pages branch
@@ -283,12 +283,12 @@ jobs:
           wget "$SCRIPTS_BASE_URL/filter.yml"
           wget "$SCRIPTS_BASE_URL/toc.yml"
           wget "$SCRIPTS_BASE_URL/publish-csharp-docs.sh"
-          
+
           # Debug: Check if docfx is available
           echo "=== DocFX availability debug ==="
           which docfx || echo "docfx not found in PATH"
           dotnet tool list -g | grep docfx || echo "docfx not installed as global tool"
-          
+
           # Replace nuget commands and mono calls with docfx directly
           sed -i 's/sudo apt-get install.*nuget.*/echo "Skipping nuget installation"/g' ./publish-csharp-docs.sh
           sed -i 's/nuget install docfx.console.*$/echo "Skipping docfx installation via nuget"/g' ./publish-csharp-docs.sh
@@ -299,53 +299,53 @@ jobs:
           sed -i 's/^docfx docfx.json --force$/docfx docfx.json/g' ./publish-csharp-docs.sh
           # Copy generated PDF into _site after DocFX generates documentation
           sed -i '/^docfx docfx.json$/a cp -v "$GITHUB_WORKSPACE/csharp/pdf-artifact/Link.Foundation.Links.Notation.pdf" _site/ 2>/dev/null || echo "PDF artifact not found, skipping"' ./publish-csharp-docs.sh
-          
+
           # Clean up ALL build artifacts to avoid conflicts
           echo "=== Cleaning up ALL build artifacts ==="
           find . -type d -name "obj" -exec rm -rf {} + 2>/dev/null || true
           find . -type d -name "bin" -exec rm -rf {} + 2>/dev/null || true
           rm -rf _site 2>/dev/null || true
-          
+
           # Debug: Show project structure
           echo "=== Project structure debug ==="
           find . -name "*.csproj" -o -name "*.sln" | head -10
           echo "Current directory: $(pwd)"
           ls -la
-          
+
           # Skip the build - the test job already validated it builds correctly
           # DocFX will build what it needs internally
-          
+
           # Debug: Show modified script
           echo "=== Modified script debug ==="
           cat ./publish-csharp-docs.sh
-          
+
           # Debug: Check PATH and docfx availability before running script
           echo "=== PATH debug ==="
           echo "PATH: $PATH"
           export PATH="$HOME/.dotnet/tools:$PATH"
           echo "Updated PATH: $PATH"
           which docfx || echo "docfx still not found"
-          
+
           # Ensure the script uses the updated PATH
           export PATH="$HOME/.dotnet/tools:$PATH"
-          
+
           # Debug: Test docfx before running script
           echo "=== DocFX test ==="
           docfx --version || echo "DocFX version command failed"
           docfx --help | head -5 || echo "DocFX help command failed"
-          
+
           # Fix DocFX target framework to match our project
           echo "=== Fixing DocFX target framework ==="
           sed -i 's/"TargetFramework": "netstandard2.0"/"TargetFramework": "net8"/g' docfx.json
-          
+
           # Debug: Show updated docfx.json content
           echo "=== DocFX configuration (after fix) ==="
           cat docfx.json || echo "No docfx.json found"
-          
+
           echo "=== Running documentation script ==="
           bash -x ./publish-csharp-docs.sh 2>&1 | tee docfx_output.log
           SCRIPT_EXIT_CODE=$?
-          
+
           if [ $SCRIPT_EXIT_CODE -ne 0 ]; then
             echo "=== Script failed with exit code $SCRIPT_EXIT_CODE ==="
             echo "Last 100 lines of output:"
@@ -361,6 +361,6 @@ jobs:
           else
             echo "✅ Script completed successfully"
           fi
-          
+
           echo "=== Final documentation check ==="
           ls -la _site/ 2>/dev/null || echo "No _site directory found"

@@ -111,11 +111,11 @@ updates:
     commit-message:
       prefix: "chore(deps)"
 
-  # experiments/debug_test.csproj is not listed: it compiles every .cs file
-  # under experiments/ against an API removed long ago and has not built since
-  # (experiments/issue-348/check-csharp-experiments.sh records it).
   - package-ecosystem: "nuget"
     directories:
+      - "/experiments"
+      - "/dev/log/issues/330/pulls/331/templates/csharp"
+      - "/dev/log/issues/377/pulls/378/templates/csharp"
       - "/dev/log/issues/377/pulls/378/templates/csharp/src/MyPackage"
       - "/dev/log/issues/377/pulls/378/templates/csharp/tests/MyPackage.Tests"
       - "/csharp"
@@ -187,6 +187,7 @@ updates:
     directories:
       - "/kotlin"
       - "/examples/maven/kotlin"
+      - "/experiments/issue-377/kgp-named-enum"
     schedule:
       interval: "daily"
     groups:

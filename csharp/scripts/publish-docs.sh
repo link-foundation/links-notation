@@ -26,7 +26,7 @@ git clone "https://${REPOSITORY}" out
 
 mkdir -p out/csharp
 rm -rf out/csharp/*
-cp -r _site/* out/csharp/
+cp -R _site/* out/csharp/
 # DocFX names the landing page after the source file, GitHub Pages wants index.html.
 cp out/csharp/README.html out/csharp/index.html
 
