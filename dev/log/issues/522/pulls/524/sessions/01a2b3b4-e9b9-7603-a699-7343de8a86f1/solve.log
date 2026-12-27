@@ -8125,3 +8125,1097 @@ remote:
 [2026-12-27T01:38:53.963Z] [INFO]    Solve resume mode:   "/home/box/.nvm/versions/node/v26.15.1/bin/node" "/home/box/.bun/install/global/node_modules/@link-assistant/hive-mind/src/cli/solve.mjs" "https://github.com/link-foundation/links-notation/issues/522" --resume "01a2b3b4-e9b9-7603-a699-7343de8a86f1" --tool "codex" --model "gpt-6.3-astra" --fallback-model "gpt-6.2-sol" --working-directory "/tm…544"
 [2026-12-27T01:38:53.964Z] [INFO] 
 [2026-12-27T01:38:53.965Z] [INFO] 🔍 Development log finalize: issue #522, PR #524, branch issue-522-dd3fad684908, session 01a2b3b4-e9b9-7603-a699-7343de8a86f1, log slice from byte 0
+[2026-12-27T01:38:56.528Z] [INFO]   🔒 Sanitized 23 secrets:
+[2026-12-27T01:38:56.529Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:38:56.530Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:38:56.531Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 0 detections
+[2026-12-27T01:38:56.531Z] [INFO]       • Hex tokens: 23
+[2026-12-27T01:38:59.323Z] [INFO]   🔒 Sanitized 13 secrets:
+[2026-12-27T01:38:59.323Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:38:59.324Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:38:59.325Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 0 detections
+[2026-12-27T01:38:59.325Z] [INFO]       • Hex tokens: 13
+[2026-12-27T01:39:13.767Z] [INFO]   🔒 Sanitized 14 secrets:
+[2026-12-27T01:39:13.769Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:39:13.770Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:39:13.772Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 14 detections
+[2026-12-27T01:39:13.773Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:39:27.026Z] [INFO]   🔒 Sanitized 15 secrets:
+[2026-12-27T01:39:27.027Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:39:27.028Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:39:27.028Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 15 detections
+[2026-12-27T01:39:27.029Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:39:32.711Z] [INFO]   🔒 Sanitized 57 secrets:
+[2026-12-27T01:39:32.711Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:39:32.712Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:39:32.713Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 11 detections
+[2026-12-27T01:39:32.713Z] [INFO]       • Hex tokens: 46
+[2026-12-27T01:39:48.868Z] [INFO]   🔒 Sanitized 68 secrets:
+[2026-12-27T01:39:48.869Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:39:48.870Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:39:48.870Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 68 detections
+[2026-12-27T01:39:48.871Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:39:58.223Z] [INFO]   🔒 Sanitized 27 secrets:
+[2026-12-27T01:39:58.224Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:39:58.225Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:39:58.225Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 12 detections
+[2026-12-27T01:39:58.226Z] [INFO]       • Hex tokens: 15
+[2026-12-27T01:40:08.924Z] [INFO]   🔒 Sanitized 10 secrets:
+[2026-12-27T01:40:08.925Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:40:08.926Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:40:08.926Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 10 detections
+[2026-12-27T01:40:08.927Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:40:18.355Z] [INFO]   🔒 Sanitized 1 secrets:
+[2026-12-27T01:40:18.356Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:40:18.356Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:40:18.357Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 1 detections
+[2026-12-27T01:40:18.357Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:40:25.546Z] [INFO]   🔒 Sanitized 36 secrets:
+[2026-12-27T01:40:25.547Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:40:25.547Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:40:25.548Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 36 detections
+[2026-12-27T01:40:25.549Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:40:42.109Z] [INFO]   🔒 Sanitized 49 secrets:
+[2026-12-27T01:40:42.110Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:40:42.110Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:40:42.111Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 49 detections
+[2026-12-27T01:40:42.112Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:40:47.425Z] [INFO]   🔒 Sanitized 8 secrets:
+[2026-12-27T01:40:47.426Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:40:47.426Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:40:47.429Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 8 detections
+[2026-12-27T01:40:47.429Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:41:01.283Z] [INFO]   🔒 Sanitized 12 secrets:
+[2026-12-27T01:41:01.284Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:41:01.284Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:41:01.285Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 12 detections
+[2026-12-27T01:41:01.285Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:41:09.911Z] [INFO]   🔒 Sanitized 33 secrets:
+[2026-12-27T01:41:09.912Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:41:09.912Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:41:09.913Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 33 detections
+[2026-12-27T01:41:09.913Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:41:18.405Z] [INFO]   🔒 Sanitized 5 secrets:
+[2026-12-27T01:41:18.406Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:41:18.406Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:41:18.407Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 5 detections
+[2026-12-27T01:41:18.408Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:41:30.339Z] [INFO]   🔒 Sanitized 16 secrets:
+[2026-12-27T01:41:30.340Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:41:30.341Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:41:30.341Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 16 detections
+[2026-12-27T01:41:30.342Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:41:34.638Z] [INFO]   🔒 Sanitized 3 secrets:
+[2026-12-27T01:41:34.640Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:41:34.641Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:41:34.641Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 3 detections
+[2026-12-27T01:41:34.642Z] [INFO]       • Hex tokens: 0
+[2026-12-27T01:42:42.775Z] [INFO] 🧾 Development log artifacts written to dev/log/issues/522/pulls/524/sessions/01a2b3b4-e9b9-7603-a699-7343de8a86f1 (log bytes 0-4980129)
+[2026-12-27T01:42:42.776Z] [INFO] 🧾 Development log artifacts written to ./dev/log/issues/522/pulls/524
+[2026-12-27T01:42:43.077Z] [STDOUT] [issue-522-dd3fad684908 a73d32a8] Add development log for issue #522 PR #524
+ 3 files changed, 14806 insertions(+)
+ create mode 100644 dev/log/issues/522/pulls/524/sessions/01a2b3b4-e9b9-7603-a699-7343de8a86f1/codex-01a2b3b4-e9b9-7603-a699-7343de8a86f1.jsonl
+ create mode 100644 dev/log/issues/522/pulls/524/sessions/01a2b3b4-e9b9-7603-a699-7343de8a86f1/metadata.json
+ create mode 100644 dev/log/issues/522/pulls/524/sessions/01a2b3b4-e9b9-7603-a699-7343de8a86f1/solve.log
+[2026-12-27T01:42:43.078Z] [INFO] ✅ Development log committed
+[2026-12-27T01:42:54.175Z] [STDOUT] remote: 
+[2026-12-27T01:42:54.177Z] [STDOUT] remote: GitHub found 8 vulnerabilities on link-foundation/links-notation's default branch (1 high, 1 moderate, 6 low). To find out more, visit:        
+remote:      https://github.com/link-foundation/links-notation/security/dependabot        
+remote: 
+[2026-12-27T01:42:54.188Z] [STDOUT] To https://github.com/link-foundation/links-notation.git
+   c9240a43..a73d32a8  issue-522-dd3fad684908 -> issue-522-dd3fad684908
+[2026-12-27T01:42:54.204Z] [INFO] ✅ Development log pushed
+[2026-12-27T01:42:54.209Z] [INFO] 🔍 Checking if AI created any comments during session (--auto-attach-solution-summary)...
+[2026-12-27T01:42:55.415Z] [INFO] 🔎 Checking comments by 'konard' after session start 2026-12-26T18:54:21.047Z (PR #524, issue #522)
+[2026-12-27T01:42:56.565Z] [INFO]    📨 PR conversation comments after session start by 'konard' (excluding tool-generated): 0
+[2026-12-27T01:42:57.698Z] [INFO]    📝 PR review (inline) comments after session start by 'konard': 0
+[2026-12-27T01:42:58.896Z] [INFO]    📝 PR reviews after session start by 'konard': 0
+[2026-12-27T01:42:59.998Z] [INFO]    📨 Issue comments after session start by 'konard' (excluding tool-generated): 0
+[2026-12-27T01:42:59.999Z] [INFO] 📝 No AI comments detected, attaching working session summary...
+[2026-12-27T01:43:03.981Z] [INFO] ✅ Working session summary attached to pr #524 (id=8108943675)
+[2026-12-27T01:43:03.983Z] [INFO] 
+[2026-12-27T01:43:03.983Z] [INFO] 🔍 Searching for created pull requests or comments...
+[2026-12-27T01:43:05.176Z] [INFO] 
+[2026-12-27T01:43:05.176Z] [INFO] 🔍 Checking for pull requests from branch issue-522-dd3fad684908...
+[2026-12-27T01:43:06.699Z] [INFO]   ✅ Found pull request #524: "Update dependencies across all ecosystems and repair CI for issue #522"
+[2026-12-27T01:43:15.224Z] [INFO]    🔍 PR #524 draft state: isDraft=false, state=OPEN
+[2026-12-27T01:43:15.228Z] [INFO] ✅ PR status: Already in ready for review
+[2026-12-27T01:43:15.230Z] [INFO] 
+[2026-12-27T01:43:15.230Z] [INFO] 📎 Uploading solution draft log to Pull Request...
+[2026-12-27T01:43:15.233Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"uploading-log","since":"2026-12-27T01:43:15.232Z","at":"2026-12-27T01:43:15.232Z"}
+[2026-12-27T01:43:15.236Z] [STDERR] [use-m] use('fs') joined an in-flight load (alias fs-v-latest)
+[2026-12-27T01:43:15.255Z] [INFO] 📈 Resource usage (log upload start, 5MB log):
+[2026-12-27T01:43:15.255Z] [INFO]    CPU load: 1.35 1.43 1.51 (12 CPUs)
+[2026-12-27T01:43:15.255Z] [INFO]    Memory: 4.5 GB available / 7.7 GB total (3.2 GB used)
+[2026-12-27T01:43:15.255Z] [INFO]    Process RSS: 300 MB, V8 heap: 88 MB used of 1.0 GB limit (8.5%)
+[2026-12-27T01:43:15.255Z] [INFO]    Disk (/): 361.6 GB available / 452.1 GB total (14.9% used)
+[2026-12-27T01:43:15.255Z] [INFO]    Container memory (cgroup v2): 590 MB used of 1.9 GB limit, peak 1.9 GB; processes killed by the OOM killer so far: 0
+[2026-12-27T01:43:15.255Z] [INFO] 📈 [RESOURCES] phase=log_upload_start ts=2026-12-27T01%3A43%3A15.248Z load1=1.35 load5=1.43 load15=1.51 cpuCount=12 memTotalBytes=8319238144 memAvailableBytes=4882874368 memUsedBytes=3436363776 processRssBytes=314417152 processHeapUsedBytes=92380048 processHeapTotalBytes=97320960 processExternalBytes=6635536 processHeapLimitBytes=1090256896 processHeapUsedPercent=8.47323675171691 diskPath=%2F diskTotalBytes=485473984512 diskAvailableBytes=388290777088 diskUsedBytes=72447250432 diskUsedPercent=14.922993351502493 mem=4.5%20GB%20available%20%2F%207.7%20GB%20total heap=88%20MB%20used%20of%201.0%20GB%20limit%20(8.5%25) disk=361.6%20GB%20available%20%2F%20452.1%20GB%20total cgroupVersion=2 cgroupMemLimitBytes=2079809536 cgroupMemCurrentBytes=618913792 cgroupMemPeakBytes=2080075776 cgroupOomEvents=0 cgroupOomKills=0
+[2026-12-27T01:43:15.260Z] [INFO]   🤖 Using result JSON modelUsage (1 models): gpt-6.3-astra
+[2026-12-27T01:43:25.274Z] [INFO]   🤖 Model info fetched for comment
+[2026-12-27T01:43:25.282Z] [INFO]   ⏭️  Log is 5MB — skipping inline comment construction, the log goes straight to gh-upload-log
+[2026-12-27T01:43:25.284Z] [INFO]   📁 Log file too large for inline comment (5MB), using gh-upload-log
+[2026-12-27T01:43:25.285Z] [INFO]   📎 Uploading log using gh-upload-log...
+[2026-12-27T01:43:26.652Z] [INFO]   🔍 Repository visibility: public, log upload will be public
+[2026-12-27T01:43:30.227Z] [INFO]   🔒 Sanitized 23 secrets:
+[2026-12-27T01:43:30.229Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:43:30.230Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:43:30.231Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 0 detections
+[2026-12-27T01:43:30.232Z] [INFO]       • Hex tokens: 23
+[2026-12-27T01:43:33.174Z] [INFO]   🔒 Sanitized 13 secrets:
+[2026-12-27T01:43:33.175Z] [INFO]       • Known tokens: 0
+[2026-12-27T01:43:33.176Z] [INFO]       • Secretlint: 0 detections
+[2026-12-27T01:43:33.177Z] [INFO]       • @link-foundation/sensitive-data-sanitizer: 0 detections
+[2026-12-27T01:43:33.177Z] [INFO]       • Hex tokens: 13
+[2026-12-27T01:43:40.024Z] [INFO]   🧼 Streamed sanitize: 4991380 bytes in 5 block(s)
+[2026-12-27T01:43:40.025Z] [INFO]   📤 Running: gh-upload-log /tmp/hive-mind-log-upload-0R2nn5/sanitized.log --public --description "Solution draft log for https://github.com/link-foundation/links-notation/pull/524" --verbose
+[2026-12-27T01:43:40.026Z] [STDERR] [use-m] use('child_process') loading (alias child_process-v-latest)
+[2026-12-27T01:43:40.027Z] [STDERR] [use-m] use('child_process') loaded in 0ms
+[2026-12-27T01:44:03.446Z] [INFO]   🔍 Fetching gist metadata for raw URL resolution (gistId=2d4369f4052e63ffcf201d1bb1fda192)
+[2026-12-27T01:44:05.499Z] [INFO]   📥 Gist metadata fetch completed (code=0)
+[2026-12-27T01:44:05.508Z] [INFO]   🧩 Gist metadata resolved owner=konard, commitSha=7680b55f53d2f59f3fd55af8d57c8c34a6a69d09, fileName=tmp-hive-mind-log-upload-0R2nn5-sanitized.log.txt
+[2026-12-27T01:44:05.515Z] [INFO]   ✅ Upload successful: https://gist.github.com/konard/2d4369f4052e63ffcf201d1bb1fda192
+[2026-12-27T01:44:05.516Z] [INFO]   📊 Type: gist, Chunks: 1
+[2026-12-27T01:44:05.518Z] [INFO]   🔗 Raw URL: https://gist.githubusercontent.com/konard/2d4369f4052e63ffcf201d1bb1fda192/raw/7680b55f53d2f59f3fd55af8d57c8c34a6a69d09/tmp-hive-mind-log-upload-0R2nn5-sanitized.log.txt
+[2026-12-27T01:44:05.568Z] [STDERR] [use-m] use('fs') joined an in-flight load (alias fs-v-latest)
+[2026-12-27T01:44:07.628Z] [INFO]   ✅ Solution draft log uploaded to Pull Request as public Gist (comment id=8108962217)
+[2026-12-27T01:44:07.629Z] [INFO]   🔗 Log URL: https://gist.githubusercontent.com/konard/2d4369f4052e63ffcf201d1bb1fda192/raw/7680b55f53d2f59f3fd55af8d57c8c34a6a69d09/tmp-hive-mind-log-upload-0R2nn5-sanitized.log.txt
+[2026-12-27T01:44:07.631Z] [INFO]   📊 Log size: 4872KB
+[2026-12-27T01:44:07.638Z] [INFO] 📈 Resource usage (log upload end):
+[2026-12-27T01:44:07.638Z] [INFO]    CPU load: 1.65 1.54 1.54 (12 CPUs)
+[2026-12-27T01:44:07.638Z] [INFO]    Memory: 4.5 GB available / 7.7 GB total (3.3 GB used)
+[2026-12-27T01:44:07.638Z] [INFO]    Process RSS: 291 MB, V8 heap: 80 MB used of 1.0 GB limit (7.7%)
+[2026-12-27T01:44:07.638Z] [INFO]    Disk (/): 361.6 GB available / 452.1 GB total (14.9% used)
+[2026-12-27T01:44:07.638Z] [INFO]    Container memory (cgroup v2): 543 MB used of 1.9 GB limit, peak 1.9 GB; processes killed by the OOM killer so far: 0
+[2026-12-27T01:44:07.638Z] [INFO] 📈 [RESOURCES] phase=log_upload_end ts=2026-12-27T01%3A44%3A07.633Z load1=1.65 load5=1.54 load15=1.54 cpuCount=12 memTotalBytes=8319238144 memAvailableBytes=4816027648 memUsedBytes=3503210496 processRssBytes=305217536 processHeapUsedBytes=83416944 processHeapTotalBytes=86749184 processExternalBytes=6114150 processHeapLimitBytes=1090256896 processHeapUsedPercent=7.651127390805332 diskPath=%2F diskTotalBytes=485473984512 diskAvailableBytes=388281761792 diskUsedBytes=72456265728 diskUsedPercent=14.924850360587966 mem=4.5%20GB%20available%20%2F%207.7%20GB%20total heap=80%20MB%20used%20of%201.0%20GB%20limit%20(7.7%25) disk=361.6%20GB%20available%20%2F%20452.1%20GB%20total cgroupVersion=2 cgroupMemLimitBytes=2079809536 cgroupMemCurrentBytes=568934400 cgroupMemPeakBytes=2080075776 cgroupOomEvents=0 cgroupOomKills=0
+[2026-12-27T01:44:07.640Z] [INFO] 
+[2026-12-27T01:44:07.640Z] [INFO] 🎉 SUCCESS: A solution draft has been prepared as a pull request
+[2026-12-27T01:44:07.642Z] [INFO] 📍 URL: https://github.com/link-foundation/links-notation/pull/524
+[2026-12-27T01:44:07.643Z] [INFO] 📎 Solution draft log has been attached to the Pull Request
+[2026-12-27T01:44:07.643Z] [INFO] 
+[2026-12-27T01:44:07.643Z] [INFO] ✨ Please review the pull request for the proposed solution draft.
+[2026-12-27T01:44:07.645Z] [INFO] 
+[2026-12-27T01:44:07.645Z] [INFO] 🔄 Auto-merge mode enabled - will merge the pull request once CI passes and it is mergeable
+[2026-12-27T01:44:07.650Z] [INFO]    Completion restarts skipped: the requirements report is experimental and off by default (--requirements-report enables it)
+[2026-12-27T01:44:07.651Z] [INFO] 
+[2026-12-27T01:44:07.652Z] [INFO] 🔍 Auto-restart debug:
+[2026-12-27T01:44:07.652Z] [INFO]    argv.watch (user flag): false
+[2026-12-27T01:44:07.653Z] [INFO]    shouldRestart (auto-detected): false
+[2026-12-27T01:44:07.653Z] [INFO]    temporaryWatch (will be enabled): false
+[2026-12-27T01:44:07.654Z] [INFO]    prNumber: 524
+[2026-12-27T01:44:07.655Z] [INFO]    prBranch: null
+[2026-12-27T01:44:07.658Z] [INFO]    branchName: issue-522-dd3fad684908
+[2026-12-27T01:44:07.659Z] [INFO]    isContinueMode: false
+[2026-12-27T01:44:07.660Z] [INFO] 
+[2026-12-27T01:44:07.661Z] [INFO] 📊 startWatchMode called with:
+[2026-12-27T01:44:07.661Z] [INFO]    argv.watch: false
+[2026-12-27T01:44:07.662Z] [INFO]    params.prNumber: 524
+[2026-12-27T01:44:07.662Z] [INFO]    Watch mode not enabled - exiting startWatchMode
+[2026-12-27T01:44:07.670Z] [STDOUT] Initial commit with task details
+
+Adding .gitkeep for PR creation (default mode).
+This file will be removed when the task is complete.
+
+Issue: https://github.com/link-foundation/links-notation/issues/522
+
+[2026-12-27T01:44:07.671Z] [INFO] 🔄 Cleanup:                  Reverting .gitkeep commit
+[2026-12-27T01:44:07.672Z] [INFO]    Using saved commit hash: 6e90d11...
+[2026-12-27T01:44:09.792Z] [STDOUT] From https://github.com/link-foundation/links-notation
+ * branch              issue-522-dd3fad684908 -> FETCH_HEAD
+[2026-12-27T01:44:09.800Z] [STDOUT] Already up to date.
+[2026-12-27T01:44:09.801Z] [INFO]    Synced local branch before cleanup
+[2026-12-27T01:44:09.812Z] [INFO]    .gitkeep changed after the initial auto-commit; leaving PR changes untouched
+[2026-12-27T01:44:11.017Z] [INFO]    🔍 PR #524 draft state: isDraft=false, state=OPEN
+[2026-12-27T01:44:11.018Z] [INFO]   ✅ PR status:              Already in ready for review
+[2026-12-27T01:44:11.020Z] [INFO] Auto-merge preflight monitoring active=false
+[2026-12-27T01:44:12.356Z] [VERBOSE] [VERBOSE] /merge: Merge permissions for link-foundation/links-notation: push=true, admin=true, maintain=true
+[2026-12-27T01:44:12.358Z] [VERBOSE] [VERBOSE] /merge: Can merge: true
+[2026-12-27T01:44:12.361Z] [INFO] Auto-merge monitoring active=true
+[2026-12-27T01:44:12.372Z] [INFO] 
+[2026-12-27T01:44:12.374Z] [INFO] 🔄 AUTO-RESTART-UNTIL-MERGEABLE MODE ACTIVE 
+[2026-12-27T01:44:12.376Z] [INFO]    Monitoring PR:          #524
+[2026-12-27T01:44:12.377Z] [INFO]    Mode:                   Auto-merge (will merge when ready)
+[2026-12-27T01:44:12.379Z] [INFO]    Checking interval:      120 seconds (minimum: 120s)
+[2026-12-27T01:44:12.380Z] [INFO]    Initial cooldown:       120 seconds
+[2026-12-27T01:44:12.381Z] [INFO]    Max restart iterations: 5
+[2026-12-27T01:44:12.382Z] [INFO]    Max limit resumes:      5
+[2026-12-27T01:44:12.383Z] [INFO]    Watch timeout:          24 hour(s)
+[2026-12-27T01:44:12.384Z] [INFO]    Wait for all repo actions: No (PR-scoped CI only)
+[2026-12-27T01:44:12.384Z] [INFO]    Stop conditions:        PR merged, PR closed, or becomes mergeable
+[2026-12-27T01:44:12.385Z] [INFO]    Restart triggers:       New comments and reviews, unresolved review threads, review bot findings, issue title/description edits, CI failures, merge conflicts
+[2026-12-27T01:44:12.401Z] [INFO]    Review bots:            chatgpt-codex-connector[bot], coderabbitai[bot], copilot-pull-request-reviewer[bot], gemini-code-assist[bot], sourcery-ai[bot], qodo-merge-pro[bot], cursor[bot], greptile-apps[bot] (wait up to 15 minute(s) for their review of the head commit)
+[2026-12-27T01:44:12.402Z] [INFO] 
+[2026-12-27T01:44:12.402Z] [INFO] Press Ctrl+C to stop watching manually
+[2026-12-27T01:44:12.403Z] [INFO] 
+[2026-12-27T01:44:12.403Z] [INFO] ⏳ Initial cooldown:         Waiting 120s before first check...
+[2026-12-27T01:44:12.404Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":0,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:44:12.404Z"}
+[2026-12-27T01:46:12.430Z] [INFO] ✅ Cooldown complete:        Starting monitoring loop
+[2026-12-27T01:46:12.433Z] [INFO] 
+[2026-12-27T01:46:12.440Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":1,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:46:12.439Z"}
+[2026-12-27T01:46:19.138Z] [INFO] 🔍 Check #1:                 2026-12-27T01:46:12.439Z
+[2026-12-27T01:46:22.781Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T01:46:22.793Z] [VERBOSE] [VERBOSE] /merge:   Total: 54, Passed: 11, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 1, Queued: 42
+[2026-12-27T01:46:22.795Z] [INFO] [VERBOSE] /merge: 43 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:46:22.795Z] [VERBOSE] [2026-12-27T01:46:22.795Z] [VERBOSE] /merge: 43 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:46:22.796Z] [INFO] [VERBOSE] /merge:   - linkChecker: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665382/job/160905181277
+[2026-12-27T01:46:22.796Z] [VERBOSE] [2026-12-27T01:46:22.796Z] [VERBOSE] /merge:   - linkChecker: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665382/job/160905181277
+[2026-12-27T01:46:22.797Z] [INFO] [VERBOSE] /merge:   - cpp / test (gcc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:46:22.797Z] [VERBOSE] [2026-12-27T01:46:22.797Z] [VERBOSE] /merge:   - cpp / test (gcc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:46:22.797Z] [INFO] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:46:22.798Z] [VERBOSE] [2026-12-27T01:46:22.797Z] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:46:22.798Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:46:22.798Z] [VERBOSE] [2026-12-27T01:46:22.798Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:46:22.799Z] [INFO] [VERBOSE] /merge:   - cpp / test (msvc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:46:22.799Z] [VERBOSE] [2026-12-27T01:46:22.799Z] [VERBOSE] /merge:   - cpp / test (msvc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:46:22.799Z] [INFO] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:46:22.800Z] [VERBOSE] [2026-12-27T01:46:22.800Z] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:46:22.800Z] [INFO] [VERBOSE] /merge:   - cpp / cmake-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:46:22.800Z] [VERBOSE] [2026-12-27T01:46:22.800Z] [VERBOSE] /merge:   - cpp / cmake-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:46:22.801Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:46:22.801Z] [VERBOSE] [2026-12-27T01:46:22.801Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:46:22.802Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:46:22.802Z] [VERBOSE] [2026-12-27T01:46:22.802Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:46:22.802Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:46:22.803Z] [VERBOSE] [2026-12-27T01:46:22.802Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:46:22.803Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:46:22.803Z] [VERBOSE] [2026-12-27T01:46:22.803Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:46:22.804Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:46:22.804Z] [VERBOSE] [2026-12-27T01:46:22.804Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:46:22.804Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:46:22.805Z] [VERBOSE] [2026-12-27T01:46:22.805Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:46:22.805Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:46:22.806Z] [VERBOSE] [2026-12-27T01:46:22.805Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:46:22.806Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:46:22.806Z] [VERBOSE] [2026-12-27T01:46:22.806Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:46:22.807Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:46:22.807Z] [VERBOSE] [2026-12-27T01:46:22.807Z] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:46:22.808Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:46:22.808Z] [VERBOSE] [2026-12-27T01:46:22.808Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:46:22.808Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:46:22.809Z] [VERBOSE] [2026-12-27T01:46:22.809Z] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:46:22.809Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:46:22.810Z] [VERBOSE] [2026-12-27T01:46:22.810Z] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:46:22.810Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:46:22.811Z] [VERBOSE] [2026-12-27T01:46:22.810Z] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:46:22.811Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:46:22.811Z] [VERBOSE] [2026-12-27T01:46:22.811Z] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:46:22.811Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:46:22.812Z] [VERBOSE] [2026-12-27T01:46:22.812Z] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:46:22.812Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:46:22.812Z] [VERBOSE] [2026-12-27T01:46:22.812Z] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:46:22.813Z] [INFO] [VERBOSE] /merge:   - binary_interop / ten-languages: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114865
+[2026-12-27T01:46:22.813Z] [VERBOSE] [2026-12-27T01:46:22.813Z] [VERBOSE] /merge:   - binary_interop / ten-languages: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114865
+[2026-12-27T01:46:22.813Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (java-kotlin): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114859
+[2026-12-27T01:46:22.814Z] [VERBOSE] [2026-12-27T01:46:22.813Z] [VERBOSE] /merge:   - security / CodeQL (java-kotlin): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114859
+[2026-12-27T01:46:22.814Z] [INFO] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:46:22.814Z] [VERBOSE] [2026-12-27T01:46:22.814Z] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:46:22.816Z] [INFO] [VERBOSE] /merge:   - security / Secret scan: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114810
+[2026-12-27T01:46:22.816Z] [VERBOSE] [2026-12-27T01:46:22.816Z] [VERBOSE] /merge:   - security / Secret scan: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114810
+[2026-12-27T01:46:22.816Z] [INFO] [VERBOSE] /merge:   - php / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:46:22.817Z] [VERBOSE] [2026-12-27T01:46:22.817Z] [VERBOSE] /merge:   - php / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:46:22.817Z] [INFO] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:46:22.817Z] [VERBOSE] [2026-12-27T01:46:22.817Z] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:46:22.818Z] [INFO] [VERBOSE] /merge:   - swift / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114704
+[2026-12-27T01:46:22.818Z] [VERBOSE] [2026-12-27T01:46:22.818Z] [VERBOSE] /merge:   - swift / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114704
+[2026-12-27T01:46:22.818Z] [INFO] [VERBOSE] /merge:   - benchmarks / findChangedBenchmarkFiles: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114664
+[2026-12-27T01:46:22.819Z] [VERBOSE] [2026-12-27T01:46:22.818Z] [VERBOSE] /merge:   - benchmarks / findChangedBenchmarkFiles: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114664
+[2026-12-27T01:46:22.819Z] [INFO] [VERBOSE] /merge:   - kotlin / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:46:22.819Z] [VERBOSE] [2026-12-27T01:46:22.819Z] [VERBOSE] /merge:   - kotlin / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:46:22.819Z] [INFO] [VERBOSE] /merge:   - docs / test-cases: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114581
+[2026-12-27T01:46:22.820Z] [VERBOSE] [2026-12-27T01:46:22.820Z] [VERBOSE] /merge:   - docs / test-cases: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114581
+[2026-12-27T01:46:22.820Z] [INFO] [VERBOSE] /merge:   - docs / comparison: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114564
+[2026-12-27T01:46:22.820Z] [VERBOSE] [2026-12-27T01:46:22.820Z] [VERBOSE] /merge:   - docs / comparison: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114564
+[2026-12-27T01:46:22.821Z] [INFO] [VERBOSE] /merge:   - python / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:46:22.821Z] [VERBOSE] [2026-12-27T01:46:22.821Z] [VERBOSE] /merge:   - python / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:46:22.821Z] [INFO] [VERBOSE] /merge:   - rust / msrv-rejection: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:46:22.821Z] [VERBOSE] [2026-12-27T01:46:22.821Z] [VERBOSE] /merge:   - rust / msrv-rejection: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:46:22.822Z] [INFO] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:46:22.822Z] [VERBOSE] [2026-12-27T01:46:22.822Z] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:46:22.822Z] [INFO] [VERBOSE] /merge:   - csharp / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114357
+[2026-12-27T01:46:22.822Z] [VERBOSE] [2026-12-27T01:46:22.822Z] [VERBOSE] /merge:   - csharp / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114357
+[2026-12-27T01:46:22.823Z] [INFO] [VERBOSE] /merge:   - java / build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114329
+[2026-12-27T01:46:22.823Z] [VERBOSE] [2026-12-27T01:46:22.823Z] [VERBOSE] /merge:   - java / build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114329
+[2026-12-27T01:46:22.823Z] [INFO] [VERBOSE] /merge:   - java / format: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114286
+[2026-12-27T01:46:22.824Z] [VERBOSE] [2026-12-27T01:46:22.824Z] [VERBOSE] /merge:   - java / format: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114286
+[2026-12-27T01:46:22.824Z] [INFO] [VERBOSE] /merge:   - go / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114232
+[2026-12-27T01:46:22.824Z] [VERBOSE] [2026-12-27T01:46:22.824Z] [VERBOSE] /merge:   - go / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114232
+[2026-12-27T01:46:22.824Z] [INFO] [VERBOSE] /merge:   - JavaScript: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906113564
+[2026-12-27T01:46:22.825Z] [VERBOSE] [2026-12-27T01:46:22.825Z] [VERBOSE] /merge:   - JavaScript: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906113564
+[2026-12-27T01:46:22.825Z] [INFO] [VERBOSE] /merge:   - build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:46:22.825Z] [VERBOSE] [2026-12-27T01:46:22.825Z] [VERBOSE] /merge:   - build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:46:24.213Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T01:46:24.214Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":1,"blocker":"ci_pending","blockerLabel":"CI","detail":"CI/CD checks are still running or queued","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:46:24.214Z"}
+[2026-12-27T01:46:37.423Z] [INFO]   ⏳ Waiting for CI:         CI/CD checks are still running or queued
+[2026-12-27T01:46:37.425Z] [INFO]                            linkChecker [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665382/job/160905181277
+[2026-12-27T01:46:37.426Z] [INFO]                            cpp / test (gcc) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:46:37.427Z] [INFO]                            cpp / test (clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:46:37.427Z] [INFO]                            cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:46:37.428Z] [INFO]                            cpp / test (msvc) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:46:37.429Z] [INFO]                            cpp / sanitizers [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:46:37.429Z] [INFO]                            cpp / cmake-floor [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:46:37.430Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:46:37.431Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:46:37.431Z] [INFO]                            security / Audit npm lock (benchmarks/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:46:37.432Z] [INFO]                            security / Audit npm lock (docs/comparison) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:46:37.432Z] [INFO]                            security / Audit npm lock (docs/website) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:46:37.433Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:46:37.433Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:46:37.434Z] [INFO]                            security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:46:37.435Z] [INFO]                            security / Audit npm lock (js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:46:37.435Z] [INFO]                            security / Audit npm lock (benchmarks/tools) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:46:37.436Z] [INFO]                            security / CodeQL (javascript-typescript) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:46:37.436Z] [INFO]                            security / CodeQL (actions) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:46:37.437Z] [INFO]                            security / CodeQL (go) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:46:37.437Z] [INFO]                            security / CodeQL (csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:46:37.438Z] [INFO]                            security / CodeQL (rust) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:46:37.438Z] [INFO]                            security / CodeQL (python) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:46:37.439Z] [INFO]                            binary_interop / ten-languages [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114865
+[2026-12-27T01:46:37.439Z] [INFO]                            security / CodeQL (java-kotlin) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114859
+[2026-12-27T01:46:37.440Z] [INFO]                            security / Dependency review [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:46:37.441Z] [INFO]                            security / Secret scan [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114810
+[2026-12-27T01:46:37.441Z] [INFO]                            php / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:46:37.442Z] [INFO]                            security / Audit Kotlin/JS yarn lock [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:46:37.443Z] [INFO]                            swift / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114704
+[2026-12-27T01:46:37.443Z] [INFO]                            benchmarks / findChangedBenchmarkFiles [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114664
+[2026-12-27T01:46:37.443Z] [INFO]                            kotlin / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:46:37.444Z] [INFO]                            docs / test-cases [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114581
+[2026-12-27T01:46:37.444Z] [INFO]                            docs / comparison [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114564
+[2026-12-27T01:46:37.445Z] [INFO]                            python / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:46:37.445Z] [INFO]                            rust / msrv-rejection [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:46:37.446Z] [INFO]                            rust / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:46:37.446Z] [INFO]                            csharp / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114357
+[2026-12-27T01:46:37.447Z] [INFO]                            java / build [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114329
+[2026-12-27T01:46:37.447Z] [INFO]                            java / format [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114286
+[2026-12-27T01:46:37.448Z] [INFO]                            go / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114232
+[2026-12-27T01:46:37.448Z] [INFO]                            JavaScript [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906113564
+[2026-12-27T01:46:37.449Z] [INFO]                            build [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:46:37.449Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T01:46:37.450Z] [INFO] 
+[2026-12-27T01:48:37.489Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":2,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:48:37.480Z"}
+[2026-12-27T01:48:44.632Z] [INFO] 🔍 Check #2:                 2026-12-27T01:48:37.480Z
+[2026-12-27T01:48:48.994Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T01:48:48.995Z] [VERBOSE] [VERBOSE] /merge:   Total: 54, Passed: 13, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 4, Queued: 37
+[2026-12-27T01:48:48.997Z] [INFO] [VERBOSE] /merge: 41 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:48:48.997Z] [VERBOSE] [2026-12-27T01:48:48.997Z] [VERBOSE] /merge: 41 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:48:48.998Z] [INFO] [VERBOSE] /merge:   - binary_interop / ten-languages: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114865
+[2026-12-27T01:48:48.998Z] [VERBOSE] [2026-12-27T01:48:48.998Z] [VERBOSE] /merge:   - binary_interop / ten-languages: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114865
+[2026-12-27T01:48:48.999Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (java-kotlin): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114859
+[2026-12-27T01:48:48.999Z] [VERBOSE] [2026-12-27T01:48:48.999Z] [VERBOSE] /merge:   - security / CodeQL (java-kotlin): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114859
+[2026-12-27T01:48:49.000Z] [INFO] [VERBOSE] /merge:   - go / lint: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114232
+[2026-12-27T01:48:49.000Z] [VERBOSE] [2026-12-27T01:48:49.000Z] [VERBOSE] /merge:   - go / lint: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114232
+[2026-12-27T01:48:49.000Z] [INFO] [VERBOSE] /merge:   - linkChecker: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665382/job/160905181277
+[2026-12-27T01:48:49.001Z] [VERBOSE] [2026-12-27T01:48:49.001Z] [VERBOSE] /merge:   - linkChecker: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665382/job/160905181277
+[2026-12-27T01:48:49.001Z] [INFO] [VERBOSE] /merge:   - cpp / test (gcc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:48:49.001Z] [VERBOSE] [2026-12-27T01:48:49.001Z] [VERBOSE] /merge:   - cpp / test (gcc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:48:49.002Z] [INFO] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:48:49.002Z] [VERBOSE] [2026-12-27T01:48:49.002Z] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:48:49.003Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:48:49.003Z] [VERBOSE] [2026-12-27T01:48:49.003Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:48:49.003Z] [INFO] [VERBOSE] /merge:   - cpp / test (msvc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:48:49.004Z] [VERBOSE] [2026-12-27T01:48:49.004Z] [VERBOSE] /merge:   - cpp / test (msvc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:48:49.004Z] [INFO] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:48:49.004Z] [VERBOSE] [2026-12-27T01:48:49.004Z] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:48:49.005Z] [INFO] [VERBOSE] /merge:   - cpp / cmake-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:48:49.005Z] [VERBOSE] [2026-12-27T01:48:49.005Z] [VERBOSE] /merge:   - cpp / cmake-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:48:49.005Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:48:49.006Z] [VERBOSE] [2026-12-27T01:48:49.005Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:48:49.006Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:48:49.006Z] [VERBOSE] [2026-12-27T01:48:49.006Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:48:49.007Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:48:49.007Z] [VERBOSE] [2026-12-27T01:48:49.007Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:48:49.007Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:48:49.008Z] [VERBOSE] [2026-12-27T01:48:49.007Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:48:49.008Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:48:49.008Z] [VERBOSE] [2026-12-27T01:48:49.008Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:48:49.008Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:48:49.009Z] [VERBOSE] [2026-12-27T01:48:49.009Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:48:49.009Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:48:49.009Z] [VERBOSE] [2026-12-27T01:48:49.009Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:48:49.010Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:48:49.010Z] [VERBOSE] [2026-12-27T01:48:49.010Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:48:49.010Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:48:49.010Z] [VERBOSE] [2026-12-27T01:48:49.010Z] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:48:49.011Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:48:49.011Z] [VERBOSE] [2026-12-27T01:48:49.011Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:48:49.012Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:48:49.012Z] [VERBOSE] [2026-12-27T01:48:49.012Z] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:48:49.012Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:48:49.013Z] [VERBOSE] [2026-12-27T01:48:49.013Z] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:48:49.013Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:48:49.013Z] [VERBOSE] [2026-12-27T01:48:49.013Z] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:48:49.014Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:48:49.014Z] [VERBOSE] [2026-12-27T01:48:49.014Z] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:48:49.014Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:48:49.015Z] [VERBOSE] [2026-12-27T01:48:49.014Z] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:48:49.015Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:48:49.015Z] [VERBOSE] [2026-12-27T01:48:49.015Z] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:48:49.016Z] [INFO] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:48:49.016Z] [VERBOSE] [2026-12-27T01:48:49.016Z] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:48:49.017Z] [INFO] [VERBOSE] /merge:   - security / Secret scan: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114810
+[2026-12-27T01:48:49.018Z] [VERBOSE] [2026-12-27T01:48:49.017Z] [VERBOSE] /merge:   - security / Secret scan: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114810
+[2026-12-27T01:48:49.018Z] [INFO] [VERBOSE] /merge:   - php / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:48:49.018Z] [VERBOSE] [2026-12-27T01:48:49.018Z] [VERBOSE] /merge:   - php / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:48:49.018Z] [INFO] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:48:49.019Z] [VERBOSE] [2026-12-27T01:48:49.019Z] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:48:49.019Z] [INFO] [VERBOSE] /merge:   - swift / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114704
+[2026-12-27T01:48:49.019Z] [VERBOSE] [2026-12-27T01:48:49.019Z] [VERBOSE] /merge:   - swift / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114704
+[2026-12-27T01:48:49.020Z] [INFO] [VERBOSE] /merge:   - benchmarks / findChangedBenchmarkFiles: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114664
+[2026-12-27T01:48:49.020Z] [VERBOSE] [2026-12-27T01:48:49.020Z] [VERBOSE] /merge:   - benchmarks / findChangedBenchmarkFiles: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114664
+[2026-12-27T01:48:49.020Z] [INFO] [VERBOSE] /merge:   - kotlin / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:48:49.021Z] [VERBOSE] [2026-12-27T01:48:49.020Z] [VERBOSE] /merge:   - kotlin / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:48:49.021Z] [INFO] [VERBOSE] /merge:   - docs / test-cases: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114581
+[2026-12-27T01:48:49.021Z] [VERBOSE] [2026-12-27T01:48:49.021Z] [VERBOSE] /merge:   - docs / test-cases: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114581
+[2026-12-27T01:48:49.022Z] [INFO] [VERBOSE] /merge:   - python / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:48:49.022Z] [VERBOSE] [2026-12-27T01:48:49.022Z] [VERBOSE] /merge:   - python / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:48:49.022Z] [INFO] [VERBOSE] /merge:   - rust / msrv-rejection: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:48:49.022Z] [VERBOSE] [2026-12-27T01:48:49.022Z] [VERBOSE] /merge:   - rust / msrv-rejection: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:48:49.023Z] [INFO] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:48:49.023Z] [VERBOSE] [2026-12-27T01:48:49.023Z] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:48:49.023Z] [INFO] [VERBOSE] /merge:   - csharp / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114357
+[2026-12-27T01:48:49.023Z] [VERBOSE] [2026-12-27T01:48:49.023Z] [VERBOSE] /merge:   - csharp / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114357
+[2026-12-27T01:48:49.024Z] [INFO] [VERBOSE] /merge:   - java / build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114329
+[2026-12-27T01:48:49.024Z] [VERBOSE] [2026-12-27T01:48:49.024Z] [VERBOSE] /merge:   - java / build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114329
+[2026-12-27T01:48:49.024Z] [INFO] [VERBOSE] /merge:   - java / format: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114286
+[2026-12-27T01:48:49.025Z] [VERBOSE] [2026-12-27T01:48:49.024Z] [VERBOSE] /merge:   - java / format: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114286
+[2026-12-27T01:48:49.025Z] [INFO] [VERBOSE] /merge:   - build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:48:49.025Z] [VERBOSE] [2026-12-27T01:48:49.025Z] [VERBOSE] /merge:   - build: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:48:50.383Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T01:48:50.385Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":2,"blocker":"ci_pending","blockerLabel":"CI","detail":"CI/CD checks are still running or queued","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:48:50.384Z"}
+[2026-12-27T01:49:03.538Z] [INFO]   ⏳ Waiting for CI:         CI/CD checks are still running or queued
+[2026-12-27T01:49:03.542Z] [INFO]                            binary_interop / ten-languages [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114865
+[2026-12-27T01:49:03.549Z] [INFO]                            security / CodeQL (java-kotlin) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114859
+[2026-12-27T01:49:03.551Z] [INFO]                            go / lint [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114232
+[2026-12-27T01:49:03.552Z] [INFO]                            linkChecker [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665382/job/160905181277
+[2026-12-27T01:49:03.553Z] [INFO]                            cpp / test (gcc) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:49:03.555Z] [INFO]                            cpp / test (clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:49:03.556Z] [INFO]                            cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:49:03.556Z] [INFO]                            cpp / test (msvc) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:49:03.558Z] [INFO]                            cpp / sanitizers [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:49:03.559Z] [INFO]                            cpp / cmake-floor [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:49:03.560Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:49:03.561Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:49:03.562Z] [INFO]                            security / Audit npm lock (benchmarks/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:49:03.563Z] [INFO]                            security / Audit npm lock (docs/comparison) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:49:03.564Z] [INFO]                            security / Audit npm lock (docs/website) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:49:03.566Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:49:03.567Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:49:03.568Z] [INFO]                            security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:49:03.568Z] [INFO]                            security / Audit npm lock (js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:49:03.569Z] [INFO]                            security / Audit npm lock (benchmarks/tools) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:49:03.570Z] [INFO]                            security / CodeQL (javascript-typescript) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:49:03.571Z] [INFO]                            security / CodeQL (actions) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:49:03.572Z] [INFO]                            security / CodeQL (go) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:49:03.573Z] [INFO]                            security / CodeQL (csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:49:03.574Z] [INFO]                            security / CodeQL (rust) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:49:03.574Z] [INFO]                            security / CodeQL (python) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:49:03.575Z] [INFO]                            security / Dependency review [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:49:03.577Z] [INFO]                            security / Secret scan [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114810
+[2026-12-27T01:49:03.578Z] [INFO]                            php / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:49:03.578Z] [INFO]                            security / Audit Kotlin/JS yarn lock [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:49:03.579Z] [INFO]                            swift / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114704
+[2026-12-27T01:49:03.580Z] [INFO]                            benchmarks / findChangedBenchmarkFiles [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114664
+[2026-12-27T01:49:03.580Z] [INFO]                            kotlin / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:49:03.581Z] [INFO]                            docs / test-cases [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114581
+[2026-12-27T01:49:03.582Z] [INFO]                            python / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:49:03.583Z] [INFO]                            rust / msrv-rejection [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:49:03.584Z] [INFO]                            rust / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:49:03.584Z] [INFO]                            csharp / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114357
+[2026-12-27T01:49:03.585Z] [INFO]                            java / build [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114329
+[2026-12-27T01:49:03.586Z] [INFO]                            java / format [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114286
+[2026-12-27T01:49:03.586Z] [INFO]                            build [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:49:03.587Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T01:49:03.588Z] [INFO] 
+[2026-12-27T01:51:03.642Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":3,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:51:03.637Z"}
+[2026-12-27T01:51:09.969Z] [INFO] 🔍 Check #3:                 2026-12-27T01:51:03.637Z
+[2026-12-27T01:51:14.155Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T01:51:14.157Z] [VERBOSE] [VERBOSE] /merge:   Total: 67, Passed: 25, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 3, Queued: 39
+[2026-12-27T01:51:14.158Z] [INFO] [VERBOSE] /merge: 42 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:51:14.200Z] [VERBOSE] [2026-12-27T01:51:14.199Z] [VERBOSE] /merge: 42 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:51:14.201Z] [INFO] [VERBOSE] /merge:   - cpp / test (msvc): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:51:14.202Z] [VERBOSE] [2026-12-27T01:51:14.201Z] [VERBOSE] /merge:   - cpp / test (msvc): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:51:14.203Z] [INFO] [VERBOSE] /merge:   - cpp / cmake-floor: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:51:14.203Z] [VERBOSE] [2026-12-27T01:51:14.203Z] [VERBOSE] /merge:   - cpp / cmake-floor: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:51:14.204Z] [INFO] [VERBOSE] /merge:   - build: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:51:14.205Z] [VERBOSE] [2026-12-27T01:51:14.204Z] [VERBOSE] /merge:   - build: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:51:14.205Z] [INFO] [VERBOSE] /merge:   - swift / test (macos): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:51:14.205Z] [VERBOSE] [2026-12-27T01:51:14.205Z] [VERBOSE] /merge:   - swift / test (macos): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:51:14.206Z] [INFO] [VERBOSE] /merge:   - swift / test (linux-swift-5.9): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771606
+[2026-12-27T01:51:14.206Z] [VERBOSE] [2026-12-27T01:51:14.206Z] [VERBOSE] /merge:   - swift / test (linux-swift-5.9): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771606
+[2026-12-27T01:51:14.207Z] [INFO] [VERBOSE] /merge:   - swift / test (linux): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:51:14.207Z] [VERBOSE] [2026-12-27T01:51:14.207Z] [VERBOSE] /merge:   - swift / test (linux): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:51:14.207Z] [INFO] [VERBOSE] /merge:   - swift / differential: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771528
+[2026-12-27T01:51:14.208Z] [VERBOSE] [2026-12-27T01:51:14.208Z] [VERBOSE] /merge:   - swift / differential: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771528
+[2026-12-27T01:51:14.208Z] [INFO] [VERBOSE] /merge:   - java / test (27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533476
+[2026-12-27T01:51:14.208Z] [VERBOSE] [2026-12-27T01:51:14.208Z] [VERBOSE] /merge:   - java / test (27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533476
+[2026-12-27T01:51:14.209Z] [INFO] [VERBOSE] /merge:   - java / maven-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:51:14.209Z] [VERBOSE] [2026-12-27T01:51:14.209Z] [VERBOSE] /merge:   - java / maven-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:51:14.209Z] [INFO] [VERBOSE] /merge:   - java / test (21): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533441
+[2026-12-27T01:51:14.210Z] [VERBOSE] [2026-12-27T01:51:14.209Z] [VERBOSE] /merge:   - java / test (21): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533441
+[2026-12-27T01:51:14.210Z] [INFO] [VERBOSE] /merge:   - java / test (25): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533368
+[2026-12-27T01:51:14.210Z] [VERBOSE] [2026-12-27T01:51:14.210Z] [VERBOSE] /merge:   - java / test (25): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533368
+[2026-12-27T01:51:14.210Z] [INFO] [VERBOSE] /merge:   - benchmarks / benchmark: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907502035
+[2026-12-27T01:51:14.211Z] [VERBOSE] [2026-12-27T01:51:14.211Z] [VERBOSE] /merge:   - benchmarks / benchmark: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907502035
+[2026-12-27T01:51:14.211Z] [INFO] [VERBOSE] /merge:   - csharp / test: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907340199
+[2026-12-27T01:51:14.211Z] [VERBOSE] [2026-12-27T01:51:14.211Z] [VERBOSE] /merge:   - csharp / test: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907340199
+[2026-12-27T01:51:14.212Z] [INFO] [VERBOSE] /merge:   - go / test (1.27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:51:14.212Z] [VERBOSE] [2026-12-27T01:51:14.212Z] [VERBOSE] /merge:   - go / test (1.27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:51:14.212Z] [INFO] [VERBOSE] /merge:   - go / test (1.26): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179106
+[2026-12-27T01:51:14.213Z] [VERBOSE] [2026-12-27T01:51:14.212Z] [VERBOSE] /merge:   - go / test (1.26): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179106
+[2026-12-27T01:51:14.213Z] [INFO] [VERBOSE] /merge:   - cpp / test (gcc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:51:14.213Z] [VERBOSE] [2026-12-27T01:51:14.213Z] [VERBOSE] /merge:   - cpp / test (gcc): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:51:14.213Z] [INFO] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:51:14.214Z] [VERBOSE] [2026-12-27T01:51:14.214Z] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:51:14.214Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:51:14.214Z] [VERBOSE] [2026-12-27T01:51:14.214Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:51:14.215Z] [INFO] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:51:14.215Z] [VERBOSE] [2026-12-27T01:51:14.215Z] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:51:14.215Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:51:14.216Z] [VERBOSE] [2026-12-27T01:51:14.216Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:51:14.216Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:51:14.216Z] [VERBOSE] [2026-12-27T01:51:14.216Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:51:14.217Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:51:14.217Z] [VERBOSE] [2026-12-27T01:51:14.217Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:51:14.217Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:51:14.218Z] [VERBOSE] [2026-12-27T01:51:14.218Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:51:14.218Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:51:14.218Z] [VERBOSE] [2026-12-27T01:51:14.218Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:51:14.219Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:51:14.219Z] [VERBOSE] [2026-12-27T01:51:14.219Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:51:14.219Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:51:14.220Z] [VERBOSE] [2026-12-27T01:51:14.220Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:51:14.220Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:51:14.220Z] [VERBOSE] [2026-12-27T01:51:14.220Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:51:14.221Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:51:14.221Z] [VERBOSE] [2026-12-27T01:51:14.221Z] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:51:14.221Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:51:14.222Z] [VERBOSE] [2026-12-27T01:51:14.221Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:51:14.222Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:51:14.222Z] [VERBOSE] [2026-12-27T01:51:14.222Z] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:51:14.222Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:51:14.223Z] [VERBOSE] [2026-12-27T01:51:14.223Z] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:51:14.223Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:51:14.223Z] [VERBOSE] [2026-12-27T01:51:14.223Z] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:51:14.224Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:51:14.224Z] [VERBOSE] [2026-12-27T01:51:14.224Z] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:51:14.224Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:51:14.225Z] [VERBOSE] [2026-12-27T01:51:14.224Z] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:51:14.225Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:51:14.225Z] [VERBOSE] [2026-12-27T01:51:14.225Z] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:51:14.226Z] [INFO] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:51:14.226Z] [VERBOSE] [2026-12-27T01:51:14.226Z] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:51:14.226Z] [INFO] [VERBOSE] /merge:   - php / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:51:14.226Z] [VERBOSE] [2026-12-27T01:51:14.226Z] [VERBOSE] /merge:   - php / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:51:14.227Z] [INFO] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:51:14.227Z] [VERBOSE] [2026-12-27T01:51:14.227Z] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:51:14.227Z] [INFO] [VERBOSE] /merge:   - kotlin / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:51:14.228Z] [VERBOSE] [2026-12-27T01:51:14.228Z] [VERBOSE] /merge:   - kotlin / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:51:14.228Z] [INFO] [VERBOSE] /merge:   - python / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:51:14.228Z] [VERBOSE] [2026-12-27T01:51:14.228Z] [VERBOSE] /merge:   - python / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:51:14.228Z] [INFO] [VERBOSE] /merge:   - rust / msrv-rejection: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:51:14.229Z] [VERBOSE] [2026-12-27T01:51:14.229Z] [VERBOSE] /merge:   - rust / msrv-rejection: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:51:14.229Z] [INFO] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:51:14.229Z] [VERBOSE] [2026-12-27T01:51:14.229Z] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:51:15.734Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T01:51:15.735Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":3,"blocker":"ci_pending","blockerLabel":"CI","detail":"CI/CD checks are still running or queued","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:51:15.735Z"}
+[2026-12-27T01:51:29.666Z] [INFO]   ⏳ Waiting for CI:         CI/CD checks are still running or queued
+[2026-12-27T01:51:29.667Z] [INFO]                            cpp / test (msvc) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268672
+[2026-12-27T01:51:29.668Z] [INFO]                            cpp / cmake-floor [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268618
+[2026-12-27T01:51:29.669Z] [INFO]                            build [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665348/job/160905455218
+[2026-12-27T01:51:29.670Z] [INFO]                            swift / test (macos) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:51:29.670Z] [INFO]                            swift / test (linux-swift-5.9) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771606
+[2026-12-27T01:51:29.671Z] [INFO]                            swift / test (linux) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:51:29.672Z] [INFO]                            swift / differential [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771528
+[2026-12-27T01:51:29.672Z] [INFO]                            java / test (27) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533476
+[2026-12-27T01:51:29.673Z] [INFO]                            java / maven-floor [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:51:29.673Z] [INFO]                            java / test (21) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533441
+[2026-12-27T01:51:29.674Z] [INFO]                            java / test (25) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533368
+[2026-12-27T01:51:29.675Z] [INFO]                            benchmarks / benchmark [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907502035
+[2026-12-27T01:51:29.675Z] [INFO]                            csharp / test [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907340199
+[2026-12-27T01:51:29.675Z] [INFO]                            go / test (1.27) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:51:29.676Z] [INFO]                            go / test (1.26) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179106
+[2026-12-27T01:51:29.676Z] [INFO]                            cpp / test (gcc) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:51:29.677Z] [INFO]                            cpp / test (clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:51:29.677Z] [INFO]                            cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:51:29.678Z] [INFO]                            cpp / sanitizers [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:51:29.678Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:51:29.679Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:51:29.679Z] [INFO]                            security / Audit npm lock (benchmarks/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:51:29.680Z] [INFO]                            security / Audit npm lock (docs/comparison) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:51:29.680Z] [INFO]                            security / Audit npm lock (docs/website) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:51:29.681Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:51:29.681Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:51:29.682Z] [INFO]                            security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:51:29.682Z] [INFO]                            security / Audit npm lock (js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:51:29.683Z] [INFO]                            security / Audit npm lock (benchmarks/tools) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:51:29.683Z] [INFO]                            security / CodeQL (javascript-typescript) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:51:29.684Z] [INFO]                            security / CodeQL (actions) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:51:29.684Z] [INFO]                            security / CodeQL (go) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:51:29.685Z] [INFO]                            security / CodeQL (csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:51:29.685Z] [INFO]                            security / CodeQL (rust) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:51:29.686Z] [INFO]                            security / CodeQL (python) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:51:29.686Z] [INFO]                            security / Dependency review [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:51:29.686Z] [INFO]                            php / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:51:29.687Z] [INFO]                            security / Audit Kotlin/JS yarn lock [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:51:29.687Z] [INFO]                            kotlin / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114637
+[2026-12-27T01:51:29.688Z] [INFO]                            python / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:51:29.688Z] [INFO]                            rust / msrv-rejection [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114387
+[2026-12-27T01:51:29.689Z] [INFO]                            rust / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:51:29.689Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T01:51:29.690Z] [INFO] 
+[2026-12-27T01:53:29.822Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":4,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:53:29.805Z"}
+[2026-12-27T01:53:36.818Z] [INFO] 🔍 Check #4:                 2026-12-27T01:53:29.805Z
+[2026-12-27T01:53:40.839Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T01:53:40.846Z] [VERBOSE] [VERBOSE] /merge:   Total: 73, Passed: 35, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 5, Queued: 33
+[2026-12-27T01:53:40.848Z] [INFO] [VERBOSE] /merge: 38 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:53:40.849Z] [VERBOSE] [2026-12-27T01:53:40.848Z] [VERBOSE] /merge: 38 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:53:40.850Z] [INFO] [VERBOSE] /merge:   - kotlin / ios: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234627
+[2026-12-27T01:53:40.850Z] [VERBOSE] [2026-12-27T01:53:40.850Z] [VERBOSE] /merge:   - kotlin / ios: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234627
+[2026-12-27T01:53:40.852Z] [INFO] [VERBOSE] /merge:   - go / test (1.26): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179106
+[2026-12-27T01:53:40.852Z] [VERBOSE] [2026-12-27T01:53:40.852Z] [VERBOSE] /merge:   - go / test (1.26): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179106
+[2026-12-27T01:53:40.853Z] [INFO] [VERBOSE] /merge:   - cpp / test (gcc): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:53:40.854Z] [VERBOSE] [2026-12-27T01:53:40.854Z] [VERBOSE] /merge:   - cpp / test (gcc): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:53:40.855Z] [INFO] [VERBOSE] /merge:   - php / lint: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:53:40.856Z] [VERBOSE] [2026-12-27T01:53:40.855Z] [VERBOSE] /merge:   - php / lint: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:53:40.856Z] [INFO] [VERBOSE] /merge:   - python / lint: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:53:40.857Z] [VERBOSE] [2026-12-27T01:53:40.856Z] [VERBOSE] /merge:   - python / lint: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:53:40.857Z] [INFO] [VERBOSE] /merge:   - csharp / generatePdfWithCode: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:53:40.858Z] [VERBOSE] [2026-12-27T01:53:40.858Z] [VERBOSE] /merge:   - csharp / generatePdfWithCode: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:53:40.859Z] [INFO] [VERBOSE] /merge:   - kotlin / differential: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234718
+[2026-12-27T01:53:40.859Z] [VERBOSE] [2026-12-27T01:53:40.859Z] [VERBOSE] /merge:   - kotlin / differential: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234718
+[2026-12-27T01:53:40.860Z] [INFO] [VERBOSE] /merge:   - kotlin / test: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234702
+[2026-12-27T01:53:40.861Z] [VERBOSE] [2026-12-27T01:53:40.860Z] [VERBOSE] /merge:   - kotlin / test: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234702
+[2026-12-27T01:53:40.861Z] [INFO] [VERBOSE] /merge:   - kotlin / android: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234640
+[2026-12-27T01:53:40.862Z] [VERBOSE] [2026-12-27T01:53:40.861Z] [VERBOSE] /merge:   - kotlin / android: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234640
+[2026-12-27T01:53:40.862Z] [INFO] [VERBOSE] /merge:   - swift / test (macos): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:53:40.863Z] [VERBOSE] [2026-12-27T01:53:40.862Z] [VERBOSE] /merge:   - swift / test (macos): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:53:40.863Z] [INFO] [VERBOSE] /merge:   - swift / test (linux): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:53:40.864Z] [VERBOSE] [2026-12-27T01:53:40.863Z] [VERBOSE] /merge:   - swift / test (linux): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:53:40.864Z] [INFO] [VERBOSE] /merge:   - java / test (27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533476
+[2026-12-27T01:53:40.865Z] [VERBOSE] [2026-12-27T01:53:40.865Z] [VERBOSE] /merge:   - java / test (27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533476
+[2026-12-27T01:53:40.865Z] [INFO] [VERBOSE] /merge:   - java / maven-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:53:40.866Z] [VERBOSE] [2026-12-27T01:53:40.866Z] [VERBOSE] /merge:   - java / maven-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:53:40.866Z] [INFO] [VERBOSE] /merge:   - java / test (25): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533368
+[2026-12-27T01:53:40.867Z] [VERBOSE] [2026-12-27T01:53:40.867Z] [VERBOSE] /merge:   - java / test (25): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533368
+[2026-12-27T01:53:40.868Z] [INFO] [VERBOSE] /merge:   - benchmarks / benchmark: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907502035
+[2026-12-27T01:53:40.868Z] [VERBOSE] [2026-12-27T01:53:40.868Z] [VERBOSE] /merge:   - benchmarks / benchmark: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907502035
+[2026-12-27T01:53:40.869Z] [INFO] [VERBOSE] /merge:   - go / test (1.27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:53:40.870Z] [VERBOSE] [2026-12-27T01:53:40.869Z] [VERBOSE] /merge:   - go / test (1.27): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:53:40.870Z] [INFO] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:53:40.870Z] [VERBOSE] [2026-12-27T01:53:40.870Z] [VERBOSE] /merge:   - cpp / test (clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:53:40.871Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:53:40.871Z] [VERBOSE] [2026-12-27T01:53:40.871Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:53:40.872Z] [INFO] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:53:40.872Z] [VERBOSE] [2026-12-27T01:53:40.872Z] [VERBOSE] /merge:   - cpp / sanitizers: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:53:40.873Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:53:40.873Z] [VERBOSE] [2026-12-27T01:53:40.873Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:53:40.873Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:53:40.874Z] [VERBOSE] [2026-12-27T01:53:40.873Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:53:40.874Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:53:40.874Z] [VERBOSE] [2026-12-27T01:53:40.874Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:53:40.875Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:53:40.875Z] [VERBOSE] [2026-12-27T01:53:40.875Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:53:40.876Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:53:40.876Z] [VERBOSE] [2026-12-27T01:53:40.876Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:53:40.877Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:53:40.877Z] [VERBOSE] [2026-12-27T01:53:40.877Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:53:40.877Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:53:40.878Z] [VERBOSE] [2026-12-27T01:53:40.878Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:53:40.878Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:53:40.879Z] [VERBOSE] [2026-12-27T01:53:40.879Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:53:40.879Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:53:40.879Z] [VERBOSE] [2026-12-27T01:53:40.879Z] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:53:40.880Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:53:40.880Z] [VERBOSE] [2026-12-27T01:53:40.880Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:53:40.881Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:53:40.881Z] [VERBOSE] [2026-12-27T01:53:40.881Z] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:53:40.881Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:53:40.881Z] [VERBOSE] [2026-12-27T01:53:40.881Z] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:53:40.882Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:53:40.882Z] [VERBOSE] [2026-12-27T01:53:40.882Z] [VERBOSE] /merge:   - security / CodeQL (go): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:53:40.883Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:53:40.883Z] [VERBOSE] [2026-12-27T01:53:40.883Z] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:53:40.883Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:53:40.884Z] [VERBOSE] [2026-12-27T01:53:40.883Z] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:53:40.884Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:53:40.884Z] [VERBOSE] [2026-12-27T01:53:40.884Z] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:53:40.884Z] [INFO] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:53:40.885Z] [VERBOSE] [2026-12-27T01:53:40.885Z] [VERBOSE] /merge:   - security / Dependency review: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:53:40.885Z] [INFO] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:53:40.885Z] [VERBOSE] [2026-12-27T01:53:40.885Z] [VERBOSE] /merge:   - security / Audit Kotlin/JS yarn lock: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:53:40.886Z] [INFO] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:53:40.886Z] [VERBOSE] [2026-12-27T01:53:40.886Z] [VERBOSE] /merge:   - rust / lint: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:53:42.323Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T01:53:42.326Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":4,"blocker":"ci_pending","blockerLabel":"CI","detail":"CI/CD checks are still running or queued","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:53:42.325Z"}
+[2026-12-27T01:53:55.672Z] [INFO]   ⏳ Waiting for CI:         CI/CD checks are still running or queued
+[2026-12-27T01:53:55.673Z] [INFO]                            kotlin / ios [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234627
+[2026-12-27T01:53:55.674Z] [INFO]                            go / test (1.26) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179106
+[2026-12-27T01:53:55.675Z] [INFO]                            cpp / test (gcc) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268767
+[2026-12-27T01:53:55.676Z] [INFO]                            php / lint [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114801
+[2026-12-27T01:53:55.676Z] [INFO]                            python / lint [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114482
+[2026-12-27T01:53:55.677Z] [INFO]                            csharp / generatePdfWithCode [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:53:55.677Z] [INFO]                            kotlin / differential [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234718
+[2026-12-27T01:53:55.678Z] [INFO]                            kotlin / test [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234702
+[2026-12-27T01:53:55.678Z] [INFO]                            kotlin / android [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234640
+[2026-12-27T01:53:55.679Z] [INFO]                            swift / test (macos) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:53:55.679Z] [INFO]                            swift / test (linux) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:53:55.680Z] [INFO]                            java / test (27) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533476
+[2026-12-27T01:53:55.680Z] [INFO]                            java / maven-floor [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:53:55.681Z] [INFO]                            java / test (25) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533368
+[2026-12-27T01:53:55.681Z] [INFO]                            benchmarks / benchmark [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907502035
+[2026-12-27T01:53:55.682Z] [INFO]                            go / test (1.27) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:53:55.682Z] [INFO]                            cpp / test (clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268720
+[2026-12-27T01:53:55.683Z] [INFO]                            cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:53:55.683Z] [INFO]                            cpp / sanitizers [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268626
+[2026-12-27T01:53:55.684Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:53:55.684Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:53:55.685Z] [INFO]                            security / Audit npm lock (benchmarks/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:53:55.685Z] [INFO]                            security / Audit npm lock (docs/comparison) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:53:55.686Z] [INFO]                            security / Audit npm lock (docs/website) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:53:55.686Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:53:55.687Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:53:55.687Z] [INFO]                            security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:53:55.688Z] [INFO]                            security / Audit npm lock (js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:53:55.688Z] [INFO]                            security / Audit npm lock (benchmarks/tools) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:53:55.688Z] [INFO]                            security / CodeQL (javascript-typescript) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:53:55.689Z] [INFO]                            security / CodeQL (actions) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:53:55.689Z] [INFO]                            security / CodeQL (go) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:53:55.690Z] [INFO]                            security / CodeQL (csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:53:55.690Z] [INFO]                            security / CodeQL (rust) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:53:55.691Z] [INFO]                            security / CodeQL (python) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:53:55.691Z] [INFO]                            security / Dependency review [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114817
+[2026-12-27T01:53:55.692Z] [INFO]                            security / Audit Kotlin/JS yarn lock [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114761
+[2026-12-27T01:53:55.692Z] [INFO]                            rust / lint [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114377
+[2026-12-27T01:53:55.693Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T01:53:55.693Z] [INFO] 
+[2026-12-27T01:55:55.842Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":5,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:55:55.836Z"}
+[2026-12-27T01:56:02.125Z] [INFO] 🔍 Check #5:                 2026-12-27T01:55:55.836Z
+[2026-12-27T01:56:06.117Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T01:56:06.119Z] [VERBOSE] [VERBOSE] /merge:   Total: 86, Passed: 51, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 7, Queued: 28
+[2026-12-27T01:56:06.120Z] [INFO] [VERBOSE] /merge: 35 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:56:06.120Z] [VERBOSE] [2026-12-27T01:56:06.120Z] [VERBOSE] /merge: 35 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:56:06.121Z] [INFO] [VERBOSE] /merge:   - rust / test (stable): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909203657
+[2026-12-27T01:56:06.121Z] [VERBOSE] [2026-12-27T01:56:06.121Z] [VERBOSE] /merge:   - rust / test (stable): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909203657
+[2026-12-27T01:56:06.122Z] [INFO] [VERBOSE] /merge:   - csharp / generatePdfWithCode: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:56:06.122Z] [VERBOSE] [2026-12-27T01:56:06.122Z] [VERBOSE] /merge:   - csharp / generatePdfWithCode: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:56:06.123Z] [INFO] [VERBOSE] /merge:   - kotlin / test: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234702
+[2026-12-27T01:56:06.123Z] [VERBOSE] [2026-12-27T01:56:06.123Z] [VERBOSE] /merge:   - kotlin / test: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234702
+[2026-12-27T01:56:06.123Z] [INFO] [VERBOSE] /merge:   - kotlin / android: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234640
+[2026-12-27T01:56:06.124Z] [VERBOSE] [2026-12-27T01:56:06.124Z] [VERBOSE] /merge:   - kotlin / android: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234640
+[2026-12-27T01:56:06.124Z] [INFO] [VERBOSE] /merge:   - swift / test (linux): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:56:06.125Z] [VERBOSE] [2026-12-27T01:56:06.124Z] [VERBOSE] /merge:   - swift / test (linux): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:56:06.125Z] [INFO] [VERBOSE] /merge:   - go / test (1.27): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:56:06.125Z] [VERBOSE] [2026-12-27T01:56:06.125Z] [VERBOSE] /merge:   - go / test (1.27): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:56:06.126Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (go): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:56:06.126Z] [VERBOSE] [2026-12-27T01:56:06.126Z] [VERBOSE] /merge:   - security / CodeQL (go): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:56:06.126Z] [INFO] [VERBOSE] /merge:   - rust / test (1.87.0): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909203696
+[2026-12-27T01:56:06.127Z] [VERBOSE] [2026-12-27T01:56:06.126Z] [VERBOSE] /merge:   - rust / test (1.87.0): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909203696
+[2026-12-27T01:56:06.127Z] [INFO] [VERBOSE] /merge:   - benchmarks / php: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908970044
+[2026-12-27T01:56:06.127Z] [VERBOSE] [2026-12-27T01:56:06.127Z] [VERBOSE] /merge:   - benchmarks / php: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908970044
+[2026-12-27T01:56:06.128Z] [INFO] [VERBOSE] /merge:   - benchmarks / go: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969968
+[2026-12-27T01:56:06.128Z] [VERBOSE] [2026-12-27T01:56:06.128Z] [VERBOSE] /merge:   - benchmarks / go: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969968
+[2026-12-27T01:56:06.128Z] [INFO] [VERBOSE] /merge:   - benchmarks / python: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969950
+[2026-12-27T01:56:06.129Z] [VERBOSE] [2026-12-27T01:56:06.128Z] [VERBOSE] /merge:   - benchmarks / python: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969950
+[2026-12-27T01:56:06.129Z] [INFO] [VERBOSE] /merge:   - benchmarks / csharp: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969889
+[2026-12-27T01:56:06.129Z] [VERBOSE] [2026-12-27T01:56:06.129Z] [VERBOSE] /merge:   - benchmarks / csharp: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969889
+[2026-12-27T01:56:06.130Z] [INFO] [VERBOSE] /merge:   - php / test (8.6.1): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908722147
+[2026-12-27T01:56:06.130Z] [VERBOSE] [2026-12-27T01:56:06.130Z] [VERBOSE] /merge:   - php / test (8.6.1): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908722147
+[2026-12-27T01:56:06.130Z] [INFO] [VERBOSE] /merge:   - php / test (8.4): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908722114
+[2026-12-27T01:56:06.131Z] [VERBOSE] [2026-12-27T01:56:06.130Z] [VERBOSE] /merge:   - php / test (8.4): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908722114
+[2026-12-27T01:56:06.131Z] [INFO] [VERBOSE] /merge:   - python / test (3.15.3): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908717809
+[2026-12-27T01:56:06.132Z] [VERBOSE] [2026-12-27T01:56:06.131Z] [VERBOSE] /merge:   - python / test (3.15.3): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908717809
+[2026-12-27T01:56:06.132Z] [INFO] [VERBOSE] /merge:   - python / test (3.11): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908717757
+[2026-12-27T01:56:06.132Z] [VERBOSE] [2026-12-27T01:56:06.132Z] [VERBOSE] /merge:   - python / test (3.11): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908717757
+[2026-12-27T01:56:06.132Z] [INFO] [VERBOSE] /merge:   - kotlin / differential: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234718
+[2026-12-27T01:56:06.133Z] [VERBOSE] [2026-12-27T01:56:06.133Z] [VERBOSE] /merge:   - kotlin / differential: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234718
+[2026-12-27T01:56:06.133Z] [INFO] [VERBOSE] /merge:   - swift / test (macos): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:56:06.133Z] [VERBOSE] [2026-12-27T01:56:06.133Z] [VERBOSE] /merge:   - swift / test (macos): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:56:06.134Z] [INFO] [VERBOSE] /merge:   - java / maven-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:56:06.134Z] [VERBOSE] [2026-12-27T01:56:06.134Z] [VERBOSE] /merge:   - java / maven-floor: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:56:06.134Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:56:06.134Z] [VERBOSE] [2026-12-27T01:56:06.134Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:56:06.135Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:56:06.135Z] [VERBOSE] [2026-12-27T01:56:06.135Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:56:06.135Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:56:06.136Z] [VERBOSE] [2026-12-27T01:56:06.135Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:56:06.136Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:56:06.136Z] [VERBOSE] [2026-12-27T01:56:06.136Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:56:06.137Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:56:06.137Z] [VERBOSE] [2026-12-27T01:56:06.137Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/comparison): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:56:06.137Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:56:06.137Z] [VERBOSE] [2026-12-27T01:56:06.137Z] [VERBOSE] /merge:   - security / Audit npm lock (docs/website): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:56:06.138Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:56:06.138Z] [VERBOSE] [2026-12-27T01:56:06.138Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:56:06.138Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:56:06.139Z] [VERBOSE] [2026-12-27T01:56:06.138Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:56:06.139Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:56:06.139Z] [VERBOSE] [2026-12-27T01:56:06.139Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:56:06.140Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:56:06.140Z] [VERBOSE] [2026-12-27T01:56:06.140Z] [VERBOSE] /merge:   - security / Audit npm lock (js): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:56:06.140Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:56:06.141Z] [VERBOSE] [2026-12-27T01:56:06.140Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/tools): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:56:06.141Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:56:06.141Z] [VERBOSE] [2026-12-27T01:56:06.141Z] [VERBOSE] /merge:   - security / CodeQL (javascript-typescript): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:56:06.141Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:56:06.142Z] [VERBOSE] [2026-12-27T01:56:06.142Z] [VERBOSE] /merge:   - security / CodeQL (actions): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:56:06.142Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:56:06.142Z] [VERBOSE] [2026-12-27T01:56:06.142Z] [VERBOSE] /merge:   - security / CodeQL (csharp): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:56:06.143Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:56:06.143Z] [VERBOSE] [2026-12-27T01:56:06.143Z] [VERBOSE] /merge:   - security / CodeQL (rust): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:56:06.143Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:56:06.143Z] [VERBOSE] [2026-12-27T01:56:06.143Z] [VERBOSE] /merge:   - security / CodeQL (python): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:56:07.641Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T01:56:07.642Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":5,"blocker":"ci_pending","blockerLabel":"CI","detail":"CI/CD checks are still running or queued","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:56:07.642Z"}
+[2026-12-27T01:56:21.366Z] [INFO]   ⏳ Waiting for CI:         CI/CD checks are still running or queued
+[2026-12-27T01:56:21.370Z] [INFO]                            rust / test (stable) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909203657
+[2026-12-27T01:56:21.373Z] [INFO]                            csharp / generatePdfWithCode [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:56:21.374Z] [INFO]                            kotlin / test [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234702
+[2026-12-27T01:56:21.376Z] [INFO]                            kotlin / android [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234640
+[2026-12-27T01:56:21.377Z] [INFO]                            swift / test (linux) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771587
+[2026-12-27T01:56:21.378Z] [INFO]                            go / test (1.27) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907179124
+[2026-12-27T01:56:21.380Z] [INFO]                            security / CodeQL (go) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114942
+[2026-12-27T01:56:21.381Z] [INFO]                            rust / test (1.87.0) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909203696
+[2026-12-27T01:56:21.382Z] [INFO]                            benchmarks / php [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908970044
+[2026-12-27T01:56:21.384Z] [INFO]                            benchmarks / go [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969968
+[2026-12-27T01:56:21.385Z] [INFO]                            benchmarks / python [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969950
+[2026-12-27T01:56:21.386Z] [INFO]                            benchmarks / csharp [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969889
+[2026-12-27T01:56:21.387Z] [INFO]                            php / test (8.6.1) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908722147
+[2026-12-27T01:56:21.387Z] [INFO]                            php / test (8.4) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908722114
+[2026-12-27T01:56:21.388Z] [INFO]                            python / test (3.15.3) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908717809
+[2026-12-27T01:56:21.389Z] [INFO]                            python / test (3.11) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908717757
+[2026-12-27T01:56:21.390Z] [INFO]                            kotlin / differential [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908234718
+[2026-12-27T01:56:21.391Z] [INFO]                            swift / test (macos) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907771660
+[2026-12-27T01:56:21.392Z] [INFO]                            java / maven-floor [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160907533457
+[2026-12-27T01:56:21.392Z] [INFO]                            cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:56:21.393Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:56:21.394Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:56:21.395Z] [INFO]                            security / Audit npm lock (benchmarks/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:56:21.396Z] [INFO]                            security / Audit npm lock (docs/comparison) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115125
+[2026-12-27T01:56:21.396Z] [INFO]                            security / Audit npm lock (docs/website) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115094
+[2026-12-27T01:56:21.397Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:56:21.397Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js/.github/actions/artifact-transport) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115087
+[2026-12-27T01:56:21.398Z] [INFO]                            security / Audit npm lock (dev/log/issues/330/pulls/331/templates/js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115055
+[2026-12-27T01:56:21.399Z] [INFO]                            security / Audit npm lock (js) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115007
+[2026-12-27T01:56:21.399Z] [INFO]                            security / Audit npm lock (benchmarks/tools) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115004
+[2026-12-27T01:56:21.400Z] [INFO]                            security / CodeQL (javascript-typescript) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114998
+[2026-12-27T01:56:21.400Z] [INFO]                            security / CodeQL (actions) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114966
+[2026-12-27T01:56:21.401Z] [INFO]                            security / CodeQL (csharp) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:56:21.401Z] [INFO]                            security / CodeQL (rust) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:56:21.403Z] [INFO]                            security / CodeQL (python) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114884
+[2026-12-27T01:56:21.404Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T01:56:21.405Z] [INFO] 
+[2026-12-27T01:58:21.436Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":6,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:58:21.416Z"}
+[2026-12-27T01:58:28.314Z] [INFO] 🔍 Check #6:                 2026-12-27T01:58:21.415Z
+[2026-12-27T01:58:32.141Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T01:58:32.142Z] [VERBOSE] [VERBOSE] /merge:   Total: 93, Passed: 77, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 9, Queued: 7
+[2026-12-27T01:58:32.150Z] [INFO] [VERBOSE] /merge: 16 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:58:32.150Z] [VERBOSE] [2026-12-27T01:58:32.150Z] [VERBOSE] /merge: 16 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T01:58:32.152Z] [INFO] [VERBOSE] /merge:   - Java: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909700569
+[2026-12-27T01:58:32.153Z] [VERBOSE] [2026-12-27T01:58:32.153Z] [VERBOSE] /merge:   - Java: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909700569
+[2026-12-27T01:58:32.154Z] [INFO] [VERBOSE] /merge:   - benchmarks / go: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969968
+[2026-12-27T01:58:32.155Z] [VERBOSE] [2026-12-27T01:58:32.155Z] [VERBOSE] /merge:   - benchmarks / go: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969968
+[2026-12-27T01:58:32.155Z] [INFO] [VERBOSE] /merge:   - benchmarks / python: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969950
+[2026-12-27T01:58:32.156Z] [VERBOSE] [2026-12-27T01:58:32.155Z] [VERBOSE] /merge:   - benchmarks / python: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969950
+[2026-12-27T01:58:32.156Z] [INFO] [VERBOSE] /merge:   - csharp / generatePdfWithCode: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:58:32.157Z] [VERBOSE] [2026-12-27T01:58:32.156Z] [VERBOSE] /merge:   - csharp / generatePdfWithCode: in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:58:32.157Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:58:32.158Z] [VERBOSE] [2026-12-27T01:58:32.158Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:58:32.158Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:58:32.159Z] [VERBOSE] [2026-12-27T01:58:32.159Z] [VERBOSE] /merge:   - security / Audit npm lock (benchmarks/js): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:58:32.159Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:58:32.159Z] [VERBOSE] [2026-12-27T01:58:32.159Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:58:32.160Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (csharp): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:58:32.160Z] [VERBOSE] [2026-12-27T01:58:32.160Z] [VERBOSE] /merge:   - security / CodeQL (csharp): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:58:32.160Z] [INFO] [VERBOSE] /merge:   - security / CodeQL (rust): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:58:32.160Z] [VERBOSE] [2026-12-27T01:58:32.160Z] [VERBOSE] /merge:   - security / CodeQL (rust): in_progress (currently executing) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:58:32.161Z] [INFO] [VERBOSE] /merge:   - Swift: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910221186
+[2026-12-27T01:58:32.161Z] [VERBOSE] [2026-12-27T01:58:32.161Z] [VERBOSE] /merge:   - Swift: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910221186
+[2026-12-27T01:58:32.162Z] [INFO] [VERBOSE] /merge:   - Kotlin: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910067582
+[2026-12-27T01:58:32.162Z] [VERBOSE] [2026-12-27T01:58:32.162Z] [VERBOSE] /merge:   - Kotlin: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910067582
+[2026-12-27T01:58:32.162Z] [INFO] [VERBOSE] /merge:   - Rust: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910063040
+[2026-12-27T01:58:32.163Z] [VERBOSE] [2026-12-27T01:58:32.162Z] [VERBOSE] /merge:   - Rust: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910063040
+[2026-12-27T01:58:32.163Z] [INFO] [VERBOSE] /merge:   - Python: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910043763
+[2026-12-27T01:58:32.163Z] [VERBOSE] [2026-12-27T01:58:32.163Z] [VERBOSE] /merge:   - Python: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910043763
+[2026-12-27T01:58:32.163Z] [INFO] [VERBOSE] /merge:   - PHP: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909986382
+[2026-12-27T01:58:32.164Z] [VERBOSE] [2026-12-27T01:58:32.164Z] [VERBOSE] /merge:   - PHP: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909986382
+[2026-12-27T01:58:32.164Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:58:32.164Z] [VERBOSE] [2026-12-27T01:58:32.164Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:58:32.165Z] [INFO] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:58:32.165Z] [VERBOSE] [2026-12-27T01:58:32.165Z] [VERBOSE] /merge:   - security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:58:33.488Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T01:58:33.490Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":6,"blocker":"ci_pending","blockerLabel":"CI","detail":"CI/CD checks are still running or queued","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T01:58:33.489Z"}
+[2026-12-27T01:58:47.781Z] [INFO]   ⏳ Waiting for CI:         CI/CD checks are still running or queued
+[2026-12-27T01:58:47.784Z] [INFO]                            Java [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909700569
+[2026-12-27T01:58:47.786Z] [INFO]                            benchmarks / go [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969968
+[2026-12-27T01:58:47.789Z] [INFO]                            benchmarks / python [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908969950
+[2026-12-27T01:58:47.791Z] [INFO]                            csharp / generatePdfWithCode [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160908335591
+[2026-12-27T01:58:47.792Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/js) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115186
+[2026-12-27T01:58:47.794Z] [INFO]                            security / Audit npm lock (benchmarks/js) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115165
+[2026-12-27T01:58:47.795Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/csharp) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115088
+[2026-12-27T01:58:47.796Z] [INFO]                            security / CodeQL (csharp) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114927
+[2026-12-27T01:58:47.797Z] [INFO]                            security / CodeQL (rust) [in_progress] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906114919
+[2026-12-27T01:58:47.798Z] [INFO]                            Swift [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910221186
+[2026-12-27T01:58:47.799Z] [INFO]                            Kotlin [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910067582
+[2026-12-27T01:58:47.800Z] [INFO]                            Rust [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910063040
+[2026-12-27T01:58:47.800Z] [INFO]                            Python [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160910043763
+[2026-12-27T01:58:47.801Z] [INFO]                            PHP [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160909986382
+[2026-12-27T01:58:47.802Z] [INFO]                            cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T01:58:47.803Z] [INFO]                            security / Audit npm lock (dev/log/issues/377/pulls/378/templates/python/.github/actions/artifact) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906115169
+[2026-12-27T01:58:47.804Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T01:58:47.805Z] [INFO] 
+[2026-12-27T02:00:47.931Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":7,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:00:47.921Z"}
+[2026-12-27T02:00:55.007Z] [INFO] 🔍 Check #7:                 2026-12-27T02:00:47.921Z
+[2026-12-27T02:00:58.894Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T02:00:58.899Z] [VERBOSE] [VERBOSE] /merge:   Total: 95, Passed: 94, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 1
+[2026-12-27T02:00:58.901Z] [INFO] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:00:58.901Z] [VERBOSE] [2026-12-27T02:00:58.901Z] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:00:58.903Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:00:58.906Z] [VERBOSE] [2026-12-27T02:00:58.903Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:01:00.257Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T02:01:00.261Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":7,"blocker":"ci_pending","blockerLabel":"CI","detail":"cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:01:00.259Z"}
+[2026-12-27T02:01:14.760Z] [INFO]   ⏳ Waiting for CI:         cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:01:14.762Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T02:01:14.767Z] [INFO] 
+[2026-12-27T02:03:14.901Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":8,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:03:14.889Z"}
+[2026-12-27T02:03:21.713Z] [INFO] 🔍 Check #8:                 2026-12-27T02:03:14.888Z
+[2026-12-27T02:03:25.481Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T02:03:25.483Z] [VERBOSE] [VERBOSE] /merge:   Total: 95, Passed: 94, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 1
+[2026-12-27T02:03:25.489Z] [INFO] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:03:25.490Z] [VERBOSE] [2026-12-27T02:03:25.490Z] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:03:25.491Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:03:25.492Z] [VERBOSE] [2026-12-27T02:03:25.492Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:03:27.278Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T02:03:27.280Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":8,"blocker":"ci_pending","blockerLabel":"CI","detail":"cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:03:27.278Z"}
+[2026-12-27T02:03:41.523Z] [INFO]   ⏳ Waiting for CI:         cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:03:41.528Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T02:03:41.529Z] [INFO] 
+[2026-12-27T02:05:41.657Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":9,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:05:41.636Z"}
+[2026-12-27T02:05:48.075Z] [INFO] 🔍 Check #9:                 2026-12-27T02:05:41.635Z
+[2026-12-27T02:05:52.783Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T02:05:52.784Z] [VERBOSE] [VERBOSE] /merge:   Total: 95, Passed: 94, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 1
+[2026-12-27T02:05:52.785Z] [INFO] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:05:52.785Z] [VERBOSE] [2026-12-27T02:05:52.785Z] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:05:52.786Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:05:52.787Z] [VERBOSE] [2026-12-27T02:05:52.787Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:05:54.214Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T02:05:54.215Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":9,"blocker":"ci_pending","blockerLabel":"CI","detail":"cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:05:54.214Z"}
+[2026-12-27T02:06:07.795Z] [INFO]   ⏳ Waiting for CI:         cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160906268681
+[2026-12-27T02:06:07.797Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T02:06:07.799Z] [INFO] 
+[2026-12-27T02:08:07.922Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":10,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:08:07.910Z"}
+[2026-12-27T02:08:17.303Z] [INFO] 🔍 Check #10:                2026-12-27T02:08:07.909Z
+[2026-12-27T02:08:21.984Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T02:08:21.985Z] [VERBOSE] [VERBOSE] /merge:   Total: 101, Passed: 97, Failed: 0, Approval required: 0, Cancelled: 1, Stale: 0, Pending: 0, Queued: 3
+[2026-12-27T02:08:21.988Z] [INFO] [VERBOSE] /merge: 3 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:08:21.988Z] [VERBOSE] [2026-12-27T02:08:21.988Z] [VERBOSE] /merge: 3 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:08:21.989Z] [INFO] [VERBOSE] /merge:   - release_audit / consistency: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913239006
+[2026-12-27T02:08:21.989Z] [VERBOSE] [2026-12-27T02:08:21.989Z] [VERBOSE] /merge:   - release_audit / consistency: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913239006
+[2026-12-27T02:08:21.989Z] [INFO] [VERBOSE] /merge:   - release_audit / audit: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913238987
+[2026-12-27T02:08:21.991Z] [VERBOSE] [2026-12-27T02:08:21.990Z] [VERBOSE] /merge:   - release_audit / audit: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913238987
+[2026-12-27T02:08:21.991Z] [INFO] [VERBOSE] /merge:   - Cpp: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913237419
+[2026-12-27T02:08:21.991Z] [VERBOSE] [2026-12-27T02:08:21.991Z] [VERBOSE] /merge:   - Cpp: queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913237419
+[2026-12-27T02:08:23.378Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T02:08:23.379Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":10,"blocker":"ci_pending","blockerLabel":"CI","detail":"CI/CD checks are still running or queued","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:08:23.379Z"}
+[2026-12-27T02:08:37.164Z] [INFO]   ⏳ Waiting for CI:         CI/CD checks are still running or queued
+[2026-12-27T02:08:37.166Z] [INFO]                            release_audit / consistency [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913239006
+[2026-12-27T02:08:37.168Z] [INFO]                            release_audit / audit [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913238987
+[2026-12-27T02:08:37.168Z] [INFO]                            Cpp [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160913237419
+[2026-12-27T02:08:37.169Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T02:08:37.170Z] [INFO] 
+[2026-12-27T02:10:37.339Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":11,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:10:37.331Z"}
+[2026-12-27T02:10:43.907Z] [INFO] 🔍 Check #11:                2026-12-27T02:10:37.330Z
+[2026-12-27T02:10:47.755Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T02:10:47.756Z] [VERBOSE] [VERBOSE] /merge:   Total: 95, Passed: 94, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 1
+[2026-12-27T02:10:47.757Z] [INFO] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:10:47.758Z] [VERBOSE] [2026-12-27T02:10:47.758Z] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:10:47.759Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:10:47.759Z] [VERBOSE] [2026-12-27T02:10:47.759Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:10:49.133Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T02:10:49.135Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":11,"blocker":"ci_pending","blockerLabel":"CI","detail":"cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:10:49.135Z"}
+[2026-12-27T02:11:02.402Z] [INFO]   ⏳ Waiting for CI:         cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:11:02.403Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T02:11:02.405Z] [INFO] 
+[2026-12-27T02:13:02.527Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":12,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:13:02.512Z"}
+[2026-12-27T02:13:09.530Z] [INFO] 🔍 Check #12:                2026-12-27T02:13:02.512Z
+[2026-12-27T02:13:13.522Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T02:13:13.523Z] [VERBOSE] [VERBOSE] /merge:   Total: 95, Passed: 94, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 1
+[2026-12-27T02:13:13.524Z] [INFO] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:13:13.524Z] [VERBOSE] [2026-12-27T02:13:13.524Z] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:13:13.525Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:13:13.525Z] [VERBOSE] [2026-12-27T02:13:13.525Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:13:15.270Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T02:13:15.272Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":12,"blocker":"ci_pending","blockerLabel":"CI","detail":"cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:13:15.271Z"}
+[2026-12-27T02:13:31.952Z] [INFO]   ⏳ Waiting for CI:         cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:13:31.955Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T02:13:31.956Z] [INFO] 
+[2026-12-27T02:15:32.088Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":13,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:15:32.067Z"}
+[2026-12-27T02:15:38.359Z] [INFO] 🔍 Check #13:                2026-12-27T02:15:32.067Z
+[2026-12-27T02:15:42.307Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: pending
+[2026-12-27T02:15:42.308Z] [VERBOSE] [VERBOSE] /merge:   Total: 95, Passed: 94, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 1
+[2026-12-27T02:15:42.309Z] [INFO] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:15:42.309Z] [VERBOSE] [2026-12-27T02:15:42.309Z] [VERBOSE] /merge: 1 check-run(s) still running/queued on PR #524 HEAD https://github.com/link-foundation/links-notation/pull/524/commits/a73d32a86e7bca13a8c7a7a44862661fefa7a138:
+[2026-12-27T02:15:42.311Z] [INFO] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:15:42.311Z] [VERBOSE] [2026-12-27T02:15:42.311Z] [VERBOSE] /merge:   - cpp / test (apple-clang): queued (waiting for a runner) — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:15:43.804Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: BLOCKED, isDraft: false
+[2026-12-27T02:15:43.806Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":13,"blocker":"ci_pending","blockerLabel":"CI","detail":"cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798","since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:15:43.805Z"}
+[2026-12-27T02:15:57.854Z] [INFO]   ⏳ Waiting for CI:         cpp / test (apple-clang) [queued] — https://github.com/link-foundation/links-notation/actions/runs/52039665486/job/160914324798
+[2026-12-27T02:15:57.856Z] [INFO]   ⏱️ Next check in:          120 seconds...
+[2026-12-27T02:15:57.857Z] [INFO] 
+[2026-12-27T02:17:57.917Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":14,"blocker":"checking","blockerLabel":"the next GitHub check","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:17:57.910Z"}
+[2026-12-27T02:18:04.995Z] [INFO] 🔍 Check #14:                2026-12-27T02:17:57.910Z
+[2026-12-27T02:18:10.171Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: success
+[2026-12-27T02:18:10.172Z] [VERBOSE] [VERBOSE] /merge:   Total: 101, Passed: 101, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 0
+[2026-12-27T02:18:11.439Z] [VERBOSE] [VERBOSE] /merge: Found 6 workflow run(s) for https://github.com/link-foundation/links-notation/commit/a73d32a86e7bca13a8c7a7a44862661fefa7a138
+[2026-12-27T02:18:11.439Z] [VERBOSE] [VERBOSE] /merge:   - bom-check [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665420
+[2026-12-27T02:18:11.440Z] [VERBOSE] [VERBOSE] /merge:   - dependency freshness [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665394
+[2026-12-27T02:18:11.441Z] [VERBOSE] [VERBOSE] /merge:   - workflows [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665406
+[2026-12-27T02:18:11.441Z] [VERBOSE] [VERBOSE] /merge:   - links [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665382
+[2026-12-27T02:18:11.442Z] [VERBOSE] [VERBOSE] /merge:   - pages [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665348
+[2026-12-27T02:18:11.443Z] [VERBOSE] [VERBOSE] /merge:   - CI [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665486
+[2026-12-27T02:18:12.738Z] [VERBOSE] [VERBOSE] /merge: PR #524 mergeable: true, state: CLEAN, isDraft: false
+[2026-12-27T02:18:12.739Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"watch","check":14,"blocker":"none","blockerLabel":"nothing (no merge blockers)","detail":null,"since":"2026-12-27T01:44:12.360Z","deadline":"2026-12-28T01:44:12.360Z","at":"2026-12-27T02:18:12.739Z"}
+[2026-12-27T02:18:26.803Z] [INFO]   🔍 Multi-mechanism CI consensus check: Waiting 10s then verifying...
+[2026-12-27T02:18:41.716Z] [VERBOSE] [VERBOSE] /merge: PR #524 detailed CI status: success
+[2026-12-27T02:18:41.718Z] [VERBOSE] [VERBOSE] /merge:   Total: 101, Passed: 101, Failed: 0, Approval required: 0, Cancelled: 0, Stale: 0, Pending: 0, Queued: 0
+[2026-12-27T02:18:43.070Z] [VERBOSE] [VERBOSE] /merge: Found 6 workflow run(s) for https://github.com/link-foundation/links-notation/commit/a73d32a86e7bca13a8c7a7a44862661fefa7a138
+[2026-12-27T02:18:43.071Z] [VERBOSE] [VERBOSE] /merge:   - bom-check [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665420
+[2026-12-27T02:18:43.072Z] [VERBOSE] [VERBOSE] /merge:   - dependency freshness [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665394
+[2026-12-27T02:18:43.073Z] [VERBOSE] [VERBOSE] /merge:   - workflows [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665406
+[2026-12-27T02:18:43.074Z] [VERBOSE] [VERBOSE] /merge:   - links [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665382
+[2026-12-27T02:18:43.074Z] [VERBOSE] [VERBOSE] /merge:   - pages [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665348
+[2026-12-27T02:18:43.075Z] [VERBOSE] [VERBOSE] /merge:   - CI [completed/success]: https://github.com/link-foundation/links-notation/actions/runs/52039665486
+[2026-12-27T02:18:43.076Z] [VERBOSE] [VERBOSE] consensus: CheckRuns=true(success), WorkflowRuns=true(6), AllCommits=skip, RepoActions=skip → AGREE
+[2026-12-27T02:18:43.077Z] [INFO]   ✅ All CI mechanisms agree: CheckRuns=success, WorkflowRuns=complete(6), RepoActions=skipped
+[2026-12-27T02:18:43.077Z] [INFO] ✅ PR IS MERGEABLE!          
+[2026-12-27T02:18:45.740Z] [INFO] 🔗 Ensuring PR #524 links issue #522 before merging...
+[2026-12-27T02:18:57.023Z] [INFO] Issue links verified for 1 issue(s) on PR #524
+[2026-12-27T02:18:57.025Z] [INFO] Requirements report check skipped: it is experimental and off by default (--requirements-report or HIVE_MIND_REQUIREMENTS_REPORT=true enables it)
+[2026-12-27T02:18:57.027Z] [INFO] 🔀 Auto-merging PR...        
+[2026-12-27T02:19:03.172Z] [STDOUT] Issue links verified for 1 issue(s) on PR #524
+[2026-12-27T02:19:03.173Z] [STDOUT] Requirements report check skipped: it is experimental and off by default (--requirements-report or HIVE_MIND_REQUIREMENTS_REPORT=true enables it)
+[2026-12-27T02:19:14.112Z] [STDOUT] 🔒 Closed by GitHub: link-foundation/links-notation#522
+[2026-12-27T02:19:14.113Z] [VERBOSE] [VERBOSE] /merge: Successfully merged PR #524
+[2026-12-27T02:19:14.115Z] [INFO] 🎉 PR MERGED SUCCESSFULLY!   
+[2026-12-27T02:19:14.116Z] [INFO]    Pull request:           #524 has been auto-merged
+[2026-12-27T02:19:14.118Z] [INFO]    Linked issues:          🔒 Closed by GitHub: link-foundation/links-notation#522
+[2026-12-27T02:19:15.881Z] [STDOUT] [HIVE-MIND SOLVE] {"phase":"finished","decision":"success","reason":"auto-merged","check":14,"since":"2026-12-27T01:44:12.360Z","at":"2026-12-27T02:19:15.879Z"}
+[2026-12-27T02:19:15.885Z] [INFO] 
+[2026-12-27T02:19:15.885Z] [INFO] 📁 Keeping directory for resumed session: /tmp/gh-issue-solver-1798310726544
+[2026-12-27T02:19:16.608Z] [INFO] 🧹 Pruned 5 build cache directories (219M) from the kept workspace: /tmp/gh-issue-solver-1798310726544/examples/swift/.build, /tmp/gh-issue-solver-1798310726544/python/.venv, /tmp/gh-issue-solver-1798310726544/python/.pytest_cache, /tmp/gh-issue-solver-1798310726544/python/.mypy_cache, /tmp/gh-issue-solver-1798310726544/.build
+[2026-12-27T02:19:16.645Z] [INFO] 
+[2026-12-27T02:19:16.645Z] [INFO] 📁 Complete log file: /home/box/solve-2026-12-26T18-44-33-938Z.log
+[2026-12-27T02:19:16.648Z] [INFO] 
+[2026-12-27T02:19:16.648Z] [INFO] 🔍 Active Node.js handles at exit (2 handles, 1 requests):
+[2026-12-27T02:19:16.650Z] [INFO]    Handle: Socket (fd=2)
+[2026-12-27T02:19:16.650Z] [INFO]    Handle: Socket (fd=1)
+[2026-12-27T02:19:16.652Z] [INFO]    Request: FSReqPromise
+[2026-12-27T02:19:16.656Z] [INFO] 📈 Resource usage (solve exit 0):
+[2026-12-27T02:19:16.656Z] [INFO]    CPU load: 2.18 1.62 1.43 (12 CPUs)
+[2026-12-27T02:19:16.656Z] [INFO]    Memory: 5.2 GB available / 7.7 GB total (2.5 GB used)
+[2026-12-27T02:19:16.656Z] [INFO]    Process RSS: 286 MB, V8 heap: 72 MB used of 1.0 GB limit (6.9%)
+[2026-12-27T02:19:16.656Z] [INFO]    Disk (/): 368.2 GB available / 452.1 GB total (13.5% used)
+[2026-12-27T02:19:16.656Z] [INFO]    Container memory (cgroup v2): 494 MB used of 1.9 GB limit, peak 1.9 GB; processes killed by the OOM killer so far: 0
+[2026-12-27T02:19:16.656Z] [INFO] 📈 [RESOURCES] phase=solve_exit ts=2026-12-27T02%3A19%3A16.653Z load1=2.18 load5=1.62 load15=1.43 cpuCount=12 memTotalBytes=8319238144 memAvailableBytes=5596291072 memUsedBytes=2722947072 processRssBytes=300093440 processHeapUsedBytes=75717384 processHeapTotalBytes=84586496 processExternalBytes=6109683 processHeapLimitBytes=1090256896 processHeapUsedPercent=6.944912183339219 diskPath=%2F diskTotalBytes=485473984512 diskAvailableBytes=395316596736 diskUsedBytes=65421430784 diskUsedPercent=13.475785082440995 mem=5.2%20GB%20available%20%2F%207.7%20GB%20total heap=72%20MB%20used%20of%201.0%20GB%20limit%20(6.9%25) disk=368.2%20GB%20available%20%2F%20452.1%20GB%20total cgroupVersion=2 cgroupMemLimitBytes=2079809536 cgroupMemCurrentBytes=517533696 cgroupMemPeakBytes=2080075776 cgroupOomEvents=0 cgroupOomKills=0
+[2026-12-27T02:19:16.659Z] [INFO] 
+[2026-12-27T02:19:16.659Z] [INFO] ✅ Process completed
+[2026-12-27T02:19:16.660Z] [INFO] 📁 Full log file: /home/box/solve-2026-12-26T18-44-33-938Z.log
+[2026-12-27T02:19:16.661Z] [INFO] 🔍 Development log finalize: issue #522, PR #524, branch issue-522-dd3fad684908, session 01a2b3b4-e9b9-7603-a699-7343de8a86f1, log slice from byte 0
