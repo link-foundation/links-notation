@@ -29,7 +29,7 @@ defaults json true
 [dependencies]
 links-notation = { path = "." }  # Для локальной разработки
 # Или из реестра:
-# links-notation = "0.35.1"
+# links-notation = "0.36.0"
 ```
 
 ### Из исходного кода

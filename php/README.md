@@ -29,7 +29,7 @@ Or add the dependency to your `composer.json`:
 ```json
 {
     "require": {
-        "link-foundation/links-notation": "^0.35"
+        "link-foundation/links-notation": "^0.36"
     }
 }
 ```

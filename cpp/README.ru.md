@@ -32,8 +32,8 @@ defaults json true
 include(FetchContent)
 FetchContent_Declare(
   links_notation
-  URL https://github.com/link-foundation/links-notation/releases/download/cpp_0.35.1/links-notation-cpp-0.35.1.tar.gz
-  # Необязательно: контрольная сумма из links-notation-cpp-0.35.1.tar.gz.sha256
+  URL https://github.com/link-foundation/links-notation/releases/download/cpp_0.36.0/links-notation-cpp-0.36.0.tar.gz
+  # Необязательно: контрольная сумма из links-notation-cpp-0.36.0.tar.gz.sha256
   # URL_HASH SHA256=...
 )
 FetchContent_MakeAvailable(links_notation)
@@ -56,7 +56,7 @@ cmake --install build --prefix /usr/local
 Затем подключите её в своём проекте:
 
 ```cmake
-find_package(links_notation 0.35 REQUIRED CONFIG)
+find_package(links_notation 0.36 REQUIRED CONFIG)
 target_link_libraries(your_target PRIVATE links_notation::links_notation)
 ```
 

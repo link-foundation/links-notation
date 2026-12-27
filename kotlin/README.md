@@ -29,7 +29,7 @@ two profiles. See the [authoring guide](../docs/checking-documents.md).
 
 ```kotlin
 dependencies {
-    implementation("io.github.link-foundation.kotlin:links-notation:0.35.1")
+    implementation("io.github.link-foundation.kotlin:links-notation:0.36.0")
 }
 ```
 

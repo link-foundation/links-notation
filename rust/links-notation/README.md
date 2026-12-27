@@ -28,7 +28,7 @@ Add this to your `Cargo.toml`:
 [dependencies]
 links-notation = { path = "." }  # For local development
 # Or from a registry:
-# links-notation = "0.35.1"
+# links-notation = "0.36.0"
 ```
 
 ### From Source

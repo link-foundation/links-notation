@@ -31,7 +31,7 @@ defaults json true
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.35.1"),
+    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.36.0"),
 ],
 targets: [
     .target(

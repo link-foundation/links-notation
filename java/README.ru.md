@@ -26,7 +26,7 @@ defaults json true
 <dependency>
     <groupId>io.github.link-foundation</groupId>
     <artifactId>links-notation</artifactId>
-    <version>0.35.1</version>
+    <version>0.36.0</version>
 </dependency>
 ```
 
@@ -35,7 +35,7 @@ defaults json true
 Добавьте зависимость в ваш `build.gradle`:
 
 ```groovy
-implementation 'io.github.link-foundation:links-notation:0.35.1'
+implementation 'io.github.link-foundation:links-notation:0.36.0'
 ```
 
 ### Локальная разработка
