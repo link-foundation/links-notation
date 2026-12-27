@@ -37,7 +37,7 @@ modifications are made.
 
 ## Quick Start
 
-Each line makes a separate link. Reuse references freely.
+For independent statements, put one link on each line. Reuse references freely.
 
 ```lino
 defaults timeout-ms 900000
@@ -47,6 +47,33 @@ tool claude model sonnet
 profile review read-only true
 profile review timeout-ms 300000
 ```
+
+For one record with two fields, group the pairs together. This makes
+one anonymous root with two ordered links as its values.
+
+```lino
+(
+  timeout-ms 60000
+  json true
+)
+```
+
+For paths, indent under a plain reference. This language catalog has five
+roots, one for each step along the branches. Both languages use the same
+word order, so both paths end in the same `SVO` reference.
+
+```lino
+languages
+  language en
+    word-order SVO
+  language ru
+    word-order SVO
+```
+
+Choose the shape your reader expects. [Seven examples from consumers][styles]
+show ordered rules, grouped fields, schemas, paths and database identities.
+
+[styles]: examples/styles/README.md
 
 **What needs a stable ID, and where is that ID used?** A colon with a
 body defines a node. A childless `name:` remains a leaf reference just
@@ -409,7 +436,7 @@ All ten language implementations (C#, JavaScript, Rust, Python, Go, Java, PHP, C
 | Language | Tests | Test categories |
 | --- | --- | --- |
 | Python | 305 | 32 |
-| JavaScript | 392 | 40 |
+| JavaScript | 394 | 40 |
 | Rust | 454 | 36 |
 | C# | 350 | 33 |
 | Go | 186 | 24 |

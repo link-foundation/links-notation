@@ -19,7 +19,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | Language | Total Tests | Test Categories |
 |----------|-------------|----------------|
 | Python | 305 | 32 |
-| JavaScript | 392 | 40 |
+| JavaScript | 394 | 40 |
 | Rust | 454 | 36 |
 | C# | 350 | 33 |
 | Go | 186 | 24 |
@@ -1015,10 +1015,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
 |-----------|---|---|---|---|---|---|---|---|---|---|
 | agent commander settings, overlay,  c l i and policy have exactly the documented edges | ❌ | [✅](js/tests/ReferenceExamples.test.js#L57) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| check every introductory fence independently and pin intentional  i ds and negative examples | ❌ | [✅](js/tests/ReferenceExamples.test.js#L104) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| check every introductory fence independently and pin intentional  i ds and negative examples | ❌ | [✅](js/tests/ReferenceExamples.test.js#L111) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| consumer styles preserve groups, repeated paths, quoted values and type identities | ❌ | [✅](js/tests/ReferenceExamples.test.js#L194) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| grammar syntax demonstrations parse and configuration statements stay anonymous | ❌ | [✅](js/tests/ReferenceExamples.test.js#L249) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | quick  starts and inventory show reuse without assigning outer  i ds | ❌ | [✅](js/tests/ReferenceExamples.test.js#L85) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-**Category totals:** Python: 0, JavaScript: 3, Rust: 0, C#: 0, Go: 0, Java: 0, PHP: 0, C++: 0, Swift: 0, Kotlin: 0
+**Category totals:** Python: 0, JavaScript: 5, Rust: 0, C#: 0, Go: 0, Java: 0, PHP: 0, C++: 0, Swift: 0, Kotlin: 0
 
 ## Reference Fidelity
 
@@ -1800,9 +1802,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -1938,7 +1942,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - vecstringtoanonymouslink
 - vecstrtoanonymouslink
 
-**Total missing: 565 tests**
+**Total missing: 567 tests**
 
 ### JavaScript Missing Tests
 
@@ -2904,9 +2908,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (3 missing):
@@ -3000,7 +3006,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 417 tests**
+**Total missing: 419 tests**
 
 ### C# Missing Tests
 
@@ -3470,9 +3476,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - shortestandcodecspellings
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -3612,7 +3620,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 520 tests**
+**Total missing: 522 tests**
 
 ### Go Missing Tests
 
@@ -4231,9 +4239,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -4397,7 +4407,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 679 tests**
+**Total missing: 681 tests**
 
 ### Java Missing Tests
 
@@ -4983,9 +4993,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -5134,7 +5146,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 633 tests**
+**Total missing: 635 tests**
 
 ### PHP Missing Tests
 
@@ -5653,9 +5665,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -5810,7 +5824,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 580 tests**
+**Total missing: 582 tests**
 
 ### C++ Missing Tests
 
@@ -6214,9 +6228,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -6358,7 +6374,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 468 tests**
+**Total missing: 470 tests**
 
 ### Swift Missing Tests
 
@@ -6802,9 +6818,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -6941,7 +6959,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 499 tests**
+**Total missing: 501 tests**
 
 ### Kotlin Missing Tests
 
@@ -7383,9 +7401,11 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
-**Reference Examples** (3 missing):
+**Reference Examples** (5 missing):
 - agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
 - checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
 - quickstartsandinventoryshowreusewithoutassigningouterids
 
 **Resolve References** (5 missing):
@@ -7519,4 +7539,4 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 490 tests**
+**Total missing: 492 tests**

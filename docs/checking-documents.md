@@ -14,6 +14,12 @@ Parsing gives two anonymous roots with three ordered values each.
 edges to one node. The application decides that `60000` is a duration in
 milliseconds. LiNo has no built-in configuration vocabulary or merge rules.
 
+Choose a shape for the reader. Use a line per statement for independent
+facts, a parenthesized group for one record of ordered fields, or plain
+indentation when every step along a path matters. Repeating a leaf in
+different branches can be exactly what the application needs. Compare
+[seven examples from consumers](../examples/styles/README.md).
+
 ## Migrate by checking the graph
 
 Ask **what needs a stable ID, and where is that ID used?** A name with a
@@ -27,7 +33,7 @@ defines a node that nobody uses.
 defaults: (timeout-ms 60000)
 ```
 
-If the intended statement has three arguments including the relation,
+If the intended statement has three ordered references,
 write `defaults timeout-ms 60000` as above. Removing only the colon would
 leave two values including a nested link. Keeping indented children under
 a plain head can expand paths into extra roots.

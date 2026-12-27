@@ -28,6 +28,11 @@ repository or establish how its application interprets stored data.
 [compare]: ../experiments/issue-525/agent-commander.mjs
 [tests]: ../js/tests/ReferenceExamples.test.js
 
+The [style examples](../examples/styles/README.md) show seven positive
+cases from this inventory. Compare their source lines with the pinned
+consumer revisions using `node experiments/issue-525/styles.mjs`. This
+check needs GitHub access. CI tests the local shapes offline.
+
 ## How to review the sample
 
 The scan found 13,768 LiNo files across 31 default branches. It inspected

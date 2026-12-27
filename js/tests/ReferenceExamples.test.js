@@ -91,11 +91,18 @@ test('Quick Starts and inventory show reuse without assigning outer IDs', () => 
   const g = parse(inventory);
   expect(g.nodes[g.roots[0]].values[2]).toBe(g.nodes[g.roots[1]].values[2]);
   for (const path of ['README.md', 'README.ru.md']) {
-    const [ordinary, shared, records] = examples(read(path));
+    const [ordinary, group, paths, shared, records] = examples(read(path));
     checkStatements(
       ordinary.source,
       [1, 2, 3, 5, 7, 8].map((i) => globalSettings[i])
     );
+    expect(anonymousRoots(group.source)).toEqual([
+      [
+        ['timeout-ms', '60000'],
+        ['json', 'true'],
+      ],
+    ]);
+    checkPaths(paths.source);
     checkShared(shared.source);
     expect(records.source).toBe(inventory);
   }
@@ -155,4 +162,104 @@ test('check every introductory fence independently and pin intentional IDs and n
       expect(read(file)).toContain('ID `3`');
     }
   }
+});
+
+// Expand only anonymous nodes. Repeated decoded leaves stay visible on each path.
+function anonymousRoots(text) {
+  expect(checkDocument(text, policy)).toEqual([]);
+  const graph = parse(text);
+  expect(named(graph)).toEqual([]);
+  const expand = (h) => graph.nodes[h].id ?? graph.nodes[h].values.map(expand);
+  return graph.roots.map(expand);
+}
+
+function checkPaths(text) {
+  const root = ['languages'];
+  const en = [root, ['language', 'en']];
+  const ru = [root, ['language', 'ru']];
+  const order = ['word-order', 'SVO'];
+  expect(anonymousRoots(text)).toEqual([
+    root,
+    en,
+    [en, order],
+    ru,
+    [ru, order],
+  ]);
+  const g = parse(text);
+  const last = (i) => g.nodes[g.nodes[g.roots[i]].values[1]].values[1];
+  expect(last(2)).toBe(last(4));
+  expect(g.nodes[last(2)].id).toBe('SVO');
+}
+
+test('consumer styles preserve groups, repeated paths, quoted values and type identities', () => {
+  const snippets = [...examples(read('examples/styles/README.md'))].map(
+    (s) => s.source
+  );
+  const files = [
+    'rules',
+    'fields',
+    'schema',
+    'languages',
+    'messages',
+    'icons',
+    'types',
+  ];
+  expect(snippets).toEqual(
+    files.map((f) => read('examples/styles/' + f + '.lino'))
+  );
+  const [rules, fields, schema, languages, messages, icons, types] = snippets;
+  expect(anonymousRoots(rules)).toEqual([
+    ['rule', 'install $packageName npm package', 'npm install $packageName'],
+    ['rule', 'install $packageName globally', 'npm install -g $packageName'],
+  ]);
+  expect(anonymousRoots(fields)).toEqual([
+    ['example', ['expression', '2 + 3'], ['category', 'arithmetic']],
+  ]);
+  expect(anonymousRoots(schema)).toEqual([
+    [
+      ['type', 'object'],
+      ['properties', ['verdict', ['type', 'string']]],
+      ['required', ['verdict']],
+      ['additionalProperties', 'false'],
+    ],
+  ]);
+  checkPaths(languages);
+  const en = ['en'];
+  const items = [en, ['items']];
+  expect(anonymousRoots(messages)).toEqual([
+    en,
+    items,
+    [items, ['one', '{{count}} item']],
+    [items, ['other', '{{count}} items']],
+  ]);
+  expect(anonymousRoots(icons)).toEqual([
+    ['icons'],
+    [['icons'], ['brand:github']],
+    [['icons'], ['lucide:star']],
+  ]);
+  expect(checkDocument(types, policy)).toEqual([]);
+  const g = parse(types);
+  const [type, user] = g.roots;
+  expect(g.roots).toHaveLength(2);
+  expect(named(g)).toEqual(['type', 'user']);
+  expect(g.nodes[type].values).toEqual([type, type]);
+  expect(g.nodes[user].values).toEqual([type, user]);
+});
+
+test('grammar syntax demonstrations parse and configuration statements stay anonymous', () => {
+  const snippets = [...examples(read('docs/grammar/GRAMMAR.md'))];
+  for (const { source } of snippets) {
+    // Syntax demonstrations intentionally define names without external uses.
+    expect(
+      checkDocument(source, policy).filter((d) => d.severity === 'error')
+    ).toEqual([]);
+  }
+  expect(anonymousRoots(snippets.at(-1).source)).toEqual([
+    ['database', 'host', 'localhost'],
+    ['database', 'port', '5432'],
+    ['database', 'name', 'myapp'],
+    ['server', 'port', '8080'],
+    ['server', 'ssl-enabled', 'true'],
+    ['server', 'ssl-cert', '/path/to/cert.pem'],
+  ]);
 });
