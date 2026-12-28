@@ -3,6 +3,20 @@
 Rust implementation of the Links Notation parser using nom parser combinator
 library.
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../../docs/checking-documents.md).
+
 ## Installation
 
 The minimum supported Rust version (MSRV) is **1.87**, including the optional
@@ -14,7 +28,7 @@ Add this to your `Cargo.toml`:
 [dependencies]
 links-notation = { path = "." }  # For local development
 # Or from a registry:
-# links-notation = "0.35.1"
+# links-notation = "0.36.0"
 ```
 
 ### From Source
@@ -531,16 +545,16 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 Both comments are gone by the time the document is read, leaving the single
-link `(deploy: staging)`. A `#` only opens a comment where a reference could
+link `(deploy staging)`. A `#` only opens a comment where a reference could
 begin, so a `#` inside a token (`issue#1047`) and a `#` inside a delimited
 reference (`"#"`) stay ordinary characters. At the start of a line, after any
 indentation, a `#` always opens a comment. Later on a line it opens one only
 when whitespace, `(`, `)`, `:` or the end of the document follows it, so
-`deploy: staging #` and `a b #(note)` hold a comment while `tag #release` is the
+`deploy staging #` and `a b #(note)` hold a comment while `tag #release` is the
 link of `tag` and `#release`: a value is never silently dropped.
 
 A formatter keeps the same rule from the other side: a reference that begins
@@ -581,9 +595,9 @@ character again, for documents written before comments existed:
 ```rust
 use links_notation::{format_links, parse_lino_to_links, parse_lino_to_links_with_config, ParserConfig};
 
-let document = "# the machines this deploys to\ndeploy: staging # only staging, for now\n";
+let document = "# the machines this deploys to\ndeploy staging # only staging, for now\n";
 let links = parse_lino_to_links(document)?;
-println!("{}", format_links(&links)); // (deploy: staging)
+println!("{}", format_links(&links)); // (deploy staging)
 
 let config = ParserConfig::without_comments();
 let links = parse_lino_to_links_with_config("# a b\n", &config)?;

@@ -19,8 +19,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | Language | Total Tests | Test Categories |
 |----------|-------------|----------------|
 | Python | 305 | 32 |
-| JavaScript | 386 | 39 |
-| Rust | 453 | 36 |
+| JavaScript | 394 | 40 |
+| Rust | 454 | 36 |
 | C# | 350 | 33 |
 | Go | 186 | 24 |
 | Java | 237 | 22 |
@@ -246,13 +246,16 @@ Go keeps most of its tests in a single file rather than one file per category, s
 
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
 |-----------|---|---|---|---|---|---|---|---|---|---|
+| agent commander #103 layers parse and resolve but define unused  i ds | ❌ | [✅](js/tests/CheckDocument.test.js#L119) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | distinguishes leaf groups from indented definitions and retains token spans | ❌ | [✅](js/tests/CheckDocument.test.js#L70) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | lino check supports stdin,  j s o n, files, repository rules and  c i failure modes | ❌ | [✅](js/tests/CheckDocument.test.js#L88) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| markdown examples keep independent scopes and source positions | ❌ | [✅](js/tests/CheckDocument.test.js#L174) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| public  i ds and cross file uses require explicit scope | ❌ | [✅](js/tests/CheckDocument.test.js#L145) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | reports both global definition sites without changing parsing or resolution | ❌ | [✅](js/tests/CheckDocument.test.js#L10) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | shared diagnostics | [✅](python/tests/test_check_document.py#L6) | ❌ | ❌ | ❌ | [✅](go/check_test.go#L10) | ❌ | ❌ | ❌ | ❌ | ❌ |
 | shared document diagnostics and resolver agree | ❌ | [✅](js/tests/CheckDocument.test.js#L41) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-**Category totals:** Python: 1, JavaScript: 4, Rust: 0, C#: 0, Go: 1, Java: 0, PHP: 0, C++: 0, Swift: 0, Kotlin: 0
+**Category totals:** Python: 1, JavaScript: 7, Rust: 0, C#: 0, Go: 1, Java: 0, PHP: 0, C++: 0, Swift: 0, Kotlin: 0
 
 ## Comments
 
@@ -1007,6 +1010,18 @@ Go keeps most of its tests in a single file rather than one file per category, s
 
 **Category totals:** Python: 6, JavaScript: 9, Rust: 4, C#: 6, Go: 5, Java: 5, PHP: 6, C++: 6, Swift: 5, Kotlin: 5
 
+## Reference Examples
+
+| Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
+|-----------|---|---|---|---|---|---|---|---|---|---|
+| agent commander settings, overlay,  c l i and policy have exactly the documented edges | ❌ | [✅](js/tests/ReferenceExamples.test.js#L57) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| check every introductory fence independently and pin intentional  i ds and negative examples | ❌ | [✅](js/tests/ReferenceExamples.test.js#L111) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| consumer styles preserve groups, repeated paths, quoted values and type identities | ❌ | [✅](js/tests/ReferenceExamples.test.js#L194) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| grammar syntax demonstrations parse and configuration statements stay anonymous | ❌ | [✅](js/tests/ReferenceExamples.test.js#L249) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| quick  starts and inventory show reuse without assigning outer  i ds | ❌ | [✅](js/tests/ReferenceExamples.test.js#L85) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+**Category totals:** Python: 0, JavaScript: 5, Rust: 0, C#: 0, Go: 0, Java: 0, PHP: 0, C++: 0, Swift: 0, Kotlin: 0
+
 ## Reference Fidelity
 
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
@@ -1051,6 +1066,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | Test Name | Python | JavaScript | Rust | C# | Go | Java | PHP | C++ | Swift | Kotlin |
 |-----------|---|---|---|---|---|---|---|---|---|---|
 | anonymous threshold round trip | [✅](python/tests/test_shared_text_parity.py#L51) | ❌ | [✅](rust/links-notation/tests/shared_text_parity_tests.rs#L119) | [✅](csharp/Link.Foundation.Links.Notation.Tests/SharedTextParityTests.cs#L68) | [✅](go/shared_text_parity_test.go#L128) | ❌ | [✅](php/tests/SharedTextParityTest.php#L88) | [✅](cpp/tests/shared_text_parity_tests.cpp#L135) | [✅](swift/Tests/LinksNotationTests/SharedTextParityTests.swift#L84) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/SharedTextParityTest.kt#L92) |
+| configuration references | ❌ | ❌ | [✅](rust/links-notation/tests/shared_text_parity_tests.rs#L177) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | every corpus case streamed one character at a time reads the same | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/SharedTextParityTest.kt#L61) |
 | indented id groups agree with parse | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | [✅](cpp/tests/shared_text_parity_tests.cpp#L36) | [✅](swift/Tests/LinksNotationTests/SharedTextParityTests.swift#L13) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/SharedTextParityTest.kt#L21) |
 | less parentheses keeps the parentheses of a lone nested value | ❌ | [✅](js/tests/SharedTextParity.test.js#L54) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
@@ -1061,7 +1077,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 | shared nested format | [✅](python/tests/test_shared_text_parity.py#L37) | ❌ | [✅](rust/links-notation/tests/shared_text_parity_tests.rs#L98) | [✅](csharp/Link.Foundation.Links.Notation.Tests/SharedTextParityTests.cs#L55) | [✅](go/shared_text_parity_test.go#L105) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/SharedTextParityTest.java#L76) | [✅](php/tests/SharedTextParityTest.php#L71) | [✅](cpp/tests/shared_text_parity_tests.cpp#L118) | [✅](swift/Tests/LinksNotationTests/SharedTextParityTests.swift#L69) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/SharedTextParityTest.kt#L70) |
 | shared text parity | [✅](python/tests/test_shared_text_parity.py#L18) | [✅](js/tests/SharedTextParity.test.js#L21) | [✅](rust/links-notation/tests/shared_text_parity_tests.rs#L44) | [✅](csharp/Link.Foundation.Links.Notation.Tests/SharedTextParityTests.cs#L16) | [✅](go/shared_text_parity_test.go#L48) | [✅](java/src/test/java/io/github/linkfoundation/linksnotation/SharedTextParityTest.java#L37) | [✅](php/tests/SharedTextParityTest.php#L34) | [✅](cpp/tests/shared_text_parity_tests.cpp#L71) | [✅](swift/Tests/LinksNotationTests/SharedTextParityTests.swift#L34) | [✅](kotlin/src/commonTest/kotlin/io/github/linkfoundation/linksnotation/SharedTextParityTest.kt#L42) |
 
-**Category totals:** Python: 4, JavaScript: 5, Rust: 5, C#: 5, Go: 5, Java: 4, PHP: 5, C++: 6, Swift: 6, Kotlin: 7
+**Category totals:** Python: 4, JavaScript: 5, Rust: 6, C#: 5, Go: 5, Java: 4, PHP: 5, C++: 6, Swift: 6, Kotlin: 7
 
 ## Single Line Parser
 
@@ -1419,9 +1435,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (4 missing):
+**Check Document** (7 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddocumentdiagnosticsandresolveragree
 
@@ -1783,6 +1802,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -1799,7 +1825,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedinputsarerecoveredfromtheircst
 - sharedsyntaxparityrawreferencesandconcretesyntaxtrees
 
-**Shared Text Parity** (6 missing):
+**Shared Text Parity** (7 missing):
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - indentedidgroupsagreewithparse
 - lessparentheseskeepstheparenthesesofalonenestedvalue
@@ -1915,7 +1942,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - vecstringtoanonymouslink
 - vecstrtoanonymouslink
 
-**Total missing: 558 tests**
+**Total missing: 567 tests**
 
 ### JavaScript Missing Tests
 
@@ -2357,8 +2384,9 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedinputsarerecoveredfromtheircst
 - sharedsyntaxparity
 
-**Shared Text Parity** (5 missing):
+**Shared Text Parity** (6 missing):
 - anonymousthresholdroundtrip
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - indentedidgroupsagreewithparse
 - shareddiagnostics
@@ -2475,7 +2503,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 478 tests**
+**Total missing: 479 tests**
 
 ### Rust Missing Tests
 
@@ -2597,9 +2625,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (5 missing):
+**Check Document** (8 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddiagnostics
 - shareddocumentdiagnosticsandresolveragree
@@ -2877,6 +2908,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (3 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsmultipledefinitionsofanidentifier
@@ -2968,7 +3006,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 411 tests**
+**Total missing: 419 tests**
 
 ### C# Missing Tests
 
@@ -3087,9 +3125,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (5 missing):
+**Check Document** (8 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddiagnostics
 - shareddocumentdiagnosticsandresolveragree
@@ -3435,6 +3476,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - shortestandcodecspellings
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -3451,7 +3499,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedinputsarerecoveredfromtheircst
 - sharedsyntaxparityrawreferencesandconcretesyntaxtrees
 
-**Shared Text Parity** (5 missing):
+**Shared Text Parity** (6 missing):
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - indentedidgroupsagreewithparse
 - lessparentheseskeepstheparenthesesofalonenestedvalue
@@ -3571,7 +3620,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 513 tests**
+**Total missing: 522 tests**
 
 ### Go Missing Tests
 
@@ -3725,9 +3774,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (4 missing):
+**Check Document** (7 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddocumentdiagnosticsandresolveragree
 
@@ -4187,6 +4239,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -4203,7 +4262,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - rawreferencesandconcretesyntaxtrees
 - sharedsyntaxparityrawreferencesandconcretesyntaxtrees
 
-**Shared Text Parity** (5 missing):
+**Shared Text Parity** (6 missing):
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - indentedidgroupsagreewithparse
 - lessparentheseskeepstheparenthesesofalonenestedvalue
@@ -4347,7 +4407,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 672 tests**
+**Total missing: 681 tests**
 
 ### Java Missing Tests
 
@@ -4496,9 +4556,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (5 missing):
+**Check Document** (8 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddiagnostics
 - shareddocumentdiagnosticsandresolveragree
@@ -4930,6 +4993,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -4946,8 +5016,9 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedsyntaxparity
 - sharedsyntaxparityrawreferencesandconcretesyntaxtrees
 
-**Shared Text Parity** (6 missing):
+**Shared Text Parity** (7 missing):
 - anonymousthresholdroundtrip
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - indentedidgroupsagreewithparse
 - lessparentheseskeepstheparenthesesofalonenestedvalue
@@ -5075,7 +5146,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 626 tests**
+**Total missing: 635 tests**
 
 ### PHP Missing Tests
 
@@ -5226,9 +5297,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (5 missing):
+**Check Document** (8 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddiagnostics
 - shareddocumentdiagnosticsandresolveragree
@@ -5591,6 +5665,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -5607,7 +5688,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedsyntaxparity
 - sharedsyntaxparityrawreferencesandconcretesyntaxtrees
 
-**Shared Text Parity** (5 missing):
+**Shared Text Parity** (6 missing):
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - indentedidgroupsagreewithparse
 - lessparentheseskeepstheparenthesesofalonenestedvalue
@@ -5742,7 +5824,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 573 tests**
+**Total missing: 582 tests**
 
 ### C++ Missing Tests
 
@@ -5855,9 +5937,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (5 missing):
+**Check Document** (8 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddiagnostics
 - shareddocumentdiagnosticsandresolveragree
@@ -6143,6 +6228,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textaparserwouldreaddifferentlyisquoted
 - textthatneedsnodelimitersiswrittenasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -6159,7 +6251,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedsyntaxparity
 - sharedsyntaxparityrawreferencesandconcretesyntaxtrees
 
-**Shared Text Parity** (4 missing):
+**Shared Text Parity** (5 missing):
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - lessparentheseskeepstheparenthesesofalonenestedvalue
 - lessparentheseskeepstheparenthesesofanemptylink
@@ -6281,7 +6374,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 461 tests**
+**Total missing: 470 tests**
 
 ### Swift Missing Tests
 
@@ -6429,9 +6522,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (5 missing):
+**Check Document** (8 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddiagnostics
 - shareddocumentdiagnosticsandresolveragree
@@ -6722,6 +6818,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -6738,7 +6841,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedinputsarerecoveredfromtheircst
 - sharedsyntaxparity
 
-**Shared Text Parity** (4 missing):
+**Shared Text Parity** (5 missing):
+- configurationreferences
 - everycorpuscasestreamedonecharacteratatimereadsthesame
 - lessparentheseskeepstheparenthesesofalonenestedvalue
 - lessparentheseskeepstheparenthesesofanemptylink
@@ -6855,7 +6959,7 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 492 tests**
+**Total missing: 501 tests**
 
 ### Kotlin Missing Tests
 
@@ -7005,9 +7109,12 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - workswiththenodejseventsonasynciterator
 - workswiththenodejseventsoncehelper
 
-**Check Document** (5 missing):
+**Check Document** (8 missing):
+- agentcommander 103 layersparseandresolvebutdefineunusedids
 - distinguishesleafgroupsfromindenteddefinitionsandretainstokenspans
 - linochecksupportsstdinjsonfilesrepositoryrulesandcifailuremodes
+- markdownexampleskeepindependentscopesandsourcepositions
+- publicidsandcrossfileusesrequireexplicitscope
 - reportsbothglobaldefinitionsiteswithoutchangingparsingorresolution
 - shareddiagnostics
 - shareddocumentdiagnosticsandresolveragree
@@ -7294,6 +7401,13 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - textthatneedsnodelimitersiswrittenasitis
 - writestextthatneedsnodelimitersasitis
 
+**Reference Examples** (5 missing):
+- agentcommandersettingsoverlaycliandpolicyhaveexactlythedocumentededges
+- checkeveryintroductoryfenceindependentlyandpinintentionalidsandnegativeexamples
+- consumerstylespreservegroupsrepeatedpathsquotedvaluesandtypeidentities
+- grammarsyntaxdemonstrationsparseandconfigurationstatementsstayanonymous
+- quickstartsandinventoryshowreusewithoutassigningouterids
+
 **Resolve References** (5 missing):
 - internsreferencesanddefinitionswithorderedcyclesafeedges
 - rejectsduplicatedefinitions
@@ -7309,7 +7423,8 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - sharedinputsarerecoveredfromtheircst
 - sharedsyntaxparity
 
-**Shared Text Parity** (3 missing):
+**Shared Text Parity** (4 missing):
+- configurationreferences
 - lessparentheseskeepstheparenthesesofalonenestedvalue
 - lessparentheseskeepstheparenthesesofanemptylink
 - linelengthismeasuredontheparenthesesalonenestedvaluekeeps
@@ -7424,4 +7539,4 @@ Go keeps most of its tests in a single file rather than one file per category, s
 - uninstalledcheckoutreadspyproject
 - versionmatchespyproject
 
-**Total missing: 483 tests**
+**Total missing: 492 tests**

@@ -1,0 +1,5 @@
+languages
+  language en
+    word-order SVO
+  language ru
+    word-order SVO

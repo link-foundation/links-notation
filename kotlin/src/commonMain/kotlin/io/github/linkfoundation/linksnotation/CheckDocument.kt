@@ -28,12 +28,14 @@ private val percentEscape = Regex("%[0-9a-fA-F]{2}")
 private val hexEncoding = Regex("0[xX][a-fA-F0-9]{4,}")
 private val paddedBase64 = Regex("[a-zA-Z0-9+/]+={1,2}")
 
-/** Check one document. Each rule defaults to a warning. */
+/** Check one document. Enable unused-definition explicitly. */
 fun checkDocument(
     source: String,
     rules: Map<String, String> = emptyMap(),
 ): List<DocumentDiagnostic> {
     val reports = mutableListOf<DocumentDiagnostic>()
+    val checkUses = (rules["unused-definition"] ?: "ignored") != "ignored"
+    val used = mutableSetOf<String>()
     val definitions = mutableMapOf<String, DocumentPosition>()
     var line = 1
     var column = 1
@@ -70,8 +72,11 @@ fun checkDocument(
                 report("duplicate-definition", t, first)
             } else {
                 definitions[id] = DocumentPosition(line, column)
+                if (checkUses) report("unused-definition", t)
             }
             if (numericId.matches(id)) report("numeric-id", t)
+        } else if (checkUses) {
+            used.add(id)
         }
         if (t.quote == null && percentEscape.containsMatchIn(text)) report("percent-encoding", t)
         if (hexEncoding.matches(text)) report("hex-encoding", t)
@@ -119,5 +124,6 @@ fun checkDocument(
     }
 
     visit(Parser().parseCst(source), false)
+    reports.removeAll { it.rule == "unused-definition" && it.id in used }
     return reports
 }

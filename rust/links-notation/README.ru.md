@@ -3,6 +3,20 @@
 Реализация парсера Links Notation для Rust с использованием библиотеки
 комбинаторов парсеров nom.
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../../docs/checking-documents.md).
+
 ## Установка
 
 Минимальная поддерживаемая версия Rust (MSRV) — **1.87**, в том числе для
@@ -15,7 +29,7 @@
 [dependencies]
 links-notation = { path = "." }  # Для локальной разработки
 # Или из реестра:
-# links-notation = "0.35.1"
+# links-notation = "0.36.0"
 ```
 
 ### Из исходного кода
@@ -243,15 +257,15 @@ println!("{}", format_links(&links)); // (value ((id 1) (label one)))
 
 ```lino
 # машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 ```
 
 К моменту чтения документа обоих комментариев уже нет, остаётся одна связь
-`(deploy: staging)`. `#` открывает комментарий только там, где могла бы
+`(deploy staging)`. `#` открывает комментарий только там, где могла бы
 начаться ссылка, поэтому `#` внутри токена (`issue#1047`) и `#` внутри ссылки
 в кавычках (`"#"`) остаются обычными символами. В начале строки, после отступа, `#` всегда
 открывает комментарий, а дальше в строке — только если за ним идёт пробельный
-символ, `(`, `)`, `:` или конец документа, поэтому `deploy: staging #` и
+символ, `(`, `)`, `:` или конец документа, поэтому `deploy staging #` и
 `a b #(note)` содержат комментарий, а `tag #release` — это связь `tag` и
 `#release`: значение никогда не пропадает молча.
 
@@ -265,9 +279,9 @@ deploy: staging # пока только staging
 ```rust
 use links_notation::{format_links, parse_lino_to_links, parse_lino_to_links_with_config, ParserConfig};
 
-let document = "# машины, на которые идёт выкладка\ndeploy: staging # пока только staging\n";
+let document = "# машины, на которые идёт выкладка\ndeploy staging # пока только staging\n";
 let links = parse_lino_to_links(document)?;
-println!("{}", format_links(&links)); // (deploy: staging)
+println!("{}", format_links(&links)); // (deploy staging)
 
 let config = ParserConfig::without_comments();
 let links = parse_lino_to_links_with_config("# a b\n", &config)?;

@@ -5,6 +5,20 @@
 
 Реализация парсера и форматтера нотации связей (lino) на Go.
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../docs/checking-documents.md).
+
 ## Установка
 
 ```bash
@@ -25,7 +39,7 @@ import (
 
 func main() {
     // Разбор нотации связей
-    links, err := lino.Parse("папа (любитМаму: любит маму)")
+    links, err := lino.Parse("defaults timeout-ms 60000")
     if err != nil {
         log.Fatal(err)
     }
@@ -354,9 +368,12 @@ output = link.FormatWithConfig(config)
 I'm a friendly AI.
 (I'm a friendly AI too.)
 (linksNotation: links notation)
+use linksNotation
 ```
 
 ### Синтаксис с отступами
+
+В этом примере внешняя база данных ищет запись по ID `3`.
 
 ```lino
 3:
@@ -402,11 +419,11 @@ fmt.Println(lino.Format(links)) // (value ((id 1) (label one)))
 
 ```lino
 # машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 ```
 
 К моменту чтения документа обоих комментариев уже нет, остаётся одна связь
-`(deploy: staging)`. `#` открывает комментарий только там, где могла бы
+`(deploy staging)`. `#` открывает комментарий только там, где могла бы
 начаться ссылка, поэтому `#` внутри токена (`issue#1047`) и `#` внутри ссылки
 в кавычках (`"#"`) остаются обычными символами. Там, где могла бы начаться
 ссылка, `#` открывает комментарий, если перед ним на его строке стоит только
@@ -423,9 +440,9 @@ deploy: staging # пока только staging
 обычный символ - для документов, написанных до появления комментариев:
 
 ```go
-document := "# машины, на которые идёт выкладка\ndeploy: staging # пока только staging\n"
+document := "# машины, на которые идёт выкладка\ndeploy staging # пока только staging\n"
 links, _ := lino.Parse(document)
-fmt.Println(lino.Format(links)) // (deploy: staging)
+fmt.Println(lino.Format(links)) // (deploy staging)
 
 parser := lino.NewParser()
 parser.Comments = false

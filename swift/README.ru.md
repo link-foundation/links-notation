@@ -8,6 +8,20 @@ Foundation на Swift. Она не зависит ни от чего, кроме
 Swift (даже от Foundation), требует Swift 5.9 или новее и работает в macOS 13+,
 iOS 16+ и Linux.
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../docs/checking-documents.md).
+
 ## Установка
 
 Пакет распространяется через Swift Package Manager. `Package.swift` лежит в
@@ -17,7 +31,7 @@ iOS 16+ и Linux.
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.35.1"),
+    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.36.0"),
 ],
 targets: [
     .target(
@@ -38,10 +52,10 @@ targets: [
 import LinksNotation
 
 // Разобрать нотацию связей
-let links = try Parser().parse("papa (lovesMama: loves mama)")
+let links = try Parser().parse("defaults timeout-ms 60000")
 
 // Отформатировать обратно в строку
-print(formatLinks(links))  // (papa (lovesMama: loves mama))
+print(formatLinks(links))  // (defaults timeout-ms 60000)
 ```
 
 ## Возможности
@@ -254,8 +268,8 @@ print(formatIndentedDocument(document), terminator: "")
 
 ```swift
 let codec = BinaryLinoCodec()
-let bytes: [UInt8] = try codec.encodeText("papa (lovesMama: loves mama)")
-print(try codec.decodeText(bytes))  // papa (lovesMama: loves mama)
+let bytes: [UInt8] = try codec.encodeText("defaults timeout-ms 60000")
+print(try codec.decodeText(bytes))  // defaults timeout-ms 60000
 
 // Возможности версии 2: внешние ссылки, диапазон арностей, упакованные ширины.
 let v2 = BinaryLinoCodec(
@@ -338,9 +352,12 @@ mama has house
 I'm a friendly AI.
 (I'm a friendly AI too.)
 (linksNotation: links notation)
+use linksNotation
 ```
 
 ### Отступный синтаксис
+
+В этом примере внешняя база данных ищет запись по ID `3`.
 
 ```lino
 3:
@@ -381,15 +398,15 @@ print(formatLinks(links))  // (value ((id 1) (label one)))
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 К моменту чтения документа оба комментария исчезают, и остаётся одна связь
-`(deploy: staging)`. `#` открывает комментарий только там, где могла бы
+`(deploy staging)`. `#` открывает комментарий только там, где могла бы
 начаться ссылка, поэтому `#` внутри токена (`issue#1047`) и внутри ссылки в
 кавычках (`"#"`) остаётся обычным символом. В начале строки, после отступа, `#` всегда
 открывает комментарий, а дальше в строке — только если за ним идёт пробельный
-символ, `(`, `)`, `:` или конец документа, поэтому `deploy: staging #` и
+символ, `(`, `)`, `:` или конец документа, поэтому `deploy staging #` и
 `a b #(note)` содержат комментарий, а `tag #release` — это связь `tag` и
 `#release`: значение никогда не пропадает молча.
 
@@ -401,8 +418,8 @@ deploy: staging # only staging, for now
 обычный символ - для документов, написанных до появления комментариев:
 
 ```swift
-let links = try Parser().parse("# the machines this deploys to\ndeploy: staging # only staging, for now\n")
-print(formatLinks(links))  // (deploy: staging)
+let links = try Parser().parse("# the machines this deploys to\ndeploy staging # only staging, for now\n")
+print(formatLinks(links))  // (deploy staging)
 
 let plain = try Parser(options: ParserOptions(comments: false)).parse("# a b\n")
 print(formatLinks(plain))  // ('#' a b)

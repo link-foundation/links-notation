@@ -15,7 +15,7 @@ func TestSharedDiagnostics(t *testing.T) {
 	at := func(pos DocumentPosition) string { return fmt.Sprintf("%d:%d", pos.Line, pos.Column) }
 	for row := range strings.SplitSeq(strings.TrimSpace(string(data)), "\n") {
 		fields := strings.Split(row, "\t")
-		reports, err := CheckDocument(strings.NewReplacer("\\n", "\n", "\\r", "\r").Replace(fields[1]), nil)
+		reports, err := CheckDocument(strings.NewReplacer("\\n", "\n", "\\r", "\r").Replace(fields[1]), map[string]string{"unused-definition": "warning"})
 		if err != nil {
 			t.Fatal(fields[0], err)
 		}

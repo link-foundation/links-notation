@@ -2,6 +2,20 @@
 
 PHP-реализация парсера и форматтера нотации связей (lino).
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../docs/checking-documents.md).
+
 ## Установка
 
 ### Composer
@@ -15,7 +29,7 @@ composer require link-foundation/links-notation
 ```json
 {
     "require": {
-        "link-foundation/links-notation": "^0.35"
+        "link-foundation/links-notation": "^0.36"
     }
 }
 ```
@@ -246,6 +260,8 @@ foreach ($cst->tokens() as $token) {
 
 ### Синтаксис идентификатора с отступами
 
+В этом примере внешняя база данных ищет запись по ID `3`.
+
 ```lino
 3:
   папа
@@ -295,11 +311,11 @@ echo Formatter::formatLinks($parser->parse($input)); // (value ((id 1) (label on
 
 ```lino
 # машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 ```
 
 К моменту чтения документа обоих комментариев уже нет, остаётся одна связь
-`(deploy: staging)`. `#` открывает комментарий в начале строки, а дальше по
+`(deploy staging)`. `#` открывает комментарий в начале строки, а дальше по
 строке - когда перед ним стоит пробельный символ, а после него пробельный
 символ, скобка, двоеточие или конец документа. Любой другой `#` - обычный
 символ: внутри токена (`issue#1047`), внутри ссылки в кавычках (`"#"`) и в
@@ -323,8 +339,8 @@ deploy: staging # пока только staging
 обычный символ - для документов, написанных до появления комментариев:
 
 ```php
-$document = "# машины, на которые идёт выкладка\ndeploy: staging # пока только staging\n";
-echo Formatter::formatLinks((new Parser())->parse($document)); // (deploy: staging)
+$document = "# машины, на которые идёт выкладка\ndeploy staging # пока только staging\n";
+echo Formatter::formatLinks((new Parser())->parse($document)); // (deploy staging)
 
 $plain = new Parser(comments: false);
 echo Formatter::formatLinks($plain->parse("# a b\n")); // (# a b)

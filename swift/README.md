@@ -8,6 +8,20 @@ formatter. It has no dependencies beyond the Swift standard library (not even
 Foundation), needs Swift 5.9 or newer, and runs on macOS 13+, iOS 16+ and
 Linux.
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../docs/checking-documents.md).
+
 ## Installation
 
 The package is distributed with the Swift Package Manager. `Package.swift`
@@ -17,7 +31,7 @@ version number, so add the repository to your package's dependencies:
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.35.1"),
+    .package(url: "https://github.com/link-foundation/links-notation.git", from: "0.36.0"),
 ],
 targets: [
     .target(
@@ -38,10 +52,10 @@ this one; CI builds and runs it.
 import LinksNotation
 
 // Parse links notation
-let links = try Parser().parse("papa (lovesMama: loves mama)")
+let links = try Parser().parse("defaults timeout-ms 60000")
 
 // Format back to string
-print(formatLinks(links))  // (papa (lovesMama: loves mama))
+print(formatLinks(links))  // (defaults timeout-ms 60000)
 ```
 
 ## Features
@@ -245,8 +259,8 @@ them back exactly, byte for byte the same as the other implementations:
 
 ```swift
 let codec = BinaryLinoCodec()
-let bytes: [UInt8] = try codec.encodeText("papa (lovesMama: loves mama)")
-print(try codec.decodeText(bytes))  // papa (lovesMama: loves mama)
+let bytes: [UInt8] = try codec.encodeText("defaults timeout-ms 60000")
+print(try codec.decodeText(bytes))  // defaults timeout-ms 60000
 
 // Version 2 features: external references, a range of arities, packed widths.
 let v2 = BinaryLinoCodec(
@@ -329,9 +343,12 @@ mama has house
 I'm a friendly AI.
 (I'm a friendly AI too.)
 (linksNotation: links notation)
+use linksNotation
 ```
 
 ### Indented Syntax
+
+Here an external database looks up the record by ID `3`.
 
 ```lino
 3:
@@ -372,16 +389,16 @@ about itself:
 
 ```lino
 # the machines this deploys to
-deploy: staging # only staging, for now
+deploy staging # only staging, for now
 ```
 
 Both comments are gone by the time the document is read, leaving the single
-link `(deploy: staging)`. A `#` only opens a comment where a reference could
+link `(deploy staging)`. A `#` only opens a comment where a reference could
 begin, so a `#` inside a token (`issue#1047`) and a `#` inside a delimited
 reference (`"#"`) stay ordinary characters. At the start of a line, after any
 indentation, a `#` always opens a comment. Later on a line it opens one only
 when whitespace, `(`, `)`, `:` or the end of the document follows it, so
-`deploy: staging #` and `a b #(note)` hold a comment while `tag #release` is the
+`deploy staging #` and `a b #(note)` hold a comment while `tag #release` is the
 link of `tag` and `#release`: a value is never silently dropped.
 
 A formatter keeps the same rule from the other side: a reference that begins
@@ -413,8 +430,8 @@ Comments are on by default, and a parser can be told to read `#` as an ordinary
 character again, for documents written before comments existed:
 
 ```swift
-let links = try Parser().parse("# the machines this deploys to\ndeploy: staging # only staging, for now\n")
-print(formatLinks(links))  // (deploy: staging)
+let links = try Parser().parse("# the machines this deploys to\ndeploy staging # only staging, for now\n")
+print(formatLinks(links))  // (deploy staging)
 
 let plain = try Parser(options: ParserOptions(comments: false)).parse("# a b\n")
 print(formatLinks(plain))  // ('#' a b)

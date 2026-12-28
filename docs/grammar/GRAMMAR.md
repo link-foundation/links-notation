@@ -12,8 +12,13 @@ This guide explains the rules and examples for the Links Notation grammar.
 
 ## Overview
 
-Links Notation (Lino) is a simple, intuitive format for representing
-structured data as links between references. It supports the following forms.
+Start with anonymous links such as `defaults timeout-ms 60000`. Each
+word is a reference, which may be external. A colon with a body defines a
+graph-wide ID. The syntax demonstrations below deliberately name nodes
+to test how the parser preserves IDs at different depths and in different
+spellings. For application examples, [justify each identity](../checking-documents.md).
+
+Links Notation supports the following forms.
 
 - **References** include bare, quoted and versioned strings
 - **Links** connect values in order and may have an identifier
@@ -27,7 +32,7 @@ boundaries; quote an existing reference with that spelling.
 
 ## Formal grammar
 
-[grammar.lino](grammar.lino) is the normative grammar for version 0.35.1,
+[grammar.lino](grammar.lino) is the normative grammar for version 0.36.0,
 including lexical conditions and indentation actions. The
 [EBNF](links-notation.ebnf) and [syntax diagrams](syntax-diagrams.md) show the
 same rules. The [JS grammar](../../js/src/grammar.pegjs) is executable, and the
@@ -595,19 +600,18 @@ empty: ""
 (nested: ("" ("" 1)))
 ```
 
-### Real-World Example
+### Configuration statements
+
+Here the application uses the first reference to select a service and
+the second to select a setting. Repeated services need no definition.
 
 ```lino
-(config:
-  (database:
-    host localhost
-    port 5432
-    name myapp)
-  (server:
-    port 8080
-    (ssl:
-      enabled true
-      cert "/path/to/cert.pem")))
+database host localhost
+database port 5432
+database name myapp
+server port 8080
+server ssl-enabled true
+server ssl-cert "/path/to/cert.pem"
 ```
 
 ## Reference Implementation

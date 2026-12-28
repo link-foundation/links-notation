@@ -1,0 +1,6 @@
+{
+  "rules": {
+    "duplicate-definition": "error",
+    "unused-definition": "warning"
+  }
+}

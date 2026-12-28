@@ -1,0 +1,9 @@
+defaults:
+  timeout-ms 120000
+tools:
+  codex:
+    connector app-server
+    transport stdio
+  pi:
+    connector rpc
+    transport stdio

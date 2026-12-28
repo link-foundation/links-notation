@@ -147,7 +147,11 @@ fn shared_diagnostics() {
     for row in include_str!("../../../parity/diagnostics.tsv").lines() {
         let fields: Vec<_> = row.split('\t').collect();
         let source = fields[1].replace("\\n", "\n").replace("\\r", "\r");
-        let diagnostics = links_notation::lint_document(&source).unwrap();
+        let rules = std::collections::HashMap::from([(
+            "unused-definition",
+            links_notation::Severity::Warning,
+        )]);
+        let diagnostics = links_notation::lint_document_with_rules(&source, &rules).unwrap();
         let actual = diagnostics
             .iter()
             .map(|d| {
@@ -166,5 +170,56 @@ fn shared_diagnostics() {
             "{}",
             fields[0]
         );
+    }
+}
+
+#[test]
+fn configuration_references() {
+    use links_notation::{Severity, lint_document_with_rules, resolve_references};
+
+    let rules = std::collections::HashMap::from([("unused-definition", Severity::Error)]);
+    let graph = |source: &str| resolve_references(&parse_lino_to_links(source).unwrap()).unwrap();
+    for (file, count, accidental) in [("global", 9, 7), ("trial", 5, 4), ("once", 1, 1)] {
+        let read = |prefix: &str| {
+            std::fs::read_to_string(format!("../../examples/references/{prefix}{file}.lino"))
+                .unwrap()
+        };
+        let bad = read("negative/");
+        assert_eq!(
+            graph(&bad)
+                .nodes
+                .iter()
+                .filter(|n| n.id.is_some() && n.defined)
+                .count(),
+            accidental
+        );
+        let reports = lint_document_with_rules(&bad, &rules).unwrap();
+        assert_eq!(reports.len(), accidental);
+        assert!(
+            reports
+                .iter()
+                .all(|d| d.rule == "unused-definition" && d.severity == Severity::Error)
+        );
+
+        let source = read("");
+        assert!(
+            lint_document_with_rules(&source, &rules)
+                .unwrap()
+                .is_empty()
+        );
+        let g = graph(&source);
+        assert_eq!(g.roots.len(), count);
+        assert!(g.nodes.iter().all(|n| n.id.is_none() || !n.defined));
+        for (&root, line) in g.roots.iter().zip(source.lines()) {
+            let expected: Vec<_> = line.split_whitespace().map(|id| g.by_id[id]).collect();
+            assert_eq!(g.nodes[root].values, expected);
+        }
+    }
+    let shared = graph(include_str!("../../../examples/references/shared.lino"));
+    assert_eq!(shared.roots.len(), 3);
+    let policy = shared.by_id["review-policy"];
+    assert_eq!(shared.roots[0], policy);
+    for &root in &shared.roots[1..] {
+        assert_eq!(shared.nodes[root].values[3], policy);
     }
 }

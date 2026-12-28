@@ -1,0 +1,12 @@
+(
+  type "object"
+  properties (
+    verdict (
+      type "string"
+    )
+  )
+  required (
+    "verdict"
+  )
+  additionalProperties false
+)

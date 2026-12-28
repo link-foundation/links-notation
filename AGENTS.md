@@ -27,3 +27,12 @@ exact version and its GitHub release. Missing credentials must fail publishing
 visibly without printing secret values. Preserve test, benchmark, security,
 docs, and release coverage when refactoring workflows. Match CI logs to the
 latest SHA before diagnosing or pushing a fix batch.
+
+## Authoring examples
+
+Lead with anonymous links such as `defaults timeout-ms 60000`. Require a
+concrete identity or reuse reason for each definition in an introduction.
+Names are graph-wide even across indentation. Check each independent
+snippet with the [review checklist](docs/checking-documents.md), the docs
+policy and assertions on ordered resolved edges. Label negative examples
+and assert their findings. Never strip colons mechanically.

@@ -9,13 +9,27 @@ column.
 Targets: JVM (Java 11+), Android, `iosArm64`, `iosSimulatorArm64`, `iosX64`,
 JavaScript (Node.js) and WebAssembly (`wasmJs`).
 
+Start with anonymous links. Each line has three ordered references.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+Parsing gives two links without IDs. Resolution points both first edges
+at one `defaults` node. External IDs need no local definition. The app
+chooses the time unit. A colon with a body defines an ID graph-wide,
+even under indentation. Childless `name:` is a reference like `name`.
+Give a link an ID only for a concrete use, such as a policy shared by
+two profiles. See the [authoring guide](../docs/checking-documents.md).
+
 ## Installation
 
 ### Gradle (Kotlin DSL)
 
 ```kotlin
 dependencies {
-    implementation("io.github.link-foundation.kotlin:links-notation:0.35.1")
+    implementation("io.github.link-foundation.kotlin:links-notation:0.36.0")
 }
 ```
 

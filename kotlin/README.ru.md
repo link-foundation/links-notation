@@ -9,13 +9,27 @@ JavaScript-парсер, она читает в те же связи, а каж�
 Платформы: JVM (Java 11+), Android, `iosArm64`, `iosSimulatorArm64`, `iosX64`,
 JavaScript (Node.js) и WebAssembly (`wasmJs`).
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../docs/checking-documents.md).
+
 ## Установка
 
 ### Gradle (Kotlin DSL)
 
 ```kotlin
 dependencies {
-    implementation("io.github.link-foundation.kotlin:links-notation:0.35.1")
+    implementation("io.github.link-foundation.kotlin:links-notation:0.36.0")
 }
 ```
 

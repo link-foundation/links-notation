@@ -262,7 +262,7 @@ All ten hand-written implementations run this corpus, one document at
 a time. The shared relation also has text and nested formatting goldens.
 
 Each entry point takes source text. Pass a rule-to-level map as a second
-argument where supported. Omitted maps default to warnings.
+argument where supported. The seven original rules default to warnings.
 
 - JS uses `checkDocument(source, { rules })` and validates configuration.
 - Python uses `check_document` and returns positions as tuples.
@@ -281,3 +281,13 @@ start and optional first position. Each binding uses its native parser
 error convention. Supply trusted maps of documented names and levels
 to native libraries. Only the JS frontend provides config validation,
 English repair messages, offsets, span lengths and the npm CLI.
+
+The vectors explicitly enable `unused-definition` at `warning`. This rule is
+off by default for existing consumers. Each checker keeps the first definition
+site per decoded ID and filters those candidates after collecting leaf uses
+throughout the parsed document. A repeated definition still gets its own
+duplicate diagnostic. The npm frontend additionally supports a `publicIds`
+list and CLI `--scope`. JS exposes decoded uses via `onReference` for that
+purpose. Other bindings check one document per call and callers can filter
+the resulting advisories against their external ID sets. These are policy
+options. The parser, formatter, and resolver contracts are unchanged.

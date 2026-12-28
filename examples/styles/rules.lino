@@ -1,0 +1,2 @@
+rule "install $packageName npm package" "npm install $packageName"
+rule "install $packageName globally" "npm install -g $packageName"

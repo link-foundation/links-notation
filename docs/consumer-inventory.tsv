@@ -1,0 +1,432 @@
+owner/repository	revision	LiNo files	text files checked	snippets	files flagged	status	example paths and evidence	follow-up
+EfficiencyParadigm/EfficiencyParadigm.github.io	1bdcc718221d4f815a5e079c6b9b69183fd504ea	0	1	0	0	no signal	-	link-foundation/links-notation#526
+OSWS/Markup	f9903bf08b68b3e22fdd7dae43983846070f7211	0	0	0	0	no signal	-	link-foundation/links-notation#526
+OSWS/OSWS	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+OSWS/Style	9e14fccc0b23808d8aaeff484e5104fa937b6c94	0	0	0	0	no signal	-	link-foundation/links-notation#526
+OSWS/Templates	0d770bb85e643dc50c051342bd30bb7babdd092d	0	1	0	0	no signal	-	link-foundation/links-notation#526
+OSWS/gulp-oswst	1331ba43223e194c132f434d1c36e83a12e87b9c	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/.github	b6686a66673dab19a5085cef0a185bf590812941	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/Discussions	1f40d1ea876b9485e8b94a4eeb85f2afa1c38175	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/android-lodash-fix	8e6b6a4776efb38bb1b9ed079afec2d5da44c2c8	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/articles	7abe3aa021a591b1edd2b98b7b6ae71649c03a3a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/boilerplate	eb42557dc4cfa728046ea8aa4628b81ef9808a1d	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/boolean	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+deep-foundation/bot	d671c5e98936d9de96184d0d5950b76a5186f048	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/browser-extension	34d8f9b2637f68fccf56ed8697a28b0ecd6406b8	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/bun-js-docker-isolation-provider	05ce85020d2305d7f710601278ccf4f25471b0ba	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/call-history	9e6f1f1f96f29b55d61763654edefd5cf87ca8ba	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-action-sheet	ffd252db00b83bbd0e0e252a18361157103833a7	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-camera	7454ad181d6bd62e7da656e845ae4b149f798879	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-clipboard	c5ae06d85902adf4511b5c9fd6eb753fe305f36a	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-contacts	163db673514e742ddfa3df0772fb071b71473241	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-device	2ba6cf881a36412f4a90c4b2f0c4ba86b9f35c33	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-dialog	831047f3b09f4f792fe9bdcc704f96f150a78099	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-geolocation	4dd35631d2b453c7cd5999225344195a97cd57a9	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-haptics	9b347afc7e6cbd156a08c4b64e757c6c28d392cb	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-motion	f04989c46b99098b312720f812328b64e1ed0d32	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-network	6a5c054230e5543ffaa1961e20e90cf832e6271e	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-screen-reader	18454cd14c11ca55223ac514f074e1e452a5f76d	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/capacitor-voice-recorder	db312d1cb4d3d73f9fdbd8b08d0875f878ee77e2	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/chatgpt	5e808efc6b30a3c23949c527066d50886ed3b535	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/chatgpt-azure	e076835ebf296209d26f5846003bcf825512a504	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/chatgpt-azure-discord-bot	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+deep-foundation/chatgpt-azure-discord-listener	f565a67be41028e4c85d551c2b46a4861cc06abd	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/chatgpt-discord-bot	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+deep-foundation/chatgpt-discord-listener	a046d2f322b209bdf41877c919ef84e74fd8f822	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/chatgpt-telegram-bot	ff1db5418d77f650f77c2dbc8441a20bcca9385a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/cpp-docker-isolation-provider	c1cb4c4d46a3981a0f99e85ed51974b82667ceff	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/create-typescript-npm-package	7fa1419b2ef96f7af0db0909811ef4c9a398ea31	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/cyb-ts	e380cb0a56911c3b2d1d0acf675eaae7d9bac795	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep	83df56142a8ce06cc91a03358bca58be24414157	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-chain	86faa1064b6df5e1992fbd4ca43d1d4eb7c191a8	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-export	f52173565d7c79b75c2d810d391214543b44278a	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-game	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+deep-foundation/deep-import	11762ba68311a1ed361b259227f155e8627f6770	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-memo	0400cc01d8ef0d0f003e15c454436a5de737482f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-memo-app	32d8abad8f7bc0646a0f25b5d10a23e13d94082d	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-packages	44ee1e63e2d73ea7b8c54d9b143e1727e71c72ab	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-theory	dbf783a0df0d0fcf5adb3ee91afd25eed081a989	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-vision	3951288e37b56a07d3b851c0c122b9b4bf730d3e	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deep-visual	6ff8d3e559c809bcd878eb2f549a54dc5d757447	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepcase	18cfcad059f66d6697cae31584027e486f894989	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepcase-app	7dff96d33989e9734d08cb3358365a199bff071e	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepcase-heroku	3f897fb89ebed7320e58b61e2e78266d9b909c3f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepcase.github.io	c05fcc282bc2fb301b83b75000809fe4622796e1	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepclient	2d1dab5a812a7af481dd2e3a80fff75d13b4eb77	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deeplinks	381207dda313ab3c1fed0a4bfc2ddbe631750411	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepmemo-app	f3c3f3aa05bcf0afc9145f0636603eea74a914ec	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepmemo-imports	c91d6d8a57f57eb34e280ca9396b793f2cecacbb	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepmemo-links	d6c8332dc7e5d2c73fdff8703a346ff65ca483b1	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/deepvc	85793c47742119be93070dc21d57fd780942e568	0	1	0	0	verify scope	README.md@3	link-foundation/links-notation#526
+deep-foundation/dev	c96a697d36deeb58c9a9f1c2e298059de5f935af	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/discord-code-executor	4581610e756cd156701d607aa7a1847733608d0f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/documentation	b13c949d70010e3884f5a2b9b94c8b69c4133601	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/examples	46653c49513db632e6ccfd6f1145e8611629dec4	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/firebase-push-notification	45b1d59966b5a3cca2c0a0bc838a86a664557a8b	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/golang-docker-isolation-provider	c061ad8a7f589ce225742c48896d2f7c767ff690	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/hasura	8bdc644d5ec5dfa7c86537fcc6a934a3a5e47a1b	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/js-docker-isolation-provider	68dbe7ca5ba1948ab73f3545ce15325977d09ed9	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/jsonschema-form	96e331e76741609453be14931b31fe13b8ae1e24	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/kotlin-docker-isolation-provider	f31dda6f9aadeea2be18ebfda3541554dd99a7a0	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/logger	ecf85333a3bfedec0d5fcd646bfc34ecd8a65d0d	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/logger-test	6ea33695fb49ff9fd94b62361f2aeaf896f9e10b	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/loggify-js	a6c0565b7e760acf38fa65b0d3ecc6526d948205	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/materialized-path	84408b102aff300166871b693f79a969c308354e	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/monaco-editor-auto-typings	6527e2c2bddc015a6e339fb259849d71c008fe7f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/news-analytics-demo	c270eecdbeaa02fc78c11087b494cd0ddd75946b	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/nextjs-chatgpt-assistant-template	9420197e87de0d0a887f685a6c80df5991f3d774	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/npm-automation	16e13237904f5ac472c01d45523907ba097415b3	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/npm-packager	511b9fe4b90fba05a8a5b9c73a3e494f2f33a9ef	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/object-to-links-async-converter	73d08c5074b787af4b2e56642f4fceda9c2270fe	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/object-to-links-converter	5f45804e099af6faf92315e2fc4d61b4d12ba4ec	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/payments-tinkoff-c2b	c99a45fbfc10c837ce2c6f0a76a2ef7fe5ec6232	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/payments-tinkoff-c2b-test	e14a7c7de98fe63f82d15d2eb269f5458068def6	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/payments-tinkoff-c2b-test-integration	460b39e6d8b8dfc7e3a5f6e0a094f3b62e290bd9	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/payments-tinkoff-c2c	fc7fc546ea3735898c58198d8176d2d8887cb63d	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/perception-app	4e07970009d1f89751c9eb80e79dc13958ae8c1f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/perception-imports	3481acc46dd46e56347d3ab9f4b020b2491baa3c	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/perception-links	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+deep-foundation/php-docker-isolation-provider	62ffb889e4537162ecc98d3f6499ea946c11ae24	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/puppeteer-docker-isolation-provider	2a906ae9301a286a0a5a9ea54315354380bbe775	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/python-docker-isolation-provider	44fb7c94ec730fdfc5bb4340db0052acdd495892	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/questions-and-answers	7a993da74249f8f7bc29eda18bbe66746453e3b7	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/react-hasura	71d250d0109ea5b6204ff46d70b4535fd0310f06	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/react-use-are-packages-installed	7ac6f8a6fd351b0009d35b706bcad7271352027c	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/react-with-packages-installed	f45ee08bfe1b5901e0bc9e94dc10f5d00225da71	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/readme	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+deep-foundation/roadmap	e703f48090e3363c65d9a1afe4abc454e32a2c05	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/russian-laws	3507a48f311e617c356adfbfdfb470d94a897f41	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/russian-laws-bot	10d05f71b86aa0a2eee1ed3308a54fcb0a92708f	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/rust-docker-isolation-provider	5dbc2c9db369d9155113ae395b3a89b40bebd67b	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/scripts	d040ae10930a844361b0b9e713601486bfb98000	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/sdk	d687155c7d2dd060a516a94d1dda6ea7a7c8ad98	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/store	7e756cb6033928c6ee3f844ec8c44e98356f9482	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/tai	bfdc245fa14dac6bbc5c0752c44b190ef8d51128	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/telegram-bot-listener	ffe34fb836759c3cbc35b5c38344ffa374765c84	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/telegram-channels-listener	4300d40c8a5dab30447e346bb16ca963a59b3794	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/typescript-npm-package-template	99768fb81a5be136da47f3109b38778d420d2e2a	0	2	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/vscode-deep-extension	3e19cc3020c324bbbd500313ae990a99f9e89345	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/wiki	31346cf7e6e0bda17373476ced5b725406dbbb78	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/wisper-transcribation-telegram-bot	1303b3ccf52c6da2d1bc672db146ebaffce98e57	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/workflows	d12184a1d834a379abd2d907e50e7c555887a66c	0	0	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/yachts	9ddce9d602828a8a2d5603d4ac7c0a8b47600738	0	1	0	0	no signal	-	link-foundation/links-notation#526
+deep-foundation/yoptascript-docker-isolation-provider	a74dfcb4966c655f8a4e5a352ac15a8ebd9a7b84	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/agent	ecd0f9b497f293aee42fafd3c408e5dacad6d3ab	2	9	1	1	review findings	js/src/config/shared-options.lino unused-definition@1,unused-definition@2 | js/package.json@110 | scripts/fixtures/lychee-report.md@34 | js/tests/lino-ontology.ts@6	link-foundation/links-notation#526
+link-assistant/agent-commander	70dd34071f8edd3a2a1a97aff666101e444f9260	0	4	0	0	verify scope	README.md@53	https://github.com/link-assistant/agent-commander/issues/103
+link-assistant/any-ai-api	97629b6b026000d1be7aff246a15dd93fd590277	0	5	1	1	review findings	README.md unused-definition@522 | package.json@90 | tests/links-notation.test.js@4	link-foundation/links-notation#526
+link-assistant/api-tester	2d730ea3025d5ea7e70629307de001b646f8c9cc	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/calculator	5ef486f014c417aacb2c4501adcc5d8489f21704	59	23	8	7	review findings	web/src/i18n/locales/ar.lino unused-definition@1,unused-definition@20 | web/src/i18n/locales/de.lino unused-definition@1,unused-definition@20 | data/currency/chf-rub.lino unused-definition@1,unused-definition@5 | data/examples.lino | README.md@42 | Cargo.toml@5 | web/package.json@22	link-foundation/links-notation#526
+link-assistant/claude-profiles	27ac4425926686bd876f771c46205cf1766afcc3	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/control-center	50096ba28918056c2316714209db0857241ba7ea	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/conversation	ec13bdd17acc8aa84ca3a91e494f56bae1068701	0	3	0	0	verify scope	README.md@11 | package.json@58 | rust/Cargo.toml@11	link-foundation/links-notation#526
+link-assistant/fact-checker-bot	e765c9590b1c392fd9d20bd20ad1f501c786068b	0	2	0	0	verify scope	package.json@27	link-foundation/links-notation#526
+link-assistant/formal-ai	087e4c19fa1ef4f26d87832ad519198baa5bd46c	5435	152	136	5	review findings	.formal-ai/general-change-plan.lino syntax@1 | rust/examples/issue-922-method-learning/open-proposals.lino syntax@1 | rust/tests/fixtures/source-model/JavaScript.lino syntax@1 | data/cache/wiktionary/en/examples.lino | data/meta/self-ast/src/code_example_knowledge.lino@35 | data/meta/self-ast/src/how_to_guide.lino | README.md@23 | AGENTS.md@72 | package.json@26	https://github.com/link-assistant/formal-ai/issues/1182#issuecomment-8078691314
+link-assistant/hive-agents	03955162f6f762437ab6c7e9c23467b2dd9b06b9	0	3	0	0	verify scope	package.json@78	link-foundation/links-notation#526
+link-assistant/hive-mind	a4a44e2ff492089cdc66e0ea5d4e885906d11a1a	25	34	6	2	review findings	locales/prompts/templates.en.lino syntax@1 | locales/prompts/additional.en.lino syntax@1 | locales/en.lino | locales/hi.lino | README.md@399 | package.json@108 | experiments/issue-4021/plan.md@15	https://github.com/link-assistant/hive-mind/issues/4226#issuecomment-8078690916
+link-assistant/hive-mind-control-center	f6d05178d8dc8d722afab82cfa7e067630bc5432	0	3	0	0	verify scope	package.json@78	link-foundation/links-notation#526
+link-assistant/hive-runners	921b6c9e1cbe19d704595364058044a3a74728ae	15	18	13	6	review findings	examples/hive-runners/gitlab-classes.lino syntax@1 | examples/hive-runners/gitlab-persistent.lino syntax@1 | src/assets/web/guide.lino syntax@1 | examples/hive-runners/fleet.lino | README.md@22 | package.json@94 | docs/hive-runners.md@18	https://github.com/link-assistant/hive-runners/issues/34
+link-assistant/human-language	68a2799f11066e306547ae8edeee7baea77e7672	2	8	2	0	review interpretation	rust/data/language-detection.lino | rust/data/languages.lino | package.json@49 | rust/Cargo.toml@6 | js/tests/unit/lino-format.test.mjs@7	https://github.com/link-assistant/human-language/issues/48
+link-assistant/image-to-number	432c9fd8e8556eb7e7cda7365a8e63894d46aa50	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/law	dcde252539230536df9679080fbce88368836309	4	8	4	4	review findings	data/catalog.lino unused-definition@1,unused-definition@2 | data/profiles.lino unused-definition@1,unused-definition@2 | data/registry.lino unused-definition@1,unused-definition@8 | README.md@11 | package.json@15 | src/law/lino.js@2	https://github.com/link-assistant/law/issues/9
+link-assistant/legal	9575888a11bd31fd729e51131210a99d3ed7b2b5	0	2	0	0	verify scope	README.md@17 | package.json@74 | docs/case-studies/issue-1/data/links-notation-report.json (path)	link-foundation/links-notation#526
+link-assistant/market-research	8abf1e5acb991c575f3de83a16a6c7fcbe070313	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/master-plan	fcb12a9bd13a60cc7b972d336cf275d53a911040	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/meta-expression	f54629ddeb94cf66a15d0a1067fae22e1e970c9d	3	14	2	1	review findings	js/tests/fixtures/wikimedia-snapshots/manifest.lino unused-definition@1,duplicate-definition@2 | docs/formalize/overrides.lino@4 | README.md@25 | package.json@55	https://github.com/link-assistant/meta-expression/issues/139
+link-assistant/model-in-browser	9948470768a673deaf1101ad1c6fb5a3b908695c	0	4	0	0	verify scope	web/src/storage/links-notation.ts@2 | web/src/storage/links-notation.ts (path)	link-foundation/links-notation#526
+link-assistant/models	e4b0fc9fb0048c5b4638a70cee287d6df2a316b7	5670	23	18	0	review interpretation	providers/302ai/models/claude-3-5-haiku-20241022.lino | providers/302ai/models/claude-3-5-haiku-latest.lino | providers/302ai/models/claude-haiku-4-5-20251001.lino | README.md@5	link-foundation/links-notation#526
+link-assistant/money-making-machines	b5dc461a03d7fafa6fb81fe8c1fda4491695d51b	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/operator	3989e1be31ddc1849ec6db286ecd3916bd30807c	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/react-chat-ui	eff67a26932f0551d6ee01006891690ad35d6cfe	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/router	e70d3ee525a5ee47d8dfce921f48de5b79e43d40	172	26	10	0	review interpretation	tools/translation/js-to-rust/generated/native-portable/scoped/accounts.lino | tools/translation/js-to-rust/generated/native-portable/scoped/activitypub.lino | tools/translation/js-to-rust/generated/native-portable/scoped/auth-service.lino | rust/Cargo.toml@64 | docs/development/parsed-lino-data.md@1 | docs/development/owned-parsed-lino-data.md@1	https://github.com/link-assistant/router/issues/919
+link-assistant/scalper-trader-bot	0e4af4f10951d16a91e9bec19aea0a7f8756b05f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/semantic-primes	4980660d5204eed3decbb7909856abf3557c0645	3	3	0	0	verify scope	word-net/examples/parse-lino-with-use-m.mjs@4 | word-net/scripts/convert-wordnet-to-lino.mjs@4 | word-net/data/discovered-primes.lino (path)	link-foundation/links-notation#526
+link-assistant/speech-to-text	99442c6b37c52a4a8f24e223b2fbab27e46d60fc	0	2	0	0	verify scope	README.md@124 | package.json@57	link-foundation/links-notation#526
+link-assistant/support-bot	11aeea28d1b7e31ab7598410093fd3a3d5e07bc8	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-assistant/trader-bot	bb65000735b395dda1fabcd0e26b4b0dafc73f62	0	2	0	0	verify scope	README.md@22 | Cargo.toml@38 | changelog.d/20251231_172800_lino_arguments_support.md (path)	link-foundation/links-notation#526
+link-assistant/web-capture	87aba229491768026e568642d9dee5da2a5dd3d6	1	5	0	0	verify scope	README.md@64 | package.json@13 | js/package.json@49 | docs/case-studies/issue-141/raw-data/chatgpt-share-6a3825b9.demo_memory.lino (path)	link-foundation/links-notation#526
+link-assistant/web-search	27760060e6376d08b26a662f0aafad901561eed9	0	3	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/.github	b55a5bf3ead32783215facae7b418f150a1bd693	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/Discussions	1f40d1ea876b9485e8b94a4eeb85f2afa1c38175	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/android-lodash-fix	8e6b6a4776efb38bb1b9ed079afec2d5da44c2c8	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/any-api	5a386a11e6fc951ae7007eba6c0bae09dd6e4f37	0	3	1	1	review findings	README.md unused-definition@35 | package.json@4	link-foundation/links-notation#526
+link-foundation/anygram	cbda283c9711ecc96df60cb48b18b41586d27d50	0	2	0	0	verify scope	README.md@377 | package.json@96 | docs/case-studies/issue-1/data/follow-source/lino.lib.mjs (path)	link-foundation/links-notation#526
+link-foundation/articles	7abe3aa021a591b1edd2b98b7b6ae71649c03a3a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/boilerplate	646a20e313bfe4394a658f2e37dca0a9fd2799a1	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/box	e5b9e7983fb6f48f9c15ef2387b2e5a79cb323b9	1	4	1	1	review findings	data/aggregated.lino unused-definition@1,unused-definition@8 | experiments/test-lino-parse.mjs@3 | scripts/language-tops/validate-lino.mjs@3	https://github.com/link-foundation/box/issues/153
+link-foundation/bridge	e170adc35e9905fa3e650fd75d199e40c19dce5f	0	5	0	0	verify scope	package.json@17 | examples/test-lino.mjs@2 | src/lino-parser.mjs@2 | examples/test-lino.mjs (path)	link-foundation/links-notation#526
+link-foundation/browser-commander	7dbb7888c60f48d4dc7bbc0e14db299514501043	1	5	1	1	review findings	js/tests/fixtures/traces/conformance/expected/trace.lino unused-definition@1,unused-definition@1 | js/package.json@87	https://github.com/link-foundation/browser-commander/issues/246
+link-foundation/browser-extension	34d8f9b2637f68fccf56ed8697a28b0ecd6406b8	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/bun-js-docker-isolation-provider	05ce85020d2305d7f710601278ccf4f25471b0ba	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/call-history	9e6f1f1f96f29b55d61763654edefd5cf87ca8ba	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-action-sheet	ffd252db00b83bbd0e0e252a18361157103833a7	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-camera	e7a186078729e18a8d77d8ef639133f5d75d0c6d	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-clipboard	c5ae06d85902adf4511b5c9fd6eb753fe305f36a	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-contacts	08622bc0ec3a0e1639ca212f0ecbb2c0d13eeb93	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-device	57b737b5e96bc0b2fbd6c856dd9d346024662f8c	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-dialog	831047f3b09f4f792fe9bdcc704f96f150a78099	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-geolocation	2405a3afc59893f14bc0c028dbecfd4feec80e27	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-haptics	9b347afc7e6cbd156a08c4b64e757c6c28d392cb	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-motion	4fdffa3aa02f9cd5c3e87e5073413e3e0c38e8fb	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-network	ea99dcf632308a1e1576d760b6fa2170f828f512	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-screen-reader	18454cd14c11ca55223ac514f074e1e452a5f76d	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/capacitor-voice-recorder	5a720219c70fae7bda2b52ebe123a29c322d23df	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/chatgpt	5e808efc6b30a3c23949c527066d50886ed3b535	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/chatgpt-azure	8e14918abce43f05f5bf46cd5b6faec875b4bec2	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/chatgpt-azure-discord-listener	f565a67be41028e4c85d551c2b46a4861cc06abd	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/chatgpt-discord-listener	a046d2f322b209bdf41877c919ef84e74fd8f822	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/chatgpt-telegram-bot	ff1db5418d77f650f77c2dbc8441a20bcca9385a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/ci-cd	8327882358e0b00d75127fb6b38d8e1a5a5d8e06	0	3	0	0	verify scope	package.json@78	link-foundation/links-notation#526
+link-foundation/code-architecture-principles	f8a3d6ce6312b2e6f752bab43c4c28d003df3ae7	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/code-changes-collector	13b6d6aaa71776fb63898e5d9edc672db0aa615c	0	2	0	0	verify scope	README.md@129 | Cargo.toml@23 | changelog.d/20260108_apply_lino_objects_codec_fixes.md (path)	link-foundation/links-notation#526
+link-foundation/code-evolution	2722ecc9593448833233f7290eea45c79ea70383	2	5	2	1	review findings	examples/universal-app/evolution/actions.lino unused-definition@1,unused-definition@2 | examples/universal-app/evolution/en.lino | package.json@115	link-foundation/links-notation#526
+link-foundation/code-quality	d73a00d390ef0e379dc72c631db46b9cffa92ec6	3	9	3	0	review interpretation	examples/code-quality/taint/quality.lino | examples/demo-site/src/locales/en.lino@11 | examples/demo-site/src/locales/ru.lino@11 | README.md@62 | package.json@90	link-foundation/links-notation#526
+link-foundation/command-stream	c96e6f21e5f6acd342f0478c4dede7715f2fb137	0	3	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/cpp-ai-driven-development-pipeline-template	49e80f4aa7babfee3a203b882dd62ff1f254ad65	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/cpp-docker-isolation-provider	c1cb4c4d46a3981a0f99e85ed51974b82667ceff	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/create-typescript-npm-package	2d01c325660f4588a188336b610ea434270d4647	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/csharp-ai-driven-development-pipeline-template	33dced997cebcdd6b660a4e080ef42f6f9a073af	0	3	0	0	verify scope	scripts/fixtures/runner-acquisition/links-notation-41477660740-kotlin-ios.json@2 | scripts/fixtures/runner-acquisition/links-notation-41477660740-kotlin-ios.json (path)	link-foundation/links-notation#526
+link-foundation/cw-deep	5fb7266812e4b78932e75bde92313fab932e561a	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/cyb-ts	e380cb0a56911c3b2d1d0acf675eaae7d9bac795	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/dedup-log	485cb24bc8e36239968229e65e6914ee9ec09152	0	2	0	0	verify scope	package.json@4	link-foundation/links-notation#526
+link-foundation/deduplino	1390817463c1fba615fa3a4c62b3efd123e8a797	0	2	0	0	verify scope	README.md@3 | package.json@4	link-foundation/links-notation#526
+link-foundation/deep	83df56142a8ce06cc91a03358bca58be24414157	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-chain	ba133c15bc210d467fa494c9e09255198415155d	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-export	556eed81667698da6ece7890b4de36d431ba88ca	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-gpt	ce918a1a077ff31d2106254ff6fe8a88211fa4e0	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-import	8f52ba2576ad0197eae69c2f4203fabac516e9b2	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-memo	9aa2dc7475b91065ffb8b2fa0cfa8f3b0f8a07be	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-memo-app	32fc1337dc0f3237f6ba63c8f9d7f426cff52cc1	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-packages	44ee1e63e2d73ea7b8c54d9b143e1727e71c72ab	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-theory	b8b35e3a993db56ac66270f1378c9c106b4cb1fc	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deep-vision	3951288e37b56a07d3b851c0c122b9b4bf730d3e	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepcase	18cd43dce9a40e5cc0ff725f506a77743e621653	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepcase-app	ccd8d95c45a3b59e1323451a044d15d5222ad6f1	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepcase-heroku	3f897fb89ebed7320e58b61e2e78266d9b909c3f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepcase.github.io	2a454fe555f54ccb26f56e600ea6609757bde692	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepclient	2bf3055c82c5ea3b35456405da82713d5cc7223b	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deeplinks	0cf22b6d506631f95b93113a3993b8d66b0311b9	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepmemo-app	f3c3f3aa05bcf0afc9145f0636603eea74a914ec	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepmemo-imports	c91d6d8a57f57eb34e280ca9396b793f2cecacbb	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/deepmemo-links	d6c8332dc7e5d2c73fdff8703a346ff65ca483b1	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/dev	66db4015d73d276d50cccfb4eff522948ec3d5df	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/discord-code-executor	4581610e756cd156701d607aa7a1847733608d0f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/disk-space-saviour	a8a8b2c7432050dc11494c37540f2a5765e539c2	0	7	2	0	review interpretation	docs/links-notation.md@1 | README.md@60 | package.json@123	link-foundation/links-notation#526
+link-foundation/documentation	5150abf0779a1077a8fd9ddd2b452cdc588fa955	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/examples	46653c49513db632e6ccfd6f1145e8611629dec4	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/file-converter	057fe403bb0900ae765e52b4969fd8b3d7a7f80e	0	3	0	0	verify scope	package.json@78	link-foundation/links-notation#526
+link-foundation/firebase-push-notification	9e8a0954cd2954f66e52370ed61ca1d6cc5d92ac	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-download-gist	9ef6cdb139c3423ed07c103d8553501eec312cbb	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-load-issue	6f5575f0daeb85522fc482d0e2ad32f301a955da	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-load-pull-request	0281b28120a9d40f7ad96aec4def8c094374366a	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-manager	9aaa08b6b46d2aeab74930de43fa63b819f28902	0	2	0	0	verify scope	README.md@306 | package.json@80 | docs/case-studies/required-check-drift/data/links-notation-ci-js.yml (path)	link-foundation/links-notation#526
+link-foundation/gh-pull-all	351a77579f17bdf23ba7884b15340ec7b85f4992	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-setup-git-identity	9f7c534ea703f17b2125532e8ebb7d43294010ba	0	2	0	0	verify scope	README.md@624 | package.json@39	link-foundation/links-notation#526
+link-foundation/gh-tree	6631827794726efb57293a9e7bf845aedb9c0664	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-uncommitted	39f9c58bfd06573858c6373d909259ee73eec69e	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-upload-image	3bb8c96470e401acf0fcdbe833831d55750fd4ed	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/gh-upload-log	ff77ce34214e8d66e0dc2b4db27e0446616568d0	0	3	0	0	verify scope	README.md@63 | package.json@49 | experiments/test-lino-arguments.js@4 | docs/case-studies/issue-29/lino-arguments-package.json (path)	link-foundation/links-notation#526
+link-foundation/git-hosting-sync	9e1e6f273b401df1688264b2d5af41b6fb1f2ee7	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/glab-pull-all	ae59e558a3c97968806229fdbc60a60b6c90f1e1	0	2	0	0	verify scope	changelog.d/20260108_apply_lino_objects_codec_fixes.md (path)	link-foundation/links-notation#526
+link-foundation/glab-setup-git-identity	5a2f18cb531a9fc0ad41b5c35c3fe5a10ac87242	0	2	0	0	verify scope	package.json@55	link-foundation/links-notation#526
+link-foundation/go-ai-driven-development-pipeline-template	2f3d80425b8dd850b84f365db2bf5c8fd629742d	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/golang-docker-isolation-provider	c061ad8a7f589ce225742c48896d2f7c767ff690	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/grammar-expressions	2e05652f00828f9d152abaa7c9daa6953d259079	0	4	0	0	verify scope	README.md@26	link-foundation/links-notation#526
+link-foundation/grammar-inference	40f062ada9f1c42bee50c68b6868ff50fe4540c2	0	2	0	0	verify scope	README.md@129 | Cargo.toml@23 | changelog.d/20260108_apply_lino_objects_codec_fixes.md (path)	link-foundation/links-notation#526
+link-foundation/hasura	a33ca162f8959833116e44094eae41c82548339e	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/ideav-local-associative-js	51a3c466bc5a7f3602c14e4f97c59558186b0a70	0	2	0	0	verify scope	README.md@3 | package.json@4	link-foundation/links-notation#526
+link-foundation/java-ai-driven-development-pipeline-template	a18f6f431ebaffc490bdf299f50f8f853da16759	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/javascript-to-rust-translator	125cc93bb1cbece1f11d35fd075a0ea7ee39f258	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/js-ai-driven-development-pipeline-template	454b633e495d842b9911106d26b712f3a43e50f6	0	3	0	0	verify scope	package.json@78	link-foundation/links-notation#526
+link-foundation/js-docker-isolation-provider	68dbe7ca5ba1948ab73f3545ce15325977d09ed9	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/jsonschema-form	96e331e76741609453be14931b31fe13b8ae1e24	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/kotlin-ai-driven-development-pipeline-template	c65c3c1e5ccd55397bac35b5a398cf573aed5b4a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/kotlin-docker-isolation-provider	64fe0857e8bf55e90708957d0a187b3b1d3e9925	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/lfs	014eeea1b90160403b18a55a6ac75a63530850ac	0	2	0	0	verify scope	README.md@41 | Cargo.toml@55	link-foundation/links-notation#526
+link-foundation/link-cli	51f4b828b3e7eb776fb93fab296a8df44b8d41b1	1	35	6	2	review findings	README.md unused-definition@374,unused-definition@421 | examples/migrations/bootstrap.lino unused-definition@3 | rust/Cargo.toml@8 | js/client/package.json@17	https://github.com/link-foundation/link-cli/issues/255
+link-foundation/links-client	48676b5a58b1545780682206bceae8761c357376	3	6	3	0	review interpretation	js/src/types.lino@4 | rust/src/types.lino@4 | python/links_client/types.lino@4 | README.md@17 | js/package.json@41 | rust/Cargo.toml@13	link-foundation/links-notation#526
+link-foundation/links-logs-vault	e81eab0be786501f0fd065e3085f6f7653f0d6af	0	2	0	0	verify scope	README.md@5 | Cargo.toml@5	link-foundation/links-notation#526
+link-foundation/links-notation	8b5b4bac29cf4461449ef0ddb51bc1615f20a36a	37	43	46	8	local regression	README.md unused-definition@45,unused-definition@46 | rust/links-notation/README.md unused-definition@534 | rust/links-notation/README.ru.md unused-definition@246 | js/package.json@2 | rust/Cargo.toml@3	link-foundation/links-notation#526
+link-foundation/links-queue	523018c2e0866ad8f629405723cb3ff6ad917c75	0	3	0	0	verify scope	js/package.json@102	link-foundation/links-notation#526
+link-foundation/linksql	5565e22190115eeb24967003fe79f5385cfae79b	0	11	0	0	verify scope	README.md@29 | js/package.json@48 | rust/Cargo.toml@28 | csharp/src/LinksQL/Lino.cs (path)	link-foundation/links-notation#526
+link-foundation/lino-arguments	d7224944816476210596076fb9bdd515964ffb73	0	3	0	0	verify scope	README.md@1 | js/package.json@2 | rust/Cargo.toml@2 | rust/changelog.d/added-lino-env-integration.md (path)	link-foundation/links-notation#526
+link-foundation/lino-cache	5bfebf39fcd59395a48092a6dc8115b51d2d4613	0	2	0	0	verify scope	README.md@1 | package.json@2	link-foundation/links-notation#526
+link-foundation/lino-document-markup-language	7436b8d254ee8718bd49523f1c4532372121034c	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/lino-env	69154162a4ec99f9ec5d8f7694c9c4b49e91d595	0	6	0	0	verify scope	README.md@1 | js/package.json@2 | rust/Cargo.toml@2 | js/src/lino-env.mjs (path)	link-foundation/links-notation#526
+link-foundation/lino-i18n	d58a660cbbdbf837ada8c5102573936c1614bb62	9	20	7	0	review interpretation	README.md@1 | rust/lino-i18n/README.md@1 | js/examples/browser-usage/en.lino | js/package.json@2 | rust/Cargo.toml@4	link-foundation/links-notation#526
+link-foundation/lino-objects-codec	7b3e230d99002938addbb76c2a2578659023c9ed	0	30	7	3	review findings	README.md unused-definition@122,unused-definition@473 | python/README.md unused-definition@218,duplicate-definition@218 | js/README.md unused-definition@414,duplicate-definition@414 | package.json@2 | js/package.json@2	link-foundation/links-notation#526
+link-foundation/lino-rest-api	e2be1c14ee92d916f96cfe4b126962df6f543ed6	0	9	1	0	review interpretation	README.md@1 | package.json@2 | js/package.json@2	link-foundation/links-notation#526
+link-foundation/lino-schema	081db5725f645547057cbadfa6215f448790dcbd	1	3	2	0	review interpretation	README.md@1 | examples/verdict.lino | package.json@2	link-foundation/links-notation#526
+link-foundation/log-lazy	63b188fbf1054b2095aecc17a93bdf0f2b980bba	0	4	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/logger	c42e672294c3888af4926f9b2aacb8c459fda447	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/logger-test	1b973ab8fb67bd6548dc8f03d03b3e5fd99cb471	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/loggify-js	a6c0565b7e760acf38fa65b0d3ecc6526d948205	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/materialized-path	a56fd8f3300b46f3c7881c3e0f0cb056aa84cb41	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/meta-language	25c0d6b4d1e1c3e170a20934a7c9fceacb8a047f	1310	156	151	144	review findings	experiments/fresh-number-array-collectors/data/fixtures.lino unused-definition@1,unused-definition@1 | experiments/generated-owned-rust/data/fixtures.lino unused-definition@1,unused-definition@1 | experiments/generated-owned-rust/data/value-edit-fixtures.lino unused-definition@1,unused-definition@1 | README.md@37 | AGENTS.md@12 | js/package.json@24	https://github.com/link-foundation/meta-language/issues/280
+link-foundation/meta-notation	285df93e65edd3ec498b8d8fbecb5f69638ac7d5	0	4	0	0	verify scope	README.md@12	link-foundation/links-notation#526
+link-foundation/meta-ontology	b29d7fef760c217770b412da047f6de869d30d9e	69	28	21	9	review findings	networks/grammar/parser.lino unused-definition@19,unused-definition@20 | data/allowlist-english.lino unused-definition@1,unused-definition@2 | data/allowlist.lino unused-definition@1,unused-definition@2 | examples/grounded/foundations/bfo.lino | examples/grounded/foundations/entity.lino | examples/grounded/foundations/link.lino | README.md@3 | js/package.json@28 | Cargo.toml@5	link-foundation/links-notation#526
+link-foundation/meta-sovereign	c3a2409441b4f34a51d3e8e80e73039dbfb92066	1	22	1	1	review findings	examples/desktop-automation-config.lino unused-definition@1 | README.md@131 | package.json@461 | rust/Cargo.toml@4	link-foundation/links-notation#526
+link-foundation/meta-theory	d5923a7d0996ab4abf70bf03e9f212e3d1a8e6cc	0	5	0	0	verify scope	drafts/0.0.3/article/03-theory-comparison.md@112 | drafts/0.0.3/src/rocq/SequenceDefinitions.v@18 | drafts/0.0.3/src/lean/SequenceDefinitions.lean@18	link-foundation/links-notation#526
+link-foundation/monaco-editor-auto-typings	6527e2c2bddc015a6e339fb259849d71c008fe7f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/net-probe	a47199b03f722c5c2c23e9380605bd6790efd7c3	0	3	0	0	verify scope	package.json@78	link-foundation/links-notation#526
+link-foundation/network-isomorphism-solver	fc72f2c04ad04900732225cf91d585b366fa2a2c	0	2	0	0	verify scope	README.md@8 | Cargo.toml@24	link-foundation/links-notation#526
+link-foundation/news-analytics-demo	c270eecdbeaa02fc78c11087b494cd0ddd75946b	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/nextjs-chatgpt-assistant-template	9420197e87de0d0a887f685a6c80df5991f3d774	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/npm-automation	09e803de3ed10f3e886fec000332b0bd778d2bee	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/npm-packager	511b9fe4b90fba05a8a5b9c73a3e494f2f33a9ef	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/object-to-links-async-converter	5486096aa9fd30cfa0026efb9225233ab516a7d4	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/object-to-links-converter	5f45804e099af6faf92315e2fc4d61b4d12ba4ec	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/package-registry-manager	875649ba56e8180cd11c9d68f149929f5fd2ccae	0	23	0	0	verify scope	README.md@923 | rust/Cargo.toml@44 | tests/fixtures/links-notation/benchmarks/csharp/Benchmark.csproj@8 | experiments/issue-161/restore-links-notation.sh (path)	link-foundation/links-notation#526
+link-foundation/payments-tinkoff-c2b	c99a45fbfc10c837ce2c6f0a76a2ef7fe5ec6232	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/payments-tinkoff-c2b-test	fe5f34dbad46af161101e8bda28278187c6f12cb	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/payments-tinkoff-c2b-test-integration	460b39e6d8b8dfc7e3a5f6e0a094f3b62e290bd9	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/payments-tinkoff-c2c	fc7fc546ea3735898c58198d8176d2d8887cb63d	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/pdf-to-markdown	df1b667039886eb37f3ed0f51f9108350dc31fac	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/people-and-projects	1ed4d03fca9b80807757fd593ea0f242668a1d5a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/perception-app	4e07970009d1f89751c9eb80e79dc13958ae8c1f	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/perception-imports	3481acc46dd46e56347d3ab9f4b020b2491baa3c	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/php-ai-driven-development-pipeline-template	a63813ad0cee1f7f7615a985461178a6696476ca	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/php-docker-isolation-provider	62ffb889e4537162ecc98d3f6499ea946c11ae24	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/puppeteer-docker-isolation-provider	2a906ae9301a286a0a5a9ea54315354380bbe775	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/python-ai-driven-development-pipeline-template	d22a817e26884b15314a2244057d44caa358c09f	0	3	0	0	verify scope	experiments/issue_98_analysis.md@93	link-foundation/links-notation#526
+link-foundation/python-docker-isolation-provider	44fb7c94ec730fdfc5bb4340db0052acdd495892	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/python-to-javascript-translator	f777560d44bfaf92396d5cac5c7ec123084fad8e	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/questions-and-answers	7a993da74249f8f7bc29eda18bbe66746453e3b7	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/react-hasura	c331dc0d0a818abe8dac8ae3c57e879a38f34387	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/react-use-are-packages-installed	7ac6f8a6fd351b0009d35b706bcad7271352027c	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/react-with-packages-installed	f45ee08bfe1b5901e0bc9e94dc10f5d00225da71	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/relative-meta-logic	14372da81b10a934b1b18895f2ef293c3e111cd5	54	32	82	19	review findings	README.md syntax@222,unused-definition@344 | examples/automatic-sequences.lino syntax@1 | examples/belnap-four-valued.lino unused-definition@23 | examples/bayesian-inference.lino | js/package.json@23 | rust/Cargo.toml@17	https://github.com/link-foundation/relative-meta-logic/issues/198
+link-foundation/roadmap	e703f48090e3363c65d9a1afe4abc454e32a2c05	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/rules-inference	2dea20369cfd876111ed25303a5f42414bf53d86	0	2	0	0	verify scope	README.md@129 | Cargo.toml@23 | changelog.d/20260108_apply_lino_objects_codec_fixes.md (path)	link-foundation/links-notation#526
+link-foundation/russian-laws	5d252d39ee7e294263bc99a648ad082fbfd37a36	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/russian-laws-bot	10d05f71b86aa0a2eee1ed3308a54fcb0a92708f	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/rust-ai-driven-development-pipeline-template	fd2360a303c49fbc7d665995f39765dbeede90eb	0	3	0	0	verify scope	README.md@139 | Cargo.toml@35	link-foundation/links-notation#526
+link-foundation/rust-docker-isolation-provider	9bab8a9d9affaffb0c864e776b2549806e15df40	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/rust-web-box	50f7a3090bb8a597036fb0287468ff383eab6e89	0	2	0	0	verify scope	README.md@57 | Cargo.toml@25 | changelog.d/20260108_apply_lino_objects_codec_fixes.md (path)	link-foundation/links-notation#526
+link-foundation/scripts	d040ae10930a844361b0b9e713601486bfb98000	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/sdk	579a053e17bc84b3f84d8cb3273159701e5f0099	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/sensitive-data-sanitizer	c5940259dd19aafc1e81ed723c6dbeeb59d3f354	1	5	2	0	review interpretation	README.md@86 | bin/cli-messages.lino@15 | package.json@166 | experiments/issue-243/lino-reader-compatibility.mjs@4	link-foundation/links-notation#526
+link-foundation/set-process-name	5718735a090de95a32ff07668486f9b077cd0144	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/si-units	5cf4846e8f2c844b78a02c99bbdd9adf68ffa968	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/start	4cc6c763c9fb3714f47638868e8948c414925ea8	5	21	7	2	review findings	README.md unused-definition@137,unused-definition@139 | examples/natural-language.lino unused-definition@2,unused-definition@4 | js/test/fixtures/executions-lino-objects-codec-0.4.0.lino | js/package.json@79 | rust/Cargo.toml@31	https://github.com/link-foundation/start/issues/302
+link-foundation/store	7bec41ad89e1d1b5ea990006b635d6fd6095f0ba	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/swift-ai-driven-development-pipeline-template	5a2b63c6294d5de6fb0aaeb5068a1cab46db7342	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/sync-auth	c94345431c71f19c10ee1afc5163d4113ed7151f	0	2	0	0	verify scope	changelog.d/20260108_apply_lino_objects_codec_fixes.md (path)	link-foundation/links-notation#526
+link-foundation/tai	bfdc245fa14dac6bbc5c0752c44b190ef8d51128	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/telegram-bot-listener	ffe34fb836759c3cbc35b5c38344ffa374765c84	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/telegram-channels-listener	4300d40c8a5dab30447e346bb16ca963a59b3794	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/test-anywhere	d9647c927d2017194cad9888e72a45fc88facbe2	0	9	0	0	verify scope	experiments/lino-arguments-bug/issue-report.md@9 | experiments/lino-arguments-bug/proposed-fix.md@1 | experiments/lino-arguments-bug/test-version-conflict.mjs@4 | experiments/lino-arguments-bug/issue-report.md (path)	link-foundation/links-notation#526
+link-foundation/transformer	5b2681e4d529aae15207af16bd5ee45fda8ecd2c	6	9	7	7	review findings	README.md unused-definition@47,unused-definition@48 | examples/list-reverse.lino unused-definition@1,unused-definition@2 | examples/peano-add.lino unused-definition@1,unused-definition@2 | Cargo.toml@2	https://github.com/link-foundation/transformer/issues/5
+link-foundation/tunnelink	580a12cccf310b23af0e3d6948c8f411bd187076	0	3	0	0	verify scope	package.json@78	link-foundation/links-notation#526
+link-foundation/typescript-npm-package-template	99768fb81a5be136da47f3109b38778d420d2e2a	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/ui	6506d8502542503917f5ae90acccb803271052b8	472	257	247	240	review findings	README.md unused-definition@227,unused-definition@229 | docs/guidelines/catalogue.lino unused-definition@17,unused-definition@33 | docs/guidelines/tokens-taxonomy.lino unused-definition@11,unused-definition@56 | AGENTS.md@4 | package.json@4	link-foundation/links-notation#526
+link-foundation/universal-translator	19c157e1155bc417a6f9ed1c72530fc70311a8c1	400	29	19	14	review findings	data/parity/inventory-golden-examples-programs-fragments-1.lino unused-definition@1 | data/parity/inventory-golden-examples-programs-natural-10.lino unused-definition@1 | data/parity/inventory-golden-examples-programs-translated-7.lino unused-definition@1 | package.json@120 | Cargo.toml@17 | .github/workflows/release.yml@17	https://github.com/link-foundation/universal-translator/issues/85
+link-foundation/use-m	3c2e1e1420bb7c0990bfe770e0c891e38ecb4d18	0	2	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/vscode-deep-extension	3e19cc3020c324bbbd500313ae990a99f9e89345	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/watermarks-remover	5183d92872970d810409cba85ba59edb7fcdd1ce	1	4	2	2	review findings	README.md unused-definition@170,unused-definition@172 | .watermarks-remover.lino unused-definition@17,unused-definition@20 | package.json@69 | experiments/lino-config-shape.mjs@1	link-foundation/links-notation#526
+link-foundation/wiki-referencify	3148853bbe7db279d01468c46dba8822ea5fc415	0	2	0	0	verify scope	package.json@70	link-foundation/links-notation#526
+link-foundation/wisper-transcribation-telegram-bot	1303b3ccf52c6da2d1bc672db146ebaffce98e57	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/workflows	d12184a1d834a379abd2d907e50e7c555887a66c	0	0	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/yachts	9ddce9d602828a8a2d5603d4ac7c0a8b47600738	0	1	0	0	no signal	-	link-foundation/links-notation#526
+link-foundation/yoptascript-docker-isolation-provider	a74dfcb4966c655f8a4e5a352ac15a8ebd9a7b84	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/.github	191b2d6cad53c4a29311ef20ac02bcdff4e6773f	0	0	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/BareJS	3e73b1172c1ebb02be4c94177b912458627f9ae4	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/BareNET	4685d1183d3b70ebee8ac3173e326d30645b17c4	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Bot	52f608aaeb63ae90691323bd4c6f0b9d6e9a3ee1	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/CSharpToCppTranslator	82323474b46d6ed849669c2b77931bceca2b7167	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/CSharpToCppTranslatorTestSolution	1dd5a74827fd9c4baaddbb5c5d0923c3e36258ed	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Collections	432deeb6e36d47c2358b9db391203566add35dd4	0	1	0	0	verify scope	README.md@35	link-foundation/links-notation#526
+linksplatform/Collections.Methods	30052c790ba13e124257f3e6bd24edbaa24f66e3	0	3	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Comparers	198df39bd42e5e4ba5ccd9f80b4dbb7ddac23ada	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Comparisons.DeepGqlStandard	6b499995b473222f6c227143234f6c1babbc5f9d	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Comparisons.Neo4jVSDoublets	bf42d6783c13f769d6c674b4010ddde7496b4ee8	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Comparisons.PostgreSQLVSDoublets	f48defedb49cb7bce1c7d6d2d1f44397867009f3	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Comparisons.RedisVSDoublets	9f1592cd07555b857d152959f9639beb72b448e4	0	3	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Comparisons.SQLiteVSDoublets	ba20dc53b52ed27e397e407b6787adca0b954bd7	0	4	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Comparisons.SpacetimeDBVSDoublets	b43b22bb511055137a47fdfa473eb5b0ad03a1aa	0	2	0	0	verify scope	changelog.d/20260108_apply_lino_objects_codec_fixes.md (path)	link-foundation/links-notation#526
+linksplatform/Converters	19e968adeeaeb0e84cf6ce4f84c51bb837ee04e6	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Crawler	23c913f591a741cbb59a9b01066db06b7143f2f9	0	0	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data	b73d27124d8ba655dc232d0963525f372c6e59c4	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Doublets	5bada02563e1a1a2aa0c9c728fcf93dfed2e0381	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Doublets.Gql	b11f33b4080a7ef6b6d1c056c40bbf758d6cdd7e	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Doublets.Gql.Client	96dd41e1fad4471f398092035046360f504206ab	0	0	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Doublets.Json	3cbbcbe742303bc34a2a7bf5ef7b916afe1fae41	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Doublets.Lino	e01fa3a9452129a27a3c5590113522106b88e494	0	9	0	0	verify scope	README.md@1 | csharp/Platform.Data.Doublets.Lino.Exporter/Platform.Data.Doublets.Lino.Exporter.csproj@4 | csharp/Platform.Data.Doublets.Lino.Importer/Platform.Data.Doublets.Lino.Importer.csproj@4 | csharp/Platform.Data.Doublets.Lino.Exporter/Platform.Data.Doublets.Lino.Exporter.csproj (path)	link-foundation/links-notation#526
+linksplatform/Data.Doublets.Sequences	6a6a69fc3ce42b0bd3e421c17c810ec2f37cb12b	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Doublets.Sql	a79d1b71e269a60a3c9c5039a1b5d8dee210ae4e	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Doublets.Xml	735d0977d30201730a60f95d47c01da9624ad54a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Sequences	d364c11a75b9d35cdcb4c1a07ca01430c4e6f155	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Triplets	cf7bf6c2bde297faaa2cd27b77890a9c8ad5272c	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Data.Triplets.Kernel	eeb0c3951204eb4ef5c5b32893682aac12815007	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Delegates	3749e1d655c3ba40f3d21d3eb1295cbdcfc193c3	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Diagnostics	58c4b12009614aeffa60bf6bfb597985d5d5be3b	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Disposables	5ec1d2db5478db0e1f97a9de8c286e43323afd9d	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Documentation	11943c152ddcf72640d4c7f285bcc8c6d69e3c9b	0	4	0	0	verify scope	doc/Examples/json_xml_lino_comparison/LiNo | doc/Examples/json_xml_lino_comparison/JSON (path)	link-foundation/links-notation#526
+linksplatform/DoubletsVsClickHouseBenchmarks	8dc85adea1c961f7ad4a490a3289b1518f5c0950	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Equality	6425deff40cc805642d34b038e2c0acfeccf18f4	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Examples.Doublets.CRUD	ed7777dd891d0bf04721cccf1fe20a4b301ff2dc	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Exceptions	9b0be71f6a2b39193f40f4e4d84a78ac0b3888a3	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Files	6ddb0dbf58920927a657d138798707494118bf48	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Hardware.Cpu	877d505af8f21ba1302302eb277287d9a2a429a5	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Hashing	2cb004159bf95a0fa9ab0ef58ab02fa767dc9b1d	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Helpers	9ef0d53b14996acef20181c5c023456ccd97f5b4	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/IO	5e54a830290f603f8acd7fce50ff4405e382a5f8	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/IdClient	0bd5cb48523286b9db15cd64353af540c1f268cf	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/IdDistributorServer	c02be4e22ae4bcf023ed9610617c77c4003fbc37	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Incrementers	fa9d6ce7f6acbabe6a2c1b3bb6fdf936d37e2e52	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/InfiniteDepthTreeWebUIPrototype	236c3109c9707495c7e86399285ae7ab6df5bb52	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Interfaces	0b112169d41cdabbccaf431542b4e0bca72ddb1a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Memory	d816238b3c641ccad160fc9465af2da06ac66344	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Numbers	6b486ca1e75379a49e86649936a87505f09f3768	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Protocols	908100e1898f8bd0047fb8edec83110cf13e4fef	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Random	08292e4fe2113320babde7956e1962fa6c9f6831	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Ranges	b5153a7cba3dd8ce05a8a1e1ffb9cbdd3676f144	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/RawDoubletsViewer	9ce26288b58c9e446418173f5292601a8e4212e1	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Reflection	377d2c44434a0a2e9b0736329bb1b74ae79610fb	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Reflection.Sigil	adc4455282a961e59e030f1a912ce77b615d511a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/RegularExpressions.Transformer	f94eeb5605ad2e57db120c0db1c5e9ad6a85a3a7	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/RegularExpressions.Transformer.CSharpToCpp	31fad56757c58bcf5c26e1ef37188c0b4a7af7e1	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/RegularExpressions.Transformer.CSharpToPython	8ce7bf4f9104cd19914510f25608fcc186eb6ca6	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/RegularExpressions.Transformer.CppToJava	f84240320ac6ab0bda8bb0a60b3d58c9f0ef1a39	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/RegularExpressions.Transformer.HasuraSQLSimplifier	a34fe46bf383a7a752637c7d62de675e42f863c2	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/RegularExpressions.Transformer.PythonToNim	1182b7efa532332ae3fe30ecbeb643bec77134e9	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Scopes	dfcc3eab33677657619590eeaf982a10818d4fea	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Scripts	56123b0fa19da3a0a938e386f3037b122d05638a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Setters	ccba1fc61a074d280b6d5d9154fb1f8a9c0b2a01	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Settings	418eb90d8cfc3a676173774686e12ee8672d7c18	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Sigil	a61e2fdb522f79fd7c399470720c7143d45dd60b	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Singletons	a14bdea173e59ed572becc3ee52ca66315cd8125	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Solver	4601b6482b3033d649574db550aa22a13131db3a	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Threading	1a55cfa1d5101f169f55dcdf6e15b0b737f72b6f	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Timestamps	08bac474c299c0843c14270f579e2d5ecd930769	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Unsafe	0b843d87b8605f203edf352e429e7070d20f8f2e	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/Workflows	06a7067ca2f68b088cc4a016313243f1b2a419cd	0	0	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/aqlgen	5c66e9efc5d0739444a8bfc3192e5f259fcd5ed9	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/ccc	22eed753844e990764bd99021873621c3f00c7dc	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/conan-center-index	435ad91f44d2fd40c4e4be366163f97333013d65	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/cs2py	f8528375d7d0c2268b05dfc82356012e10d17c34	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/data-rs	60397d59e1f3eb9a5a41b287cc0d91bf8564bac7	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/doublets-dev	ee16fe18ee9604359eb3bd5051896b8662c1963a	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/doublets-rs	33c92430bde6349be44f2bb469eae43240c75d23	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/doublets-web	520b53ad3129ae0980496fe84090346931c7af95	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/java2cpp	94677fc19b6846915b1b1d81d26b3eb313c85f90	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/linksplatform.github.io	86d085b7f58b2b2d459cc00078a243e376493cdf	0	0	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/mem-rs	bddda80389e32c326d76661e717859fac6516c2e	0	4	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/platform-rs	a10d43b5e345691aafe1f00b281fccb8d79d0ba4	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/react-deep-tree	728d5198ca372af444620eb06ccade9c024eb3ae	0	2	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/resourse-cooperation	4449762d910af2eb049697b5ea3672705d6be143	0	1	0	0	no signal	-	link-foundation/links-notation#526
+linksplatform/trees-rs	55881169c4021b5a4447cf994afeb010ee866ee1	0	2	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/access	-	0	0	0	0	empty	-	link-foundation/links-notation#526
+meteor-shuttler/collection	377df7266da9486f1c74b25b2530ccf39f2271d9	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/editor	6623b1b97b8dc29e339feb21d3e2f307deb42ccb	0	0	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/graph-marking	4c78da3dfc6c87e95b595c0e26f82b8e64003049	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/graphs	34f762444a451f5546020b89c5606eded41d6a3d	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/grouping	841de6d6d4fb4e0dfc4e9f072522648c28050894	0	0	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/history	79b547914d604779f3bc8ff35657ebf6e649db88	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/meteor-shuttler	3886d3435096d561f3b9ce5a1c586c1c0879abf5	0	0	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/namespace	0472723b09ec9273faa292a53120f39f39787479	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/ref	9d2f0d964f07c6cef1f04875d8c5bc0d0f41c2ea	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/scripts	7b8973cf7d5951f3cbb4440ed1652612ff7e5aca	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/selection	b73396772ddfc41cf3d82bea4db33976f3eb96af	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/selection-marking	7a863412ed90b2eb0f215ac8037a14679559a2c7	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/selector	90d4b464180c0e450e5be7d1d3a774c15b3f0a8d	0	1	0	0	no signal	-	link-foundation/links-notation#526
+meteor-shuttler/surfing	dc46274e50442f8c9ef68d7af5d64e05f4bf7a4e	0	2	0	0	no signal	-	link-foundation/links-notation#526

@@ -17,6 +17,11 @@
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/4e7eb0a883e9439280c1097381d46b50)](https://app.codacy.com/gh/link-foundation/links-notation?utm_source=github.com&utm_medium=referral&utm_content=link-foundation/links-notation&utm_campaign=Badge_Grade_Settings)
 [![CodeFactor](https://www.codefactor.io/repository/github/link-foundation/links-notation/badge)](https://www.codefactor.io/repository/github/link-foundation/links-notation)
 
+Начните с **безымянных связей**. В строке `defaults timeout-ms 60000`
+три упорядоченные ссылки. Повторное имя ссылается на тот же узел во всём
+графе. Отступ не создаёт отдельного пространства имён. Внешние имена
+можно использовать без локального определения.
+
 Библиотека классов Link Foundation Link.Foundation.Links.Notation.
 
 ![introduction](./docs/comparison/comparison.svg "сравнение json, xml и lino")
@@ -25,17 +30,82 @@
 содержащую обозначение связей, в список связей и форматировать этот
 список обратно в строку после внесения изменений.
 
-Нотация связей основана на двух концепциях: ссылка и связь. Каждая
-ссылка ссылается на другую связь. Нотация поддерживает связи с любым
-количеством ссылок на другие связи.
-
 ## Быстрый старт
+
+Независимые утверждения удобно записывать по одному на строку.
+Ссылки можно повторять.
+
+```lino
+defaults timeout-ms 900000
+defaults json true
+tool codex reasoning-effort high
+tool claude model sonnet
+profile review read-only true
+profile review timeout-ms 300000
+```
+
+Если нужна одна запись с двумя полями, заключите пары в скобки.
+Получится один безымянный корень с двумя упорядоченными связями.
+
+```lino
+(
+  timeout-ms 60000
+  json true
+)
+```
+
+Отступы под обычной ссылкой задают пути. В этом каталоге языков пять
+корней, по одному на каждый шаг. В обоих языках одинаковый порядок
+слов, поэтому оба пути заканчиваются ссылкой на один узел `SVO`.
+
+```lino
+languages
+  language en
+    word-order SVO
+  language ru
+    word-order SVO
+```
+
+Выбирайте структуру по тому, как приложение читает данные.
+См. [семь примеров из проектов][styles] с правилами, группами полей,
+схемами, путями и идентификаторами базы данных.
+
+[styles]: examples/styles/README.md
+
+Что требует постоянного идентификатора и где он используется?
+Двоеточие с телом определяет узел. Без значений `name:` остаётся
+ссылкой, как и `name`. Здесь два профиля разделяют одну политику.
+
+```lino
+review-policy:
+  read-only true
+  timeout-ms 300000
+profile review uses review-policy
+profile audit uses review-policy
+```
+
+| При разборе | После разрешения ссылок |
+| --- | --- |
+| `[defaults, json, true]` без ID | Три ребра в том же порядке |
+| Два листа `review-policy` | Оба указывают на узел политики |
+
+Приложение определяет единицы времени и правила объединения настроек.
+
+### Повторное использование отношения
+
+```lino
+inventory first implementations js
+inventory second implementations rust
+```
+
+Здесь даже `inventory`, `first` и `second` — ссылки.
+См. [проверку примеров и руководство по миграции](docs/checking-documents.md).
 
 ### C&#35;
 
 ```csharp
 var parser = new Link.Foundation.Links.Notation.Parser();
-var links = parser.Parse("папа (любитМаму: любит маму)");
+var links = parser.Parse("defaults timeout-ms 60000");
 ```
 
 ### JavaScript
@@ -43,14 +113,14 @@ var links = parser.Parse("папа (любитМаму: любит маму)");
 ```javascript
 import { Parser } from 'links-notation';
 const parser = new Parser();
-const links = parser.parse("папа (любитМаму: любит маму)");
+const links = parser.parse("defaults timeout-ms 60000");
 ```
 
 ### Rust
 
 ```rust
 use links_notation::parse_lino;
-let links = parse_lino("папа (любитМаму: любит маму)").unwrap();
+let links = parse_lino("defaults timeout-ms 60000").unwrap();
 ```
 
 ### Python
@@ -58,7 +128,7 @@ let links = parse_lino("папа (любитМаму: любит маму)").unw
 ```python
 from links_notation import Parser
 parser = Parser()
-links = parser.parse("папа (любитМаму: любит маму)")
+links = parser.parse("defaults timeout-ms 60000")
 ```
 
 ### Java
@@ -66,7 +136,7 @@ links = parser.parse("папа (любитМаму: любит маму)")
 ```java
 import io.github.linkfoundation.linksnotation.Parser;
 Parser parser = new Parser();
-List<Link> links = parser.parse("папа (любитМаму: любит маму)");
+List<Link> links = parser.parse("defaults timeout-ms 60000");
 ```
 
 ### PHP
@@ -74,28 +144,28 @@ List<Link> links = parser.parse("папа (любитМаму: любит мам
 ```php
 use LinkFoundation\LinksNotation\Parser;
 $parser = new Parser();
-$links = $parser->parse("папа (любитМаму: любит маму)");
+$links = $parser->parse("defaults timeout-ms 60000");
 ```
 
 ### C++
 
 ```cpp
 #include "links_notation.hpp"
-std::vector<links_notation::Link> links = links_notation::parse("папа (любитМаму: любит маму)");
+std::vector<links_notation::Link> links = links_notation::parse("defaults timeout-ms 60000");
 ```
 
 ### Swift
 
 ```swift
 import LinksNotation
-let links = try Parser().parse("папа (любитМаму: любит маму)")
+let links = try Parser().parse("defaults timeout-ms 60000")
 ```
 
 ### Kotlin
 
 ```kotlin
 import io.github.linkfoundation.linksnotation.Parser
-val links = Parser().parse("папа (любитМаму: любит маму)")
+val links = Parser().parse("defaults timeout-ms 60000")
 ```
 
 ## Примеры
@@ -134,6 +204,8 @@ val links = Parser().parse("папа (любитМаму: любит маму)")
 #### Синтаксис с отступами
 
 Связи также могут записываться с отступами, для лучшей читаемости:
+
+В этом примере внешняя база данных ищет запись по ID `3`.
 
 ```lino
 3:
@@ -189,10 +261,10 @@ value (
 
 ```lino
 # машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 ```
 
-Это одна связь `(deploy: staging)`: к моменту чтения документа обоих
+Это одна связь `(deploy staging)`: к моменту чтения документа обоих
 комментариев уже нет. `#` открывает комментарий в начале строки, а дальше по
 строке - когда перед ним пробельный символ, а после него пробельный символ,
 скобка, двоеточие или конец документа. Любой другой `#` - обычный символ:
@@ -357,8 +429,8 @@ ID: у каждой разобранной связи с ID есть исход�
 | Язык | Тестов | Категорий тестов |
 | --- | --- | --- |
 | Python | 305 | 32 |
-| JavaScript | 386 | 39 |
-| Rust | 453 | 36 |
+| JavaScript | 394 | 40 |
+| Rust | 454 | 36 |
 | C# | 350 | 33 |
 | Go | 186 | 24 |
 | Java | 237 | 22 |

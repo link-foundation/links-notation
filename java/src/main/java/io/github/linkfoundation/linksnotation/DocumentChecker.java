@@ -4,6 +4,7 @@ import static io.github.linkfoundation.linksnotation.CstKind.*;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.regex.Pattern;
@@ -18,11 +19,14 @@ public final class DocumentChecker {
   private static final Pattern PERCENT = Pattern.compile("%[0-9a-fA-F]{2}");
   private final Map<String, String> rules;
   private final Map<String, Position> definitions = new HashMap<>();
+  private final HashSet<String> used = new HashSet<>();
+  private final boolean checkUses;
   private final List<Diagnostic> reports = new ArrayList<>();
   private int line = 1, column = 1;
 
   private DocumentChecker(Map<String, String> rules) {
     this.rules = rules;
+    checkUses = !rules.getOrDefault("unused-definition", "ignored").equals("ignored");
   }
 
   public static List<Diagnostic> check(String source) throws ParseException {
@@ -33,6 +37,8 @@ public final class DocumentChecker {
       throws ParseException {
     var checker = new DocumentChecker(rules);
     checker.visit(new Parser().parseCst(source), false);
+    checker.reports.removeIf(
+        d -> d.rule().equals("unused-definition") && checker.used.contains(d.id()));
     return checker.reports;
   }
 
@@ -57,8 +63,9 @@ public final class DocumentChecker {
     if (definition) {
       var first = definitions.putIfAbsent(value, new Position(line, column));
       if (first != null) report("duplicate-definition", t, first);
+      else if (checkUses) report("unused-definition", t, null);
       if (value.matches("[0-9]+")) report("numeric-id", t, null);
-    }
+    } else if (checkUses) used.add(value);
     if (t.getQuote() == null && PERCENT.matcher(text).find()) report("percent-encoding", t, null);
     if (text.matches("0[xX][a-fA-F0-9]{4,}")) report("hex-encoding", t, null);
     if (text.length() >= 8 && text.length() % 4 == 0 && text.matches("[a-zA-Z0-9+/]+={1,2}"))

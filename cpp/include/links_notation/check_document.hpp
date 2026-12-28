@@ -21,7 +21,7 @@ struct DocumentDiagnostic {
   std::optional<DocumentPosition> first;
 };
 
-/// Check one document. Each rule defaults to a warning.
+/// Check one document. Enable unused-definition explicitly.
 std::vector<DocumentDiagnostic> check_document(std::string_view source,
                                                const std::unordered_map<std::string, std::string>& rules = {});
 }  // namespace links_notation

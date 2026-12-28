@@ -775,6 +775,7 @@ export function resolveReferences(links: Link[]): ResolvedGraph;
 
 export type DocumentRule =
   | 'duplicate-definition'
+  | 'unused-definition'
   | 'prefer-indentation'
   | 'numeric-id'
   | 'percent-encoding'
@@ -803,5 +804,11 @@ export interface DocumentDiagnostic {
 /** Check one document without editing it. Invalid syntax throws as in parseCst. */
 export function checkDocument(
   source: string,
-  options?: { rules?: Partial<Record<DocumentRule, Severity>> }
+  options?: {
+    rules?: Partial<Record<DocumentRule, Severity>>;
+    /** Decoded IDs consumed outside this document. */
+    publicIds?: readonly string[];
+    /** Called for each decoded leaf reference in source order. */
+    onReference?: (id: string) => void;
+  }
 ): DocumentDiagnostic[];

@@ -96,7 +96,8 @@ class SharedTextParityTest {
   void sharedDiagnostics() throws Exception {
     for (String line : Files.readAllLines(Path.of("../parity/diagnostics.tsv"))) {
       var fields = line.split("\t");
-      var reports = DocumentChecker.check(fields[1].replace("\\n", "\n").replace("\\r", "\r"));
+      var source = fields[1].replace("\\n", "\n").replace("\\r", "\r");
+      var reports = DocumentChecker.check(source, java.util.Map.of("unused-definition", "warning"));
       var actual =
           reports.stream()
               .map(d ->

@@ -2836,7 +2836,7 @@
     },
     {
       "id": "document-checker",
-      "description": "Opt-in document rules with source locations, shared diagnostic vectors and anonymous relation reuse.",
+      "description": "Document diagnostics with source locations, duplicate IDs and optional unused definitions based on decoded leaf references.",
       "contract": "shared-text",
       "implementations": {
         "js": {
@@ -2957,7 +2957,7 @@
         "js/src/references.js",
         "js/src/resolveReferences.js"
       ],
-      "sha256": "9a10ad78ce71fbff8e59a225121e58969ae975e4d1849dda082c350931b1d4e1"
+      "sha256": "4b188842f4cba60e4bff5825519db0948aefbefd95b614e606e3aad6abb672b4"
     },
     "rust": {
       "files": [
@@ -2982,7 +2982,7 @@
         "rust/links-notation/src/stream_parser.rs",
         "rust/links-notation/src/syntax.rs"
       ],
-      "sha256": "effe4d71f58c08b48635a00a1840455ae4c7d79da1e8f3e6f382e3902cac9edd"
+      "sha256": "8cd9eba89d1586e27f37b3c004c1fedbe5dcffaea59b1da1beb0579e2ecec686"
     },
     "python": {
       "files": [
@@ -3000,7 +3000,7 @@
         "python/links_notation/reference_literal.py",
         "python/links_notation/stream_parser.py"
       ],
-      "sha256": "041f2d8b11d53706a836dfbd026b08f8882bc889d0da7cdf7bb0ca38111e1071"
+      "sha256": "4a1a1a1f90db5f9b82848bf98d70dbcde040e5f4a90c57c3f2d6bc8e3e271b83"
     },
     "java": {
       "files": [
@@ -3022,7 +3022,7 @@
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParseRuntimeException.java",
         "java/src/main/java/io/github/linkfoundation/linksnotation/StreamParser.java"
       ],
-      "sha256": "ca344e68754e1a9b47f6efad581aaf9619926d448b3fc0f486238098de5a054d"
+      "sha256": "19a5721291e4ee367d1a489c20c6e02056f28190b7bd984fb92608baf1266659"
     },
     "go": {
       "files": [
@@ -3037,7 +3037,7 @@
         "go/reference_literal.go",
         "go/stream_parser.go"
       ],
-      "sha256": "b09817541dcde0ea5cb348ab04fb513882d76eeab5b0b888b665f08ead4fff9d"
+      "sha256": "a17e855f1d15fb0aa336b827966d83d51b2049700f6851f72ce4da1ab7eeb97d"
     },
     "csharp": {
       "files": [
@@ -3073,7 +3073,7 @@
         "csharp/Link.Foundation.Links.Notation/_.cs",
         "csharp/Link.Foundation.Links.Notation/id.cs"
       ],
-      "sha256": "564b95d20dcd03bafc64f3a7b342af8bd5e1b211cc2ac8675bb032aae08cb569"
+      "sha256": "f69e86fe849cbbdce89f04706028845297af7feda03cbb57c82dfcdb310256c0"
     },
     "php": {
       "files": [
@@ -3102,7 +3102,7 @@
         "php/src/StreamParseException.php",
         "php/src/StreamParser.php"
       ],
-      "sha256": "9b2e0e0df502e18c9625829c1e1366ff3726acc7c23b43658b3811af4d329261"
+      "sha256": "c293addc703cd83fa57f9e6551960d0158574b9e11b680cdfbf4ff5c3daa35a7"
     },
     "cpp": {
       "files": [
@@ -3138,7 +3138,7 @@
         "cpp/src/unicode.cpp",
         "cpp/src/unicode.hpp"
       ],
-      "sha256": "17f39f3e8264f026d061845be095ea8b822d1a3bbc048324cd281bef0ae3d55a"
+      "sha256": "72dac77b19b096498ba113767ca4ffa25c458d51c650a6804f235b32c9bb6937"
     },
     "swift": {
       "files": [
@@ -3158,7 +3158,7 @@
         "swift/Sources/LinksNotation/Quotes.swift",
         "swift/Sources/LinksNotation/StreamParser.swift"
       ],
-      "sha256": "cf4b461fdc07f9116aba0f1946375b6e35b5d1e364f1921d54eb8fb755742f2e"
+      "sha256": "a8adde9237ac0735bdb6a66d4e67ec14f2c154535db6f384c1389f7a60748e9d"
     },
     "kotlin": {
       "files": [
@@ -3182,7 +3182,7 @@
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/References.kt",
         "kotlin/src/commonMain/kotlin/io/github/linkfoundation/linksnotation/StreamParser.kt"
       ],
-      "sha256": "4b8d9a5ba4a4c30d558b9584d8da61608293737aa3ac6854f075f631f8d56a87"
+      "sha256": "e112ea91a29d70bd1bc4b1d03e417b5c87e9db18ab2c246ca851550df27907b8"
     }
   }
 }

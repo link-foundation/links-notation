@@ -1,0 +1,4 @@
+{
+  "rules": { "unused-definition": "error" },
+  "publicIds": ["public root", "external"]
+}

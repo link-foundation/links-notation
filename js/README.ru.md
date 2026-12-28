@@ -3,6 +3,20 @@
 Реализация парсера протокола Lino для JavaScript с использованием Bun и
 генератора парсеров Peggy.js.
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../docs/checking-documents.md).
+
 ## Документы с отступами
 
 `parseIndentedDocument()` и `formatIndentedDocument()` преобразуют текстовые
@@ -296,11 +310,11 @@ console.log(formatLinks(links)); // (value ((id 1) (label one)))
 
 ```lino
 # машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 ```
 
 К моменту чтения документа обоих комментариев уже нет, остаётся одна связь
-`(deploy: staging)`. `#` открывает комментарий только там, где могла бы
+`(deploy staging)`. `#` открывает комментарий только там, где могла бы
 начаться ссылка, поэтому `#` внутри токена (`issue#1047`) и `#` внутри ссылки
 в кавычках (`"#"`) остаются обычными символами.
 
@@ -315,8 +329,8 @@ deploy: staging # пока только staging
 import { Parser, formatLinks } from 'links-notation';
 
 const document =
-  '# машины, на которые идёт выкладка\ndeploy: staging # пока только staging\n';
-console.log(formatLinks(new Parser().parse(document))); // (deploy: staging)
+  '# машины, на которые идёт выкладка\ndeploy staging # пока только staging\n';
+console.log(formatLinks(new Parser().parse(document))); // (deploy staging)
 
 const plain = new Parser({ comments: false });
 console.log(formatLinks(plain.parse('# a b\n'))); // (# a b)

@@ -4271,6 +4271,7 @@ function resolveReferences(links) {
 }
 // src/CheckDocument.js
 var messages = {
+  "unused-definition": "No reference to this ID was found. For a setting, try an anonymous statement such as defaults timeout-ms 60000. Declare externally used IDs in publicIds.",
   "duplicate-definition": "Multiple definitions of this ID. For a shared relation, drop the colon at each use. Otherwise define it once and refer to it by ID.",
   "prefer-indentation": "Consider fewer parentheses or indented values. Check that the intended links stay the same.",
   "numeric-id": "Prefer a descriptive ID to a number.",
@@ -4286,7 +4287,11 @@ function indent(line) {
   const head = line.children[0];
   return head?.kind === "whitespace" ? head.text.length : 0;
 }
-function checkDocument(source, { rules = {} } = {}) {
+function checkDocument(source, { rules = {}, publicIds = [], onReference } = {}) {
+  if (!Array.isArray(publicIds) || publicIds.some((id) => typeof id !== "string"))
+    throw new TypeError("Expected publicIds to be an array of strings");
+  if (onReference !== undefined && typeof onReference !== "function")
+    throw new TypeError("Expected an onReference function");
   if (!rules || typeof rules !== "object" || Array.isArray(rules))
     throw new TypeError("Expected a rules object");
   for (const [rule, severity] of Object.entries(rules)) {
@@ -4297,6 +4302,7 @@ function checkDocument(source, { rules = {} } = {}) {
   }
   const diagnostics = [];
   const definitions = new Map;
+  const used = rules["unused-definition"] && rules["unused-definition"] !== "ignored" ? new Set(publicIds) : null;
   let line = 1, column = 1, offset = 0;
   function advance(token) {
     const { text } = token;
@@ -4325,10 +4331,16 @@ function checkDocument(source, { rules = {} } = {}) {
       const first = definitions.get(value);
       if (first)
         report("duplicate-definition", token, first);
-      else
+      else {
         definitions.set(value, { line, column, offset, length: text.length });
+        if (used)
+          report("unused-definition", token);
+      }
       if (/^[0-9]+$/.test(value))
         report("numeric-id", token);
+    } else {
+      used?.add(value);
+      onReference?.(value);
     }
     if (token.quote === null && /%[a-fA-F0-9]{2}/.test(text))
       report("percent-encoding", token);
@@ -4377,7 +4389,7 @@ function checkDocument(source, { rules = {} } = {}) {
     }
   }
   visit(new Parser().parseCst(source));
-  return diagnostics;
+  return used ? diagnostics.filter((d) => d.rule !== "unused-definition" || !used.has(d.id)) : diagnostics;
 }
 export {
   ArityRange,

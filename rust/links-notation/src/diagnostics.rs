@@ -1,6 +1,6 @@
 //! Optional lint policy over lossless document tokens.
 use crate::{CstKind as K, CstNode, ParseError, parse_lino_to_cst};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 /// One-based line and UTF-16 column.
 pub type DocumentPosition = (usize, usize);
@@ -27,6 +27,7 @@ struct Checker<'a> {
     rules: &'a HashMap<&'a str, Severity>,
     pos: DocumentPosition,
     definitions: HashMap<String, DocumentPosition>,
+    used: Option<HashSet<String>>,
     reports: Vec<DocumentDiagnostic>,
 }
 
@@ -71,10 +72,15 @@ impl Checker<'_> {
                 self.report("duplicate-definition", t, Some(*first));
             } else {
                 self.definitions.insert(id.to_owned(), self.pos);
+                if self.used.is_some() {
+                    self.report("unused-definition", t, None);
+                }
             }
             if !id.is_empty() && id.bytes().all(|b| b.is_ascii_digit()) {
                 self.report("numeric-id", t, None);
             }
+        } else if let Some(used) = &mut self.used {
+            used.insert(id.to_owned());
         }
         if t.quote.is_none()
             && text
@@ -168,7 +174,7 @@ impl Checker<'_> {
     }
 }
 
-/// Check one document. Each rule defaults to a warning.
+/// Check one document. Enable unused-definition explicitly.
 pub fn lint_document(source: &str) -> Result<Vec<DocumentDiagnostic>, ParseError> {
     lint_document_with_rules(source, &HashMap::new())
 }
@@ -181,8 +187,17 @@ pub fn lint_document_with_rules(
         rules,
         pos: (1, 1),
         definitions: HashMap::new(),
+        used: rules
+            .get("unused-definition")
+            .filter(|&&s| s != Severity::Ignored)
+            .map(|_| HashSet::new()),
         reports: vec![],
     };
     checker.visit(&parse_lino_to_cst(source)?, false);
+    if let Some(used) = checker.used {
+        checker.reports.retain(|d| {
+            d.rule != "unused-definition" || !d.id.as_ref().is_some_and(|id| used.contains(id))
+        });
+    }
     Ok(checker.reports)
 }

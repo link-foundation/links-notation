@@ -7,6 +7,20 @@
 Foundation на C++17. Она не зависит ни от чего, кроме стандартной библиотеки, и
 собирается CMake 3.16 и новее в GCC, Clang, Apple Clang и MSVC.
 
+Начинайте с безымянных связей. В каждой строке три ссылки по порядку.
+
+```lino
+defaults timeout-ms 60000
+defaults json true
+```
+
+После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу `defaults`. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а `name:` без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. [руководство](../docs/checking-documents.md).
+
 ## Установка
 
 Каждый выпуск публикует папку `cpp/` как архив исходников в GitHub-выпуске
@@ -18,8 +32,8 @@ Foundation на C++17. Она не зависит ни от чего, кроме
 include(FetchContent)
 FetchContent_Declare(
   links_notation
-  URL https://github.com/link-foundation/links-notation/releases/download/cpp_0.35.1/links-notation-cpp-0.35.1.tar.gz
-  # Необязательно: контрольная сумма из links-notation-cpp-0.35.1.tar.gz.sha256
+  URL https://github.com/link-foundation/links-notation/releases/download/cpp_0.36.0/links-notation-cpp-0.36.0.tar.gz
+  # Необязательно: контрольная сумма из links-notation-cpp-0.36.0.tar.gz.sha256
   # URL_HASH SHA256=...
 )
 FetchContent_MakeAvailable(links_notation)
@@ -42,7 +56,7 @@ cmake --install build --prefix /usr/local
 Затем подключите её в своём проекте:
 
 ```cmake
-find_package(links_notation 0.35 REQUIRED CONFIG)
+find_package(links_notation 0.36 REQUIRED CONFIG)
 target_link_libraries(your_target PRIVATE links_notation::links_notation)
 ```
 
@@ -64,7 +78,7 @@ target_link_libraries(your_target PRIVATE links_notation::links_notation)
 
 int main() {
   // Разбор нотации связей
-  const std::vector<links_notation::Link> links = links_notation::parse("папа (любитМаму: любит маму)");
+  const std::vector<links_notation::Link> links = links_notation::parse("defaults timeout-ms 60000");
 
   // Обратное форматирование в строку
   std::cout << links_notation::format_links(links) << '\n';
@@ -281,7 +295,7 @@ std::cout << links_notation::format_indented_document(entries);
 
 ```cpp
 const links_notation::BinaryLinoCodec codec;
-const std::vector<std::uint8_t> bytes = codec.encode_text("papa (lovesMama: loves mama)");
+const std::vector<std::uint8_t> bytes = codec.encode_text("defaults timeout-ms 60000");
 std::cout << codec.decode_text(bytes) << '\n';
 
 // Возможности версии 2: внешние ссылки, диапазон арностей, упакованные ширины.
@@ -386,9 +400,12 @@ std::cout << link.format(true) << '\n';  // id: value1 value2
 I'm a friendly AI.
 (I'm a friendly AI too.)
 (linksNotation: links notation)
+use linksNotation
 ```
 
 ### Синтаксис с отступами
+
+В этом примере внешняя база данных ищет запись по ID `3`.
 
 ```lino
 3:
@@ -429,11 +446,11 @@ std::cout << links_notation::format_links(links) << '\n';  // (value ((id 1) (la
 
 ```lino
 # машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 ```
 
 К моменту чтения документа обоих комментариев уже нет, остаётся одна связь
-`(deploy: staging)`. `#` открывает комментарий только там, где могла бы
+`(deploy staging)`. `#` открывает комментарий только там, где могла бы
 начаться ссылка, поэтому `#` внутри токена (`issue#1047`) и `#` внутри ссылки
 в кавычках (`"#"`) остаются обычными символами. В начале строки, после любого
 отступа, `#` всегда открывает комментарий; дальше в строке - только если за ним
@@ -449,8 +466,8 @@ deploy: staging # пока только staging
 обычный символ - для документов, написанных до появления комментариев:
 
 ```cpp
-const auto links = links_notation::parse("# машины, на которые идёт выкладка\ndeploy: staging # пока только staging\n");
-std::cout << links_notation::format_links(links) << '\n';  // (deploy: staging)
+const auto links = links_notation::parse("# машины, на которые идёт выкладка\ndeploy staging # пока только staging\n");
+std::cout << links_notation::format_links(links) << '\n';  // (deploy staging)
 
 links_notation::ParserOptions options;
 options.comments = false;
