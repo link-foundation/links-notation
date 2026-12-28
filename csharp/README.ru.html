@@ -74,6 +74,16 @@
 
 <p>Реализация парсера Links Notation для C# с использованием генератора
 парсеров Pegasus и Platform.Collections.</p>
+<p>Начинайте с безымянных связей. В каждой строке три ссылки по порядку.</p>
+<pre><code class="lang-lino">defaults timeout-ms 60000
+defaults json true
+</code></pre>
+<p>После разбора это две связи без ID. При разрешении обе первые ссылки
+ведут к одному узлу <code>defaults</code>. Внешним именам не нужны определения.
+Единицы времени задаёт приложение. Отступ не меняет область видимости.
+Двоеточие с телом определяет ID во всём графе, а <code>name:</code> без значений
+остаётся ссылкой. Давайте имя только для конкретного использования,
+например общей политике двух профилей. См. <a href="../docs/checking-documents.md">руководство</a>.</p>
 <h2 id="установка">Установка</h2>
 <h3 id="менеджер-пакетов">Менеджер пакетов</h3>
 <pre><code class="lang-text">Install-Package links-notation
@@ -249,10 +259,10 @@ Link&lt;string&gt;.NeedsQuoting(&quot;#release&quot;); // true
 <p><code>#</code> скрывает остаток строки, на которой стоит, поэтому документ может нести
 пояснения о самом себе:</p>
 <pre><code class="lang-lino"># машины, на которые идёт выкладка
-deploy: staging # пока только staging
+deploy staging # пока только staging
 </code></pre>
 <p>К моменту чтения документа обоих комментариев уже нет, остаётся одна связь
-<code>(deploy: staging)</code>. <code>#</code> открывает комментарий только там, где могла бы
+<code>(deploy staging)</code>. <code>#</code> открывает комментарий только там, где могла бы
 начаться ссылка, поэтому <code>#</code> внутри токена (<code>issue#1047</code>) и <code>#</code> внутри ссылки
 в кавычках (<code>&quot;#&quot;</code>) остаются обычными символами. В начале строки, после любого
 отступа, <code>#</code> всегда открывает комментарий; дальше в строке - только если за ним
@@ -264,8 +274,8 @@ deploy: staging # пока только staging
 обратно как он сам.</p>
 <p>Комментарии включены по умолчанию, а парсеру можно велеть снова читать <code>#</code> как
 обычный символ - для документов, написанных до появления комментариев:</p>
-<pre><code class="lang-csharp">var links = new Parser().Parse(&quot;# машины, на которые идёт выкладка\ndeploy: staging # пока только staging\n&quot;);
-Console.WriteLine(links[0]); // (deploy: staging)
+<pre><code class="lang-csharp">var links = new Parser().Parse(&quot;# машины, на которые идёт выкладка\ndeploy staging # пока только staging\n&quot;);
+Console.WriteLine(links[0]); // (deploy staging)
 
 var plain = new Parser(comments: false);
 Console.WriteLine(plain.Parse(&quot;# a b\n&quot;)[0]); // (# a b)
