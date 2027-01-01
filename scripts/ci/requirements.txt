@@ -2,7 +2,7 @@
 build>=1.6.1
 twine>=7.0.0
 pypi-attestations>=0.0.32
-zizmor==1.33.1
+zizmor==1.34.0
 
 # Native resolver for reproducible Python project and requirements locks.
 uv==0.14.0
