@@ -5,9 +5,9 @@
   "dependencies": {
     "@actions/artifact": "6.3.1",
     "@actions/core": "3.0.1",
-    "@zip.js/zip.js": "2.29.0",
+    "@zip.js/zip.js": "2.31.0",
     "punycode": "2.3.1",
-    "glob": "15.0.15",
+    "glob": "15.0.20",
     "glob-parent": "7.0.0"
   },
   "overrides": {
